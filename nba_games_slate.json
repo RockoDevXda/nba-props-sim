@@ -36,7 +36,7 @@
     "total_market_ev_pct": 48.7,
     "game_total": 238.5,
     "eighty_two_note": "",
-    "generated_at": "Dec 01, 03:02 PM ET"
+    "generated_at": "Dec 01, 03:08 PM ET"
   },
   {
     "id": "401910069",
@@ -65,7 +65,7 @@
     "favored_prob": 52.1,
     "best_book": "Matchbook",
     "best_odds": -101,
-    "no_vig_odds": -101,
+    "no_vig_odds": -102,
     "no_vig_prob": 50.4,
     "market_ev_pct": 33.5,
     "total_best_book": "Pinnacle",
@@ -75,7 +75,7 @@
     "total_market_ev_pct": 7.3,
     "game_total": 226.5,
     "eighty_two_note": "",
-    "generated_at": "Dec 01, 03:02 PM ET"
+    "generated_at": "Dec 01, 03:08 PM ET"
   },
   {
     "id": "401910070",
@@ -114,7 +114,7 @@
     "total_market_ev_pct": 16.4,
     "game_total": 235.5,
     "eighty_two_note": "",
-    "generated_at": "Dec 01, 03:02 PM ET"
+    "generated_at": "Dec 01, 03:08 PM ET"
   },
   {
     "id": "401910071",
@@ -153,7 +153,7 @@
     "total_market_ev_pct": 26.0,
     "game_total": 221.5,
     "eighty_two_note": "",
-    "generated_at": "Dec 01, 03:02 PM ET"
+    "generated_at": "Dec 01, 03:08 PM ET"
   },
   {
     "id": "401910072",
@@ -182,7 +182,7 @@
     "favored_prob": 72.3,
     "best_book": "1xBet",
     "best_odds": -102,
-    "no_vig_odds": -101,
+    "no_vig_odds": -102,
     "no_vig_prob": 50.4,
     "market_ev_pct": 1.0,
     "total_best_book": "Matchbook",
@@ -192,7 +192,7 @@
     "total_market_ev_pct": 60.6,
     "game_total": 214.5,
     "eighty_two_note": "",
-    "generated_at": "Dec 01, 03:02 PM ET"
+    "generated_at": "Dec 01, 03:08 PM ET"
   },
   {
     "id": "401910073",
@@ -221,7 +221,7 @@
     "favored_prob": 68.7,
     "best_book": "Pinnacle",
     "best_odds": 101,
-    "no_vig_odds": 102,
+    "no_vig_odds": 101,
     "no_vig_prob": 49.6,
     "market_ev_pct": 6.7,
     "total_best_book": "Matchbook",
@@ -231,7 +231,7 @@
     "total_market_ev_pct": 24.2,
     "game_total": 222.5,
     "eighty_two_note": "",
-    "generated_at": "Dec 01, 03:02 PM ET"
+    "generated_at": "Dec 01, 03:08 PM ET"
   },
   {
     "id": "401910075",
@@ -260,7 +260,7 @@
     "favored_prob": 70.5,
     "best_book": "Matchbook",
     "best_odds": -101,
-    "no_vig_odds": 101,
+    "no_vig_odds": 100,
     "no_vig_prob": 49.9,
     "market_ev_pct": 11.2,
     "total_best_book": "Marathon Bet",
@@ -270,7 +270,7 @@
     "total_market_ev_pct": 34.6,
     "game_total": 216.5,
     "eighty_two_note": "",
-    "generated_at": "Dec 01, 03:02 PM ET"
+    "generated_at": "Dec 01, 03:08 PM ET"
   },
   {
     "id": "401910074",
@@ -300,7 +300,7 @@
     "best_book": "Matchbook",
     "best_odds": -105,
     "no_vig_odds": -101,
-    "no_vig_prob": 50.1,
+    "no_vig_prob": 50.2,
     "market_ev_pct": 4.5,
     "total_best_book": "Bovada",
     "total_best_odds": -105,
@@ -309,6 +309,6 @@
     "total_market_ev_pct": 39.6,
     "game_total": 216.5,
     "eighty_two_note": "",
-    "generated_at": "Dec 01, 03:02 PM ET"
+    "generated_at": "Dec 01, 03:08 PM ET"
   }
 ]
