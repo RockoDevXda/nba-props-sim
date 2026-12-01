@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NBA Player Props Monte Carlo Simulator</title>
+  <title>PickPulse • NBA Player Props Monte Carlo Simulator</title>
   <style>
     :root {
       --bg: #0b0f17;
@@ -11,10 +11,10 @@
       --border: #243044;
       --text: #e2e8f0;
       --muted: #94a3b8;
-      --accent: #f97316;
-      --accent-dim: rgba(249, 115, 22, 0.16);
+      --accent: #10b981;
+      --accent-dim: rgba(16, 185, 129, 0.16);
       --green: #10b981;
-      --blue: #3b82f6;
+      --blue: #38bdf8;
       --danger: #ef4444;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -109,13 +109,15 @@
       align-items: center;
       font-size: 0.77rem;
       color: var(--muted);
+      gap: 6px;
     }
     .pill {
       background: #1e293b;
-      color: var(--accent);
+      color: var(--blue);
       padding: 2px 8px;
       border-radius: 6px;
       font-weight: 600;
+      white-space: nowrap;
     }
     .bump-pill {
       background: rgba(16, 185, 129, 0.15);
@@ -184,7 +186,7 @@
       font-weight: 600;
     }
     button:hover { background: #29374d; }
-    button.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    button.primary { background: var(--accent); color: #03150a; border-color: var(--accent); font-weight: 700; }
     .tweak-drawer {
       display: none;
       border-top: 1px solid var(--border);
@@ -244,7 +246,7 @@
 <header>
   <div class="header-inner">
     <div class="brand">
-      <h1>🏀 NBA Player Props Monte Carlo Simulator <span class="badge-live" id="statusBadge">LIVE AUTO-SYNC</span></h1>
+      <h1>🏀 PickPulse • NBA Props Monte Carlo Simulator <span class="badge-live" id="statusBadge">LIVE + 82GAMES</span></h1>
       <div class="sub" id="slateSubtitle">Loading nba_props_slate.json...</div>
     </div>
     <button onclick="rerunAll()">↻ Re-Simulate Props</button>
@@ -297,7 +299,7 @@
 <script>
   let players = [];
   let simCache = {};
-  let slip = []; // { key, id, player, market, prob }
+  let slip = [];
 
   function gaussianRandom(mean = 0, stdev = 1) {
     const u = 1 - Math.random();
@@ -311,26 +313,44 @@
     return p >= 0.5 ? `${Math.round(-100 * p / (1 - p))}` : `+${Math.round(100 * (1 - p) / p)}`;
   }
 
+  function resolveBaseStat(p, stat, fallback) {
+    const propEntry = (p.all_props || []).find(x => x.stat === stat);
+    if (propEntry && typeof propEntry.proj === "number" && !isNaN(propEntry.proj)) {
+      return propEntry.proj;
+    }
+    return fallback;
+  }
+
   function simulatePlayer(p, runs = 4000) {
-    const avgMin = (p.avg_min || 30) + (p.min_adj || 0);
+    const baseMin = p.avg_min || 30;
+    const avgMin = baseMin + (p.min_adj || 0);
     const stdMin = p.std_min || 3.5;
     const bump = 1 + ((p.usage_bump_pct || 0) / 100) + ((p.usg_adj || 0) / 100);
-    const paceMult = (p.game_total || 226.5) / 226.5;
-    const homeMult = p.is_home ? 1.015 : 0.985;
+    const gameTotal = p.game_total && p.game_total > 150 ? p.game_total : 226.5;
+    const paceMult = gameTotal / 226.5;
+    const homeMult = p.is_home === false ? 0.985 : 1.01;
 
-    const baseMin = p.avg_min || 30;
-    const ptsPm = ((p.raw_pts ?? p.proj_pts) / baseMin) * paceMult * homeMult * bump;
-    const rebPm = ((p.raw_reb ?? p.proj_reb) / baseMin) * paceMult * (1 + (bump - 1) * 0.4);
-    const astPm = ((p.raw_ast ?? p.proj_ast) / baseMin) * paceMult * bump;
-    const fg3Pm = ((p.raw_3pm ?? p.proj_3pm) / baseMin) * paceMult * bump;
+    const basePts = p.raw_pts ?? p.proj_pts ?? resolveBaseStat(p, "PTS", 14.5);
+    const baseReb = p.raw_reb ?? p.proj_reb ?? resolveBaseStat(p, "REB", 4.5);
+    const baseAst = p.raw_ast ?? p.proj_ast ?? resolveBaseStat(p, "AST", 3.5);
+    const base3pm = p.raw_3pm ?? p.proj_3pm ?? resolveBaseStat(p, "3PM", 1.5);
+    const basePra = p.proj_pra ?? resolveBaseStat(p, "PRA", +(basePts + baseReb + baseAst).toFixed(1));
+
+    const ptsPm = (basePts / baseMin) * paceMult * homeMult * bump;
+    const rebPm = (baseReb / baseMin) * paceMult * (1 + (bump - 1) * 0.4);
+    const astPm = (baseAst / baseMin) * paceMult * bump;
+    const fg3Pm = (base3pm / baseMin) * paceMult * bump;
 
     if (!p.lines) {
-      const findLine = (stat, fallback) => p.all_props?.find(x => x.stat === stat)?.line ?? fallback;
+      const findLine = (stat, fallback) => {
+        const hit = (p.all_props || []).find(x => x.stat === stat);
+        return hit && typeof hit.line === "number" ? hit.line : fallback;
+      };
       p.lines = {
-        PTS: findLine("PTS", Math.floor(p.proj_pts) + 0.5),
-        REB: findLine("REB", Math.floor(p.proj_reb) + 0.5),
-        AST: findLine("AST", Math.floor(p.proj_ast) + 0.5),
-        PRA: findLine("PRA", Math.floor(p.proj_pra) + 0.5),
+        PTS: findLine("PTS", Math.floor(basePts) + 0.5),
+        REB: findLine("REB", Math.floor(baseReb) + 0.5),
+        AST: findLine("AST", Math.floor(baseAst) + 0.5),
+        PRA: findLine("PRA", Math.floor(basePra) + 0.5),
       };
     }
 
@@ -359,11 +379,11 @@
       { stat: "PTS", line: p.lines.PTS, proj: +(sPts / runs).toFixed(1), prob: +(oPts / runs * 100).toFixed(1) },
       { stat: "REB", line: p.lines.REB, proj: +(sReb / runs).toFixed(1), prob: +(oReb / runs * 100).toFixed(1) },
       { stat: "AST", line: p.lines.AST, proj: +(sAst / runs).toFixed(1), prob: +(oAst / runs * 100).toFixed(1) },
-      { stat: "PRA", line: p.lines.PRA, proj: +( (sPts + sReb + sAst) / runs ).toFixed(1), prob: +(oPra / runs * 100).toFixed(1) },
+      { stat: "PRA", line: p.lines.PRA, proj: +((sPts + sReb + sAst) / runs).toFixed(1), prob: +(oPra / runs * 100).toFixed(1) },
     ];
     const best = markets.reduce((a, b) => (b.prob > a.prob ? b : a), markets[0]);
 
-    simCache[p.id] = {
+    simCache[String(p.id)] = {
       avgMin: +avgMin.toFixed(1),
       projPts: markets[0].proj,
       projReb: markets[1].proj,
@@ -396,7 +416,7 @@
       const x = (i / span) * w;
       const bw = Math.max(2, (w / span) - 2);
       const bh = (c / maxC) * (h - 24);
-      ctx.fillStyle = val > line ? "#10b981" : "#3b82f6";
+      ctx.fillStyle = val > line ? "#10b981" : "#38bdf8";
       ctx.fillRect(x, h - bh - 14, bw, bh);
     });
 
@@ -406,7 +426,7 @@
   }
 
   function updateLine(playerId, stat, val) {
-    const p = players.find(x => x.id === playerId);
+    const p = players.find(x => String(x.id) === String(playerId));
     const parsed = parseFloat(val);
     if (!p || isNaN(parsed)) return;
     p.lines[stat] = parsed;
@@ -416,7 +436,7 @@
   }
 
   function updatePlayerAdj(playerId, field, val) {
-    const p = players.find(x => x.id === playerId);
+    const p = players.find(x => String(x.id) === String(playerId));
     if (!p) return;
     p[field] = parseFloat(val);
     simulatePlayer(p);
@@ -425,17 +445,18 @@
   }
 
   function togglePropSlip(playerId, stat) {
-    const p = players.find(x => x.id === playerId);
-    const sim = simCache[playerId];
+    const pid = String(playerId);
+    const p = players.find(x => String(x.id) === pid);
+    const sim = simCache[pid];
     const m = sim?.markets.find(x => x.stat === stat);
     if (!p || !m) return;
 
-    const key = `${playerId}-${stat}`;
+    const key = `${pid}-${stat}`;
     const idx = slip.findIndex(s => s.key === key);
     if (idx !== -1) {
       slip.splice(idx, 1);
     } else {
-      slip.push({ key, id: playerId, stat, player: p.player, market: `O ${m.line} ${stat}`, prob: m.prob });
+      slip.push({ key, id: pid, stat, player: p.player, market: `O ${m.line} ${stat}`, prob: m.prob });
     }
     updateSlipBar();
     renderCards();
@@ -459,7 +480,7 @@
 
     let combined = 1.0;
     slip.forEach(s => {
-      const m = simCache[s.id]?.markets.find(x => x.stat === s.stat);
+      const m = simCache[String(s.id)]?.markets.find(x => x.stat === s.stat);
       if (m) {
         s.prob = m.prob;
         s.market = `O ${m.line} ${s.stat}`;
@@ -479,12 +500,12 @@
     const filter = document.getElementById("filterSelect").value;
     const histMarket = document.getElementById("histMarketSelect").value;
 
-    const sorted = [...players].sort((a, b) => simCache[b.id].best.prob - simCache[a.id].best.prob);
+    const sorted = [...players].sort((a, b) => simCache[String(b.id)].best.prob - simCache[String(a.id)].best.prob);
     const filtered = sorted.filter(p => {
-      const sim = simCache[p.id];
-      const matches = !q || p.player.toLowerCase().includes(q) || p.team.toLowerCase().includes(q) || p.opponent.toLowerCase().includes(q);
+      const sim = simCache[String(p.id)];
+      const matches = !q || (p.player || "").toLowerCase().includes(q) || (p.team || "").toLowerCase().includes(q) || (p.opponent || "").toLowerCase().includes(q);
       if (!matches) return false;
-      if (filter === "slip") return slip.some(s => s.id === p.id);
+      if (filter === "slip") return slip.some(s => String(s.id) === String(p.id));
       if (filter === "bump") return (p.usage_bump_pct || 0) > 0;
       if (filter === "high") return sim.best.prob >= 58.0;
       return true;
@@ -496,24 +517,30 @@
     }
 
     grid.innerHTML = filtered.map(p => {
-      const sim = simCache[p.id];
-      const inSlip = slip.some(s => s.id === p.id);
-      const bumpBadge = p.usage_bump_pct > 0
+      const pid = String(p.id);
+      const sim = simCache[pid];
+      const inSlip = slip.some(s => String(s.id) === pid);
+      const matchupLbl = p.matchup || `${p.team || ""} vs ${p.opponent || ""}`;
+      const ouLbl = p.game_total ? `O/U ${p.game_total}` : "Slate";
+      const tagBadge = (p.tags && p.tags.length)
+        ? `<span class="pill">${p.tags[0]} • ${ouLbl}</span>`
+        : `<span class="pill">${matchupLbl} • ${ouLbl}</span>`;
+      const bumpBadge = (p.usage_bump_pct || 0) > 0
         ? `<span class="bump-pill">⚡ +${p.usage_bump_pct}% Usg (${(p.out_teammates || []).join(", ")} Out)</span>`
-        : `<span class="pill">${p.matchup} • O/U ${p.game_total}</span>`;
+        : tagBadge;
 
       return `
         <article class="card ${inSlip ? 'in-slip' : ''}">
           <div class="card-top">
-            <span>${p.team} (${p.pos}) vs ${p.opponent} • ${p.tipoff || ''}</span>
+            <span>${p.team || ""}${p.pos ? ` (${p.pos})` : ""} vs ${p.opponent || ""}${p.tipoff ? ` • ${p.tipoff}` : ""}</span>
             ${bumpBadge}
           </div>
           <div class="player-head">
             <div>
               <div class="player-name">${p.player}</div>
-              <div class="player-meta">Proj Minutes: ${sim.avgMin}m • Line: ${p.spread || 'PK'}</div>
+              <div class="player-meta">Proj Minutes: ${sim.avgMin}m • ${ouLbl}</div>
             </div>
-            <button onclick="document.getElementById('tw-${p.id}').classList.toggle('open')">⚙ Adjust</button>
+            <button onclick="document.getElementById('tw-${pid}').classList.toggle('open')">⚙ Adjust</button>
           </div>
           <div class="stat-strip">
             <div class="stat-box"><span>PTS</span><strong>${sim.projPts}</strong></div>
@@ -524,31 +551,31 @@
           </div>
           <div class="prop-rows">
             ${sim.markets.map(m => {
-              const active = slip.some(s => s.key === `${p.id}-${m.stat}`);
+              const active = slip.some(s => s.key === `${pid}-${m.stat}`);
               const isBest = m.stat === sim.best.stat;
               return `
                 <div class="prop-row ${isBest ? 'best' : ''}">
                   <div>
                     <strong>Over</strong>
-                    <input class="prop-line-input" type="number" step="0.5" value="${m.line}" onchange="updateLine('${p.id}','${m.stat}',this.value)" />
+                    <input class="prop-line-input" type="number" step="0.5" value="${m.line}" onchange="updateLine('${pid}','${m.stat}',this.value)" />
                     <strong>${m.stat}</strong>
                     <span style="color:var(--muted); margin-left:6px;">Sim: ${m.proj}</span>
                   </div>
                   <div style="display:flex; align-items:center; gap:8px;">
                     <span style="font-weight:700; color:${m.prob >= 55 ? 'var(--green)' : 'var(--text)'};">${m.prob}% (${probToAmerican(m.prob)})</span>
-                    <button class="${active ? 'primary' : ''}" onclick="togglePropSlip('${p.id}','${m.stat}')">${active ? '✓' : '+ Slip'}</button>
+                    <button class="${active ? 'primary' : ''}" onclick="togglePropSlip('${pid}','${m.stat}')">${active ? '✓' : '+ Slip'}</button>
                   </div>
                 </div>
               `;
             }).join("")}
           </div>
-          <canvas class="hist" id="hist-${p.id}"></canvas>
-          <div class="tweak-drawer" id="tw-${p.id}">
+          <canvas class="hist" id="hist-${pid}"></canvas>
+          <div class="tweak-drawer" id="tw-${pid}">
             <label>Minutes Adjustment (${p.min_adj || 0} min):
-              <input type="range" min="-8" max="8" step="1" value="${p.min_adj || 0}" onchange="updatePlayerAdj('${p.id}','min_adj',this.value)" />
+              <input type="range" min="-8" max="8" step="1" value="${p.min_adj || 0}" onchange="updatePlayerAdj('${pid}','min_adj',this.value)" />
             </label>
             <label>Extra Usage Boost (${p.usg_adj || 0}%):
-              <input type="range" min="-10" max="15" step="1" value="${p.usg_adj || 0}" onchange="updatePlayerAdj('${p.id}','usg_adj',this.value)" />
+              <input type="range" min="-10" max="15" step="1" value="${p.usg_adj || 0}" onchange="updatePlayerAdj('${pid}','usg_adj',this.value)" />
             </label>
           </div>
         </article>
@@ -557,8 +584,9 @@
 
     requestAnimationFrame(() => {
       filtered.forEach(p => {
-        const sim = simCache[p.id];
-        drawPropHist(`hist-${p.id}`, sim.dist[histMarket], p.lines[histMarket]);
+        const pid = String(p.id);
+        const sim = simCache[pid];
+        drawPropHist(`hist-${pid}`, sim.dist[histMarket], p.lines[histMarket]);
       });
     });
   }
