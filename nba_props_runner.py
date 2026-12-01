@@ -160,7 +160,7 @@ def compute_no_vig_and_best(book_offers: list[dict], model_prob_pct: float) -> d
 
 
 def fetch_82games_ratings() -> dict[str, dict]:
-    """Pulls team rating/net signals from 82games.com by matching team nicknames & cities."""
+    """Pulls team rating/net signals from 82games.com by scanning all table cells and logging diagnostics."""
     out = {}
     if BeautifulSoup is None:
         return out
@@ -170,28 +170,33 @@ def fetch_82games_ratings() -> dict[str, dict]:
             headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"},
             timeout=15,
         )
-        print(f"82games HTTP status: {resp.status_code}")
+        print(f"82games HTTP status: {resp.status_code} (len={len(resp.text)})")
         if not resp.ok:
             return out
         soup = BeautifulSoup(resp.text, "html.parser")
         matched_groups = 0
+
         for tr in soup.find_all("tr"):
             cells = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
-            if len(cells) < 2:
+            if not cells:
                 continue
-            first_col = cells[0].lower()
+            row_text = " | ".join(cells)
+            row_lower = row_text.lower()
+
             matched_abbrs = []
             for abbr, terms in NBA_TEAM_ALIASES.items():
-                if any(re.search(rf"\b{re.escape(t)}\b", first_col) for t in terms):
+                if any(re.search(rf"\b{re.escape(t)}\b", row_lower) for t in terms):
                     matched_abbrs.append(abbr)
             if not matched_abbrs:
                 continue
+
             nums = []
-            for c in cells[1:]:
-                for token in re.findall(r"[-+]?\d+(?:\.\d+)?", c):
+            for c in cells:
+                for token in re.findall(r"[+-]\d+(?:\.\d+)?|\b\d+\.\d+\b", c):
                     val = float(token)
-                    if -25.0 <= val <= 25.0:
+                    if -25.0 <= val <= 25.0 and val != 0.0:
                         nums.append(val)
+
             if nums:
                 net_signal = max(-15.0, min(15.0, nums[0]))
                 nudge = round((net_signal / 15.0) * 1.5, 2)
@@ -199,6 +204,16 @@ def fetch_82games_ratings() -> dict[str, dict]:
                 for ab in matched_abbrs:
                     out[ab] = entry
                 matched_groups += 1
+
+        if matched_groups == 0:
+            sample_tr = [
+                " | ".join(td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"]))
+                for tr in soup.find_all("tr")[:8]
+            ]
+            sample_links = [a.get_text(" ", strip=True) for a in soup.find_all("a") if a.get_text(strip=True)][:12]
+            print(f"82games debug sample trs: {sample_tr}")
+            print(f"82games debug sample links: {sample_links}")
+
         print(f"82games integrated {matched_groups} team rating signals.")
     except Exception as e:
         print(f"82games fallback warning: {e}")
