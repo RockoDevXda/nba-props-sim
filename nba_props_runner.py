@@ -7,6 +7,11 @@ from collections import defaultdict
 from zoneinfo import ZoneInfo
 import requests
 
+try:
+    from bs4 import BeautifulSoup
+except Exception:
+    BeautifulSoup = None
+
 ODDS_API_KEY = os.getenv("ODDS_API_KEY", "").strip()
 
 ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
@@ -14,6 +19,7 @@ ESPN_TEAMS_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/t
 ESPN_TEAM_DETAIL_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}"
 ESPN_ROSTER_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}/roster"
 ESPN_GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{athlete_id}/gamelog"
+EIGHTY_TWO_GAMES_URL = "https://82games.com/"
 ODDS_GAMES_URL = "https://api.the-odds-api.com/v4/sports/basketball_nba/odds"
 ODDS_EVENT_URL = "https://api.the-odds-api.com/v4/sports/basketball_nba/events/{event_id}/odds"
 
@@ -35,6 +41,18 @@ BOOK_TITLE_ALIASES = {
     "prizepicks": "PrizePicks",
     "underdog": "Underdog",
     "hardrockbet": "Hard Rock Bet",
+}
+
+NBA_TEAM_ABBR_TO_CANON = {
+    "ATL": "atlanta hawks", "BOS": "boston celtics", "BKN": "brooklyn nets", "CHA": "charlotte hornets",
+    "CHI": "chicago bulls", "CLE": "cleveland cavaliers", "DAL": "dallas mavericks", "DEN": "denver nuggets",
+    "DET": "detroit pistons", "GS": "golden state warriors", "GSW": "golden state warriors",
+    "HOU": "houston rockets", "IND": "indiana pacers", "LAC": "la clippers", "LAL": "los angeles lakers",
+    "MEM": "memphis grizzlies", "MIA": "miami heat", "MIL": "milwaukee bucks", "MIN": "minnesota timberwolves",
+    "NO": "new orleans pelicans", "NOP": "new orleans pelicans", "NY": "new york knicks", "NYK": "new york knicks",
+    "OKC": "oklahoma city thunder", "ORL": "orlando magic", "PHI": "philadelphia 76ers", "PHX": "phoenix suns",
+    "POR": "portland trail blazers", "SAC": "sacramento kings", "SA": "san antonio spurs", "SAS": "san antonio spurs",
+    "TOR": "toronto raptors", "UTAH": "utah jazz", "UTA": "utah jazz", "WAS": "washington wizards", "WSH": "washington wizards",
 }
 
 
@@ -133,6 +151,50 @@ def compute_no_vig_and_best(book_offers: list[dict], model_prob_pct: float) -> d
         "no_vig_prob": round(no_vig_p * 100.0, 1),
         "market_ev_pct": calc_ev_pct(model_prob_pct, best_odds),
     }
+
+
+def fetch_82games_ratings() -> dict[str, dict]:
+    """Safely pulls team net/rating signals from 82games.com without failing slate runs."""
+    out = {}
+    if BeautifulSoup is None:
+        return out
+    try:
+        resp = requests.get(EIGHTY_TWO_GAMES_URL, headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
+        if not resp.ok:
+            return out
+        soup = BeautifulSoup(resp.text, "html.parser")
+        canon_by_alias = {v: v for v in NBA_TEAM_ABBR_TO_CANON.values()}
+        for abbr, canon in NBA_TEAM_ABBR_TO_CANON.items():
+            canon_by_alias[abbr.lower()] = canon
+
+        for tr in soup.find_all("tr"):
+            cells = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
+            if len(cells) < 2:
+                continue
+            row_blob = " ".join(cells).lower()
+            matched_canon = None
+            for alias, canon in canon_by_alias.items():
+                if len(alias) >= 4 and alias in row_blob:
+                    matched_canon = canon
+                    break
+            if not matched_canon:
+                continue
+            nums = []
+            for c in cells[1:]:
+                m = re.findall(r"[-+]?\d+(?:\.\d+)?", c)
+                for token in m:
+                    val = float(token)
+                    if -25.0 <= val <= 25.0:
+                        nums.append(val)
+            if nums:
+                # Bounded nudge in points (-1.5 to +1.5) based on net rating signal
+                net_signal = max(-15.0, min(15.0, nums[0]))
+                nudge = round((net_signal / 15.0) * 1.5, 2)
+                out[matched_canon] = {"net_nudge": nudge, "pace_nudge": round(nudge * 0.4, 2)}
+        print(f"82games integrated {len(out)} team rating signals.")
+    except Exception as e:
+        print(f"82games fallback warning: {e}")
+    return out
 
 
 def load_existing_json_list(path: str) -> list[dict]:
@@ -402,14 +464,17 @@ def fetch_odds_api_event_props(event_id: str) -> dict:
             ODDS_EVENT_URL.format(event_id=event_id),
             params={
                 "apiKey": ODDS_API_KEY,
-                "regions": "us",
+                "regions": "us,us_dfs",
                 "markets": ",".join(PROP_MARKET_MAP.keys()),
                 "oddsFormat": "american",
             },
             timeout=15,
         )
         print(f"Odds API event {event_id} props status: {resp.status_code}")
-        payload = resp.json() if resp.ok else {}
+        if not resp.ok:
+            print(f"Odds API props error body: {resp.text[:200]}")
+            return {}
+        payload = resp.json()
         return payload if isinstance(payload, dict) else {}
     except Exception as e:
         print(f"Odds API event {event_id} error: {e}")
@@ -540,6 +605,7 @@ def run_slate():
     events = fetch_slate_events(us_now)
     odds_games = fetch_odds_api_games()
     team_ratings = fetch_team_ratings_map()
+    eighty_two_map = fetch_82games_ratings()
 
     nba_games_slate = []
     nba_props_slate = []
@@ -569,10 +635,17 @@ def run_slate():
         h_rat = team_ratings.get(home_tid, {"ppg": 114.0, "oppg": 114.0, "pace": 99.0})
         a_rat = team_ratings.get(away_tid, {"ppg": 114.0, "oppg": 114.0, "pace": 99.0})
 
-        home_proj = round(((h_rat["ppg"] + a_rat["oppg"]) / 2.0) + 1.5, 1)
-        away_proj = round(((a_rat["ppg"] + h_rat["oppg"]) / 2.0) - 1.5, 1)
+        h_82 = eighty_two_map.get(normalize_name(home_team)) or eighty_two_map.get(NBA_TEAM_ABBR_TO_CANON.get(home_abbr.upper(), ""), {})
+        a_82 = eighty_two_map.get(normalize_name(away_team)) or eighty_two_map.get(NBA_TEAM_ABBR_TO_CANON.get(away_abbr.upper(), ""), {})
+
+        h_nudge = float(h_82.get("net_nudge", 0.0))
+        a_nudge = float(a_82.get("net_nudge", 0.0))
+        pace_nudge = float(h_82.get("pace_nudge", 0.0)) + float(a_82.get("pace_nudge", 0.0))
+
+        home_proj = round(((h_rat["ppg"] + a_rat["oppg"]) / 2.0) + 1.5 + h_nudge - (a_nudge * 0.5), 1)
+        away_proj = round(((a_rat["ppg"] + h_rat["oppg"]) / 2.0) - 1.5 + a_nudge - (h_nudge * 0.5), 1)
         total_proj = round(home_proj + away_proj, 1)
-        exp_pace = round((h_rat["pace"] + a_rat["pace"]) / 2.0, 1)
+        exp_pace = round(((h_rat["pace"] + a_rat["pace"]) / 2.0) + pace_nudge, 1)
 
         has_line = mkt_data["spread_pts"] is not None
         has_total = mkt_data["total_pts"] is not None
