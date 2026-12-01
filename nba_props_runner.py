@@ -43,16 +43,22 @@ BOOK_TITLE_ALIASES = {
     "hardrockbet": "Hard Rock Bet",
 }
 
-NBA_TEAM_ABBR_TO_CANON = {
-    "ATL": "atlanta hawks", "BOS": "boston celtics", "BKN": "brooklyn nets", "CHA": "charlotte hornets",
-    "CHI": "chicago bulls", "CLE": "cleveland cavaliers", "DAL": "dallas mavericks", "DEN": "denver nuggets",
-    "DET": "detroit pistons", "GS": "golden state warriors", "GSW": "golden state warriors",
-    "HOU": "houston rockets", "IND": "indiana pacers", "LAC": "la clippers", "LAL": "los angeles lakers",
-    "MEM": "memphis grizzlies", "MIA": "miami heat", "MIL": "milwaukee bucks", "MIN": "minnesota timberwolves",
-    "NO": "new orleans pelicans", "NOP": "new orleans pelicans", "NY": "new york knicks", "NYK": "new york knicks",
-    "OKC": "oklahoma city thunder", "ORL": "orlando magic", "PHI": "philadelphia 76ers", "PHX": "phoenix suns",
-    "POR": "portland trail blazers", "SAC": "sacramento kings", "SA": "san antonio spurs", "SAS": "san antonio spurs",
-    "TOR": "toronto raptors", "UTAH": "utah jazz", "UTA": "utah jazz", "WAS": "washington wizards", "WSH": "washington wizards",
+NBA_TEAM_ALIASES = {
+    "ATL": ["atlanta", "hawks"], "BOS": ["boston", "celtics"], "BKN": ["brooklyn", "nets"],
+    "CHA": ["charlotte", "hornets"], "CHI": ["chicago", "bulls"], "CLE": ["cleveland", "cavaliers", "cavs"],
+    "DAL": ["dallas", "mavericks", "mavs"], "DEN": ["denver", "nuggets"], "DET": ["detroit", "pistons"],
+    "GS": ["golden state", "warriors", "gsw"], "GSW": ["golden state", "warriors", "gsw"],
+    "HOU": ["houston", "rockets"], "IND": ["indiana", "pacers"], "LAC": ["clippers", "la clippers"],
+    "LAL": ["lakers", "la lakers"], "MEM": ["memphis", "grizzlies"], "MIA": ["miami", "heat"],
+    "MIL": ["milwaukee", "bucks"], "MIN": ["minnesota", "timberwolves", "wolves"],
+    "NO": ["new orleans", "pelicans", "nop"], "NOP": ["new orleans", "pelicans", "nop"],
+    "NY": ["new york", "knicks", "nyk"], "NYK": ["new york", "knicks", "nyk"],
+    "OKC": ["oklahoma city", "thunder"], "ORL": ["orlando", "magic"],
+    "PHI": ["philadelphia", "76ers", "sixers"], "PHX": ["phoenix", "suns"],
+    "POR": ["portland", "trail blazers", "blazers"], "SAC": ["sacramento", "kings"],
+    "SA": ["san antonio", "spurs", "sas"], "SAS": ["san antonio", "spurs", "sas"],
+    "TOR": ["toronto", "raptors"], "UTAH": ["utah", "jazz"], "UTA": ["utah", "jazz"],
+    "WAS": ["washington", "wizards", "wsh"], "WSH": ["washington", "wizards", "wsh"],
 }
 
 
@@ -154,44 +160,46 @@ def compute_no_vig_and_best(book_offers: list[dict], model_prob_pct: float) -> d
 
 
 def fetch_82games_ratings() -> dict[str, dict]:
-    """Safely pulls team net/rating signals from 82games.com without failing slate runs."""
+    """Pulls team rating/net signals from 82games.com by matching team nicknames & cities."""
     out = {}
     if BeautifulSoup is None:
         return out
     try:
-        resp = requests.get(EIGHTY_TWO_GAMES_URL, headers={"User-Agent": "Mozilla/5.0"}, timeout=12)
+        resp = requests.get(
+            EIGHTY_TWO_GAMES_URL,
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"},
+            timeout=15,
+        )
+        print(f"82games HTTP status: {resp.status_code}")
         if not resp.ok:
             return out
         soup = BeautifulSoup(resp.text, "html.parser")
-        canon_by_alias = {v: v for v in NBA_TEAM_ABBR_TO_CANON.values()}
-        for abbr, canon in NBA_TEAM_ABBR_TO_CANON.items():
-            canon_by_alias[abbr.lower()] = canon
-
+        matched_groups = 0
         for tr in soup.find_all("tr"):
             cells = [td.get_text(" ", strip=True) for td in tr.find_all(["td", "th"])]
             if len(cells) < 2:
                 continue
-            row_blob = " ".join(cells).lower()
-            matched_canon = None
-            for alias, canon in canon_by_alias.items():
-                if len(alias) >= 4 and alias in row_blob:
-                    matched_canon = canon
-                    break
-            if not matched_canon:
+            first_col = cells[0].lower()
+            matched_abbrs = []
+            for abbr, terms in NBA_TEAM_ALIASES.items():
+                if any(re.search(rf"\b{re.escape(t)}\b", first_col) for t in terms):
+                    matched_abbrs.append(abbr)
+            if not matched_abbrs:
                 continue
             nums = []
             for c in cells[1:]:
-                m = re.findall(r"[-+]?\d+(?:\.\d+)?", c)
-                for token in m:
+                for token in re.findall(r"[-+]?\d+(?:\.\d+)?", c):
                     val = float(token)
                     if -25.0 <= val <= 25.0:
                         nums.append(val)
             if nums:
-                # Bounded nudge in points (-1.5 to +1.5) based on net rating signal
                 net_signal = max(-15.0, min(15.0, nums[0]))
                 nudge = round((net_signal / 15.0) * 1.5, 2)
-                out[matched_canon] = {"net_nudge": nudge, "pace_nudge": round(nudge * 0.4, 2)}
-        print(f"82games integrated {len(out)} team rating signals.")
+                entry = {"net_nudge": nudge, "pace_nudge": round(nudge * 0.4, 2)}
+                for ab in matched_abbrs:
+                    out[ab] = entry
+                matched_groups += 1
+        print(f"82games integrated {matched_groups} team rating signals.")
     except Exception as e:
         print(f"82games fallback warning: {e}")
     return out
@@ -635,12 +643,19 @@ def run_slate():
         h_rat = team_ratings.get(home_tid, {"ppg": 114.0, "oppg": 114.0, "pace": 99.0})
         a_rat = team_ratings.get(away_tid, {"ppg": 114.0, "oppg": 114.0, "pace": 99.0})
 
-        h_82 = eighty_two_map.get(normalize_name(home_team)) or eighty_two_map.get(NBA_TEAM_ABBR_TO_CANON.get(home_abbr.upper(), ""), {})
-        a_82 = eighty_two_map.get(normalize_name(away_team)) or eighty_two_map.get(NBA_TEAM_ABBR_TO_CANON.get(away_abbr.upper(), ""), {})
+        h_82 = eighty_two_map.get(home_abbr.upper(), {})
+        a_82 = eighty_two_map.get(away_abbr.upper(), {})
 
         h_nudge = float(h_82.get("net_nudge", 0.0))
         a_nudge = float(a_82.get("net_nudge", 0.0))
         pace_nudge = float(h_82.get("pace_nudge", 0.0)) + float(a_82.get("pace_nudge", 0.0))
+
+        eighty_two_parts = []
+        if abs(h_nudge) >= 0.15:
+            eighty_two_parts.append(f"{home_abbr} {h_nudge:+.1f}")
+        if abs(a_nudge) >= 0.15:
+            eighty_two_parts.append(f"{away_abbr} {a_nudge:+.1f}")
+        eighty_two_note = f"82G: {' • '.join(eighty_two_parts)}" if eighty_two_parts else ""
 
         home_proj = round(((h_rat["ppg"] + a_rat["oppg"]) / 2.0) + 1.5 + h_nudge - (a_nudge * 0.5), 1)
         away_proj = round(((a_rat["ppg"] + h_rat["oppg"]) / 2.0) - 1.5 + a_nudge - (h_nudge * 0.5), 1)
@@ -745,6 +760,7 @@ def run_slate():
             "total_no_vig_prob": tot_meta["no_vig_prob"],
             "total_market_ev_pct": tot_meta["market_ev_pct"],
             "game_total": over_under,
+            "eighty_two_note": eighty_two_note,
             "generated_at": generated_at,
         })
 
@@ -839,6 +855,7 @@ def run_slate():
                 "all_props": all_props,
                 "alt_props": [],
                 "tags": [best_prop["best_book"], f"No-Vig {fmt_american(best_prop['no_vig_odds'])}"],
+                "eighty_two_note": eighty_two_note,
                 "generated_at": generated_at,
             })
 
