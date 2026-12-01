@@ -780,16 +780,12 @@ def run_slate():
             props_by_player[offer_p_norm].append((stat_code, line_val, book_dict))
 
         for p_norm, player_market_entries in props_by_player.items():
-            p_info = roster.get(p_norm) or {
-                "id": p_norm,
-                "player": odds_display_names.get(p_norm) or p_norm.title(),
-                "team": away_abbr,
-            }
+            p_info = roster.get(p_norm)
+            if not p_info or not str(p_info.get("id", "")).isdigit():
+                continue
 
-            glog = fetch_player_last10_logs(p_info["id"]) if str(p_info["id"]).isdigit() else {
-                "games": 0, "avg_min": 0.0, "stats": {}
-            }
-            if glog["games"] >= 3 and glog["avg_min"] > 0 and glog["avg_min"] < 10.0:
+            glog = fetch_player_last10_logs(p_info["id"])
+            if glog["games"] < 3 or glog["avg_min"] < 10.0:
                 continue
 
             opp_abbr = away_abbr if p_info["team"] == home_abbr else home_abbr
@@ -797,7 +793,9 @@ def run_slate():
 
             for stat_code, line_val, book_dict in player_market_entries:
                 vals = glog["stats"].get(stat_code) or []
-                mu, sd = mean_and_std(vals) if vals else (round(line_val + 0.5, 1), max(1.5, round(line_val * 0.22, 1)))
+                if not vals:
+                    continue
+                mu, sd = mean_and_std(vals)
 
                 over_offers = []
                 under_offers = []
@@ -849,7 +847,7 @@ def run_slate():
                 "opponent": opp_abbr,
                 "game_id": espn_gid,
                 "game_total": over_under,
-                "avg_min": glog["avg_min"] if glog["avg_min"] > 0 else 28.0,
+                "avg_min": glog["avg_min"],
                 "has_under": has_under,
                 "best_prop": best_prop,
                 "all_props": all_props,
