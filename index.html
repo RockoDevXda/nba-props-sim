@@ -146,6 +146,44 @@
     }
     .stat-box span { display: block; font-size: 0.7rem; color: var(--muted); }
     .stat-box strong { font-size: 0.95rem; color: var(--text); }
+    .prop-collapse > summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0e1420;
+      border: 1px solid var(--border);
+      padding: 7px 10px;
+      border-radius: 7px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--blue);
+      user-select: none;
+    }
+    .prop-collapse > summary::-webkit-details-marker { display: none; }
+    .prop-arrow {
+      display: inline-block;
+      transition: transform 0.18s ease;
+      font-size: 0.85rem;
+    }
+    .prop-collapse[open] .prop-arrow { transform: rotate(180deg); }
+    .prop-groups {
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .prop-group-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 5px;
+      padding-bottom: 2px;
+      border-bottom: 1px solid #1e293b;
+    }
     .prop-rows { display: flex; flex-direction: column; gap: 6px; }
     .prop-row {
       display: flex;
@@ -246,7 +284,7 @@
 <header>
   <div class="header-inner">
     <div class="brand">
-      <h1>🏀 PickPulse • NBA Props Monte Carlo Simulator <span class="badge-live" id="statusBadge">LIVE + 82GAMES</span></h1>
+      <h1>🏀 PickPulse • NBA Props Monte Carlo Simulator <span class="badge-live" id="statusBadge">LIVE + BBR</span></h1>
       <div class="sub" id="slateSubtitle">Loading nba_props_slate.json...</div>
     </div>
     <button onclick="rerunAll()">↻ Re-Simulate Props</button>
@@ -300,6 +338,13 @@
   let players = [];
   let simCache = {};
   let slip = [];
+
+  const STAT_SECTIONS = [
+    { code: "PTS", title: "Points" },
+    { code: "AST", title: "Assists" },
+    { code: "REB", title: "Rebounds" },
+    { code: "PRA", title: "Points + Rebounds + Assists (PRA)" }
+  ];
 
   function gaussianRandom(mean = 0, stdev = 1) {
     const u = 1 - Math.random();
@@ -377,8 +422,8 @@
 
     const markets = [
       { stat: "PTS", line: p.lines.PTS, proj: +(sPts / runs).toFixed(1), prob: +(oPts / runs * 100).toFixed(1) },
-      { stat: "REB", line: p.lines.REB, proj: +(sReb / runs).toFixed(1), prob: +(oReb / runs * 100).toFixed(1) },
       { stat: "AST", line: p.lines.AST, proj: +(sAst / runs).toFixed(1), prob: +(oAst / runs * 100).toFixed(1) },
+      { stat: "REB", line: p.lines.REB, proj: +(sReb / runs).toFixed(1), prob: +(oReb / runs * 100).toFixed(1) },
       { stat: "PRA", line: p.lines.PRA, proj: +((sPts + sReb + sAst) / runs).toFixed(1), prob: +(oPra / runs * 100).toFixed(1) },
     ];
     const best = markets.reduce((a, b) => (b.prob > a.prob ? b : a), markets[0]);
@@ -386,8 +431,8 @@
     simCache[String(p.id)] = {
       avgMin: +avgMin.toFixed(1),
       projPts: markets[0].proj,
-      projReb: markets[1].proj,
-      projAst: markets[2].proj,
+      projAst: markets[1].proj,
+      projReb: markets[2].proj,
       proj3pm: +(s3pm / runs).toFixed(1),
       projPra: markets[3].proj,
       markets,
@@ -529,6 +574,32 @@
         ? `<span class="bump-pill">⚡ +${p.usage_bump_pct}% Usg (${(p.out_teammates || []).join(", ")} Out)</span>`
         : tagBadge;
 
+      const groupedHtml = STAT_SECTIONS.map(sec => {
+        const m = sim.markets.find(x => x.stat === sec.code);
+        if (!m) return "";
+        const active = slip.some(s => s.key === `${pid}-${m.stat}`);
+        const isBest = m.stat === sim.best.stat;
+        return `
+          <div>
+            <div class="prop-group-label">${sec.title}</div>
+            <div class="prop-rows">
+              <div class="prop-row ${isBest ? 'best' : ''}">
+                <div>
+                  <strong>Over</strong>
+                  <input class="prop-line-input" type="number" step="0.5" value="${m.line}" onchange="updateLine('${pid}','${m.stat}',this.value)" />
+                  <strong>${m.stat}</strong>
+                  <span style="color:var(--muted); margin-left:6px;">Sim: ${m.proj}</span>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px;">
+                  <span style="font-weight:700; color:${m.prob >= 55 ? 'var(--green)' : 'var(--text)'};">${m.prob}% (${probToAmerican(m.prob)})</span>
+                  <button class="${active ? 'primary' : ''}" onclick="togglePropSlip('${pid}','${m.stat}')">${active ? '✓' : '+ Slip'}</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
       return `
         <article class="card ${inSlip ? 'in-slip' : ''}">
           <div class="card-top">
@@ -544,31 +615,18 @@
           </div>
           <div class="stat-strip">
             <div class="stat-box"><span>PTS</span><strong>${sim.projPts}</strong></div>
-            <div class="stat-box"><span>REB</span><strong>${sim.projReb}</strong></div>
             <div class="stat-box"><span>AST</span><strong>${sim.projAst}</strong></div>
+            <div class="stat-box"><span>REB</span><strong>${sim.projReb}</strong></div>
             <div class="stat-box"><span>3PM</span><strong>${sim.proj3pm}</strong></div>
             <div class="stat-box"><span>PRA</span><strong>${sim.projPra}</strong></div>
           </div>
-          <div class="prop-rows">
-            ${sim.markets.map(m => {
-              const active = slip.some(s => s.key === `${pid}-${m.stat}`);
-              const isBest = m.stat === sim.best.stat;
-              return `
-                <div class="prop-row ${isBest ? 'best' : ''}">
-                  <div>
-                    <strong>Over</strong>
-                    <input class="prop-line-input" type="number" step="0.5" value="${m.line}" onchange="updateLine('${pid}','${m.stat}',this.value)" />
-                    <strong>${m.stat}</strong>
-                    <span style="color:var(--muted); margin-left:6px;">Sim: ${m.proj}</span>
-                  </div>
-                  <div style="display:flex; align-items:center; gap:8px;">
-                    <span style="font-weight:700; color:${m.prob >= 55 ? 'var(--green)' : 'var(--text)'};">${m.prob}% (${probToAmerican(m.prob)})</span>
-                    <button class="${active ? 'primary' : ''}" onclick="togglePropSlip('${pid}','${m.stat}')">${active ? '✓' : '+ Slip'}</button>
-                  </div>
-                </div>
-              `;
-            }).join("")}
-          </div>
+          <details class="prop-collapse" ${inSlip || filter === "slip" ? "open" : ""}>
+            <summary>
+              <span>Best: ${sim.best.stat} (${sim.best.prob}%) • View All Prop Categories</span>
+              <span class="prop-arrow">▾</span>
+            </summary>
+            <div class="prop-groups">${groupedHtml}</div>
+          </details>
           <canvas class="hist" id="hist-${pid}"></canvas>
           <div class="tweak-drawer" id="tw-${pid}">
             <label>Minutes Adjustment (${p.min_adj || 0} min):
