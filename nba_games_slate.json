@@ -12,10 +12,10 @@
     "has_total": false,
     "market_line": "PK",
     "over_under": 0.0,
-    "away_proj": 111.6,
-    "home_proj": 112.8,
-    "total_proj": 224.4,
-    "exp_pace": 95.2,
+    "away_proj": 111.1,
+    "home_proj": 112.7,
+    "total_proj": 223.8,
+    "exp_pace": 95.1,
     "edge_pts": 0.0,
     "total_edge_pts": 0.0,
     "spread_pick": "DET PK",
@@ -23,7 +23,7 @@
     "spread_cover_pct": 50.0,
     "total_cover_pct": 50.0,
     "favored_team": "DET",
-    "favored_prob": 54.2,
+    "favored_prob": 55.5,
     "best_book": "Consensus (-110)",
     "best_odds": -110,
     "no_vig_odds": -110,
@@ -36,7 +36,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: DET +0.5 | MEM +0.8",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910077",
@@ -51,10 +51,10 @@
     "has_total": false,
     "market_line": "PK",
     "over_under": 0.0,
-    "away_proj": 112.2,
-    "home_proj": 115.9,
-    "total_proj": 228.1,
-    "exp_pace": 96.0,
+    "away_proj": 111.8,
+    "home_proj": 115.6,
+    "total_proj": 227.4,
+    "exp_pace": 95.9,
     "edge_pts": 0.0,
     "total_edge_pts": 0.0,
     "spread_pick": "PHI PK",
@@ -62,7 +62,7 @@
     "spread_cover_pct": 50.0,
     "total_cover_pct": 50.0,
     "favored_team": "PHI",
-    "favored_prob": 62.6,
+    "favored_prob": 62.9,
     "best_book": "Consensus (-110)",
     "best_odds": -110,
     "no_vig_odds": -110,
@@ -75,7 +75,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910078",
@@ -114,7 +114,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: BOS +0.8 | CHA -1.3",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910079",
@@ -153,7 +153,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: DAL +0.1 | ORL -0.4",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910080",
@@ -192,7 +192,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: MIL -1.0 | NY +0.6",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910081",
@@ -231,7 +231,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: NO -0.8 | LAL +0.7",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910082",
@@ -270,7 +270,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: OKC +0.3 | BKN -1.3",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910085",
@@ -285,9 +285,9 @@
     "has_total": false,
     "market_line": "PK",
     "over_under": 0.0,
-    "away_proj": 109.0,
-    "home_proj": 117.6,
-    "total_proj": 226.6,
+    "away_proj": 109.2,
+    "home_proj": 117.1,
+    "total_proj": 226.3,
     "exp_pace": 95.8,
     "edge_pts": 0.0,
     "total_edge_pts": 0.0,
@@ -296,7 +296,7 @@
     "spread_cover_pct": 50.0,
     "total_cover_pct": 50.0,
     "favored_team": "ATL",
-    "favored_prob": 77.3,
+    "favored_prob": 75.4,
     "best_book": "Consensus (-110)",
     "best_odds": -110,
     "no_vig_odds": -110,
@@ -309,7 +309,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: ATL +0.3 | IND -0.6",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910088",
@@ -348,7 +348,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: SA +1.3",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910083",
@@ -387,7 +387,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: SAC -1.2",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910084",
@@ -426,7 +426,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: LAC -0.8 | MIN +1.3",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910068",
@@ -436,7 +436,7 @@
     "home_abbr": "CLE",
     "away_short": "IND",
     "home_short": "CLE",
-    "tipoff": "7:21 - 2nd",
+    "tipoff": "Final",
     "has_line": true,
     "has_total": true,
     "market_line": "CLE -1.5",
@@ -465,7 +465,7 @@
     "total_market_ev_pct": 24.0,
     "game_total": 234.5,
     "eighty_two_note": "BBR: IND -0.6",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910069",
@@ -475,7 +475,7 @@
     "home_abbr": "PHI",
     "away_short": "MEM",
     "home_short": "PHI",
-    "tipoff": "5:02 - 2nd",
+    "tipoff": "Final",
     "has_line": true,
     "has_total": true,
     "market_line": "PHI -3.5",
@@ -504,7 +504,7 @@
     "total_market_ev_pct": 9.2,
     "game_total": 226.5,
     "eighty_two_note": "BBR: MEM +0.8",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910070",
@@ -514,7 +514,7 @@
     "home_abbr": "MIA",
     "away_short": "ATL",
     "home_short": "MIA",
-    "tipoff": "6:34 - 1st",
+    "tipoff": "Final",
     "has_line": true,
     "has_total": true,
     "market_line": "MIA -3.5",
@@ -543,7 +543,7 @@
     "total_market_ev_pct": 20.0,
     "game_total": 236.5,
     "eighty_two_note": "BBR: MIA +0.2 \u2022 ATL +0.3",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910071",
@@ -553,7 +553,7 @@
     "home_abbr": "CHI",
     "away_short": "NY",
     "home_short": "CHI",
-    "tipoff": "12/1 - 8:00 PM EST",
+    "tipoff": "3:18 - 4th",
     "has_line": true,
     "has_total": true,
     "market_line": "CHI +8.5",
@@ -582,7 +582,7 @@
     "total_market_ev_pct": 28.5,
     "game_total": 220.5,
     "eighty_two_note": "BBR: CHI -0.7 \u2022 NY +0.6",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910072",
@@ -592,7 +592,7 @@
     "home_abbr": "HOU",
     "away_short": "TOR",
     "home_short": "HOU",
-    "tipoff": "12/1 - 8:30 PM EST",
+    "tipoff": "End of 3rd",
     "has_line": true,
     "has_total": true,
     "market_line": "HOU -5.5",
@@ -621,7 +621,7 @@
     "total_market_ev_pct": 61.6,
     "game_total": 214.5,
     "eighty_two_note": "BBR: HOU +1.3",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910073",
@@ -631,7 +631,7 @@
     "home_abbr": "PHX",
     "away_short": "LAC",
     "home_short": "PHX",
-    "tipoff": "12/1 - 9:00 PM EST",
+    "tipoff": "Halftime",
     "has_line": true,
     "has_total": true,
     "market_line": "PHX -6.5",
@@ -660,7 +660,7 @@
     "total_market_ev_pct": 21.8,
     "game_total": 222.5,
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910075",
@@ -670,7 +670,7 @@
     "home_abbr": "GS",
     "away_short": "UTAH",
     "home_short": "GS",
-    "tipoff": "12/1 - 10:00 PM EST",
+    "tipoff": "7:49 - 1st",
     "has_line": true,
     "has_total": true,
     "market_line": "GS -4.5",
@@ -699,7 +699,7 @@
     "total_market_ev_pct": 43.4,
     "game_total": 215.5,
     "eighty_two_note": "BBR: UTAH -0.5",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   },
   {
     "id": "401910074",
@@ -738,6 +738,6 @@
     "total_market_ev_pct": 50.7,
     "game_total": 216.5,
     "eighty_two_note": "BBR: POR +1.1 \u2022 MIN +1.3",
-    "generated_at": "Dec 01, 07:53 PM ET"
+    "generated_at": "Dec 01, 10:21 PM ET"
   }
 ]
