@@ -212,7 +212,6 @@ def fetch_bbr_team_ratings() -> dict[str, dict]:
             if not matched_abbrs:
                 continue
 
-            # Ratings table includes NRtg/NRtg/A values typically in [-20, +20]
             nums = []
             for c in cells[7:]:
                 m = re.match(r"^[-+]?\d+(?:\.\d+)?$", c.strip())
@@ -221,7 +220,6 @@ def fetch_bbr_team_ratings() -> dict[str, dict]:
                     if -20.0 <= val <= 20.0:
                         nums.append(val)
             if nums:
-                # Last numeric rating column is typically adjusted net rating (NRtg/A)
                 net_rtg = max(-12.0, min(12.0, nums[-1]))
                 nudge = round((net_rtg / 12.0) * 1.5, 2)
                 entry = {"nudge": nudge, "nrtg": round(net_rtg, 1)}
@@ -233,6 +231,16 @@ def fetch_bbr_team_ratings() -> dict[str, dict]:
     except Exception as e:
         print(f"BBR ratings fallback warning: {e}")
     return out
+
+
+def build_bbr_rating_note(home_abbr: str, h_nudge: float, away_abbr: str, a_nudge: float) -> str:
+    """Formats BBR nudges for both teams when active (>= 0.15 pts), ordering home then away."""
+    parts = []
+    if abs(h_nudge) >= 0.15:
+        parts.append(f"{home_abbr} {h_nudge:+.1f}")
+    if abs(a_nudge) >= 0.15:
+        parts.append(f"{away_abbr} {a_nudge:+.1f}")
+    return f"BBR: {' | '.join(parts)}" if parts else ""
 
 
 def load_existing_json_list(path: str) -> list[dict]:
@@ -678,12 +686,7 @@ def run_slate():
         h_nudge = float(h_bbr.get("nudge", 0.0))
         a_nudge = float(a_bbr.get("nudge", 0.0))
 
-        bbr_parts = []
-        if abs(h_nudge) >= 0.15:
-            bbr_parts.append(f"{home_abbr} {h_nudge:+.1f}")
-        if abs(a_nudge) >= 0.15:
-            bbr_parts.append(f"{away_abbr} {a_nudge:+.1f}")
-        rating_note = f"BBR: {' • '.join(bbr_parts)}" if bbr_parts else ""
+        rating_note = build_bbr_rating_note(home_abbr, h_nudge, away_abbr, a_nudge)
 
         home_proj = round(((h_rat["ppg"] + a_rat["oppg"]) / 2.0) + 1.5 + h_nudge - (a_nudge * 0.5), 1)
         away_proj = round(((a_rat["ppg"] + h_rat["oppg"]) / 2.0) - 1.5 + a_nudge - (h_nudge * 0.5), 1)
