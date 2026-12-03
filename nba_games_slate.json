@@ -13,8 +13,8 @@
     "market_line": "PK",
     "over_under": 0.0,
     "away_proj": 110.7,
-    "home_proj": 119.6,
-    "total_proj": 230.3,
+    "home_proj": 119.5,
+    "total_proj": 230.2,
     "exp_pace": 96.5,
     "edge_pts": 0.0,
     "total_edge_pts": 0.0,
@@ -23,7 +23,7 @@
     "spread_cover_pct": 50.0,
     "total_cover_pct": 50.0,
     "favored_team": "MIA",
-    "favored_prob": 78.1,
+    "favored_prob": 77.8,
     "best_book": "Consensus (-110)",
     "best_odds": -110,
     "no_vig_odds": -110,
@@ -36,7 +36,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: MIA +0.2 | WSH -1.0",
-    "generated_at": "Dec 03, 03:02 AM ET"
+    "generated_at": "Dec 03, 01:20 PM ET"
   },
   {
     "id": "401910087",
@@ -75,7 +75,7 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: CHI -0.6 | CLE -0.2",
-    "generated_at": "Dec 03, 03:02 AM ET"
+    "generated_at": "Dec 03, 01:20 PM ET"
   },
   {
     "id": "401910089",
@@ -114,6 +114,6 @@
     "total_market_ev_pct": -4.5,
     "game_total": 0.0,
     "eighty_two_note": "BBR: POR +1.0 | UTAH -0.5",
-    "generated_at": "Dec 03, 03:02 AM ET"
+    "generated_at": "Dec 03, 01:20 PM ET"
   }
 ]
