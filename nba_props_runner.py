@@ -20,17 +20,18 @@ ESPN_TEAMS_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/t
 ESPN_TEAM_DETAIL_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}"
 ESPN_ROSTER_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}/roster"
 ESPN_GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{athlete_id}/gamelog"
+PRIZEPICKS_PROJECTIONS_URL = "https://api.prizepicks.com/projections"
 BBR_RATINGS_URL = "https://www.basketball-reference.com/leagues/NBA_2027_ratings.html"
 ODDS_GAMES_URL = "https://api.the-odds-api.com/v4/sports/basketball_nba/odds"
-ODDS_EVENT_URL = "https://api.the-odds-api.com/v4/sports/basketball_nba/events/{event_id}/odds"
 HISTORY_FILE = "recap_history.json"
 
-PROP_MARKET_MAP = {
-    "player_points": ("PTS", "Pts"),
-    "player_rebounds": ("REB", "Reb"),
-    "player_assists": ("AST", "Ast"),
-    "player_threes": ("3PM", "3PM"),
-    "player_points_rebounds_assists": ("PRA", "PRA"),
+PRIZEPICKS_STAT_MAP = {
+    "points": ("PTS", "Pts"),
+    "rebounds": ("REB", "Reb"),
+    "assists": ("AST", "Ast"),
+    "3-pt made": ("3PM", "3PM"),
+    "3-pointers made": ("3PM", "3PM"),
+    "pts+rebs+asts": ("PRA", "PRA"),
 }
 
 BOOK_TITLE_ALIASES = {
@@ -84,12 +85,39 @@ NBA_TEAM_ALIASES = {
     "WSH": ["washington wizards", "wizards", "wsh"],
 }
 
+BROWSER_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "Accept": "application/json, text/plain, */*",
+    "Referer": "https://app.prizepicks.com/",
+}
+
 
 def normalize_name(name: str) -> str:
     s = (name or "").lower().replace(".", "").replace("'", "").replace("-", " ")
     s = re.sub(r"[^a-z0-9\s]", "", s)
     s = re.sub(r"\b(jr|sr|ii|iii|iv|v)\b", "", s)
     return re.sub(r"\s+", " ", s).strip()
+
+
+def _parse_stat_num(raw_val) -> float:
+    if raw_val is None:
+        return 0.0
+    s = str(raw_val).strip()
+    if not s or s in ("--", "-"):
+        return 0.0
+    if ":" in s:
+        parts = s.split(":")
+        try:
+            mins = float(parts[0])
+            secs = float(parts[1]) / 60.0 if len(parts) > 1 else 0.0
+            return mins + secs
+        except ValueError:
+            return 0.0
+    head = s.split("-")[0].strip()
+    try:
+        return float(head)
+    except ValueError:
+        return 0.0
 
 
 def format_book_name(key: str, title: str = "") -> str:
@@ -146,7 +174,7 @@ def calc_side_prob_pct(proj_mean: float, line_val: float, side: str, std_val: fl
 def compute_no_vig_and_best(book_offers: list[dict], model_prob_pct: float) -> dict:
     if not book_offers:
         return {
-            "best_book": "Consensus (-110)",
+            "best_book": "PrizePicks (-110)",
             "best_odds": -110,
             "no_vig_odds": -110,
             "no_vig_prob": 50.0,
@@ -433,14 +461,13 @@ def fetch_player_last10_logs(athlete_id: str) -> dict:
 
         mins, pts_l, reb_l, ast_l, tpm_l, pra_l = [], [], [], [], [], []
         for s in last10:
-            m_val = float(s[i_min]) if 0 <= i_min < len(s) and str(s[i_min]).replace(".", "", 1).isdigit() else 0.0
+            m_val = _parse_stat_num(s[i_min]) if 0 <= i_min < len(s) else 0.0
             if m_val <= 0:
                 continue
-            p_val = float(s[i_pts]) if 0 <= i_pts < len(s) and str(s[i_pts]).replace(".", "", 1).isdigit() else 0.0
-            r_val = float(s[i_reb]) if 0 <= i_reb < len(s) and str(s[i_reb]).replace(".", "", 1).isdigit() else 0.0
-            a_val = float(s[i_ast]) if 0 <= i_ast < len(s) and str(s[i_ast]).replace(".", "", 1).isdigit() else 0.0
-            raw_3 = str(s[i_3pm]) if 0 <= i_3pm < len(s) else "0"
-            t_val = float(raw_3.split("-")[0]) if raw_3.split("-")[0].replace(".", "", 1).isdigit() else 0.0
+            p_val = _parse_stat_num(s[i_pts]) if 0 <= i_pts < len(s) else 0.0
+            r_val = _parse_stat_num(s[i_reb]) if 0 <= i_reb < len(s) else 0.0
+            a_val = _parse_stat_num(s[i_ast]) if 0 <= i_ast < len(s) else 0.0
+            t_val = _parse_stat_num(s[i_3pm]) if 0 <= i_3pm < len(s) else 0.0
 
             mins.append(m_val)
             pts_l.append(p_val)
@@ -494,9 +521,76 @@ def build_streak_info(vals: list[float], line_val: float, side: str) -> tuple[st
     return "".join(flags), f"{hits}/{len(flags)}", hits
 
 
+def fetch_prizepicks_nba_props() -> dict[tuple[str, str, float], dict]:
+    """Fetches live NBA player prop lines from PrizePicks public projections feed (free, no API key)."""
+    grouped = defaultdict(dict)
+    try:
+        resp = requests.get(
+            PRIZEPICKS_PROJECTIONS_URL,
+            params={"league_id": 7, "per_page": 250, "single_stat": "true"},
+            headers=BROWSER_HEADERS,
+            timeout=15,
+        )
+        print(f"PrizePicks NBA projections status: {resp.status_code}")
+        if not resp.ok:
+            print(f"PrizePicks response preview: {resp.text[:200]}")
+            return grouped
+        payload = resp.json() if resp.text else {}
+        if not isinstance(payload, dict):
+            return grouped
+
+        players_by_id = {}
+        for item in (payload.get("included") or []):
+            if not isinstance(item, dict):
+                continue
+            if item.get("type") == "new_player":
+                attrs = item.get("attributes") or {}
+                pname = str(attrs.get("display_name") or attrs.get("name") or "").strip()
+                if pname:
+                    players_by_id[str(item.get("id"))] = pname
+
+        count = 0
+        for proj in (payload.get("data") or []):
+            if not isinstance(proj, dict):
+                continue
+            attrs = proj.get("attributes") or {}
+            if str(attrs.get("odds_type") or "standard").lower() != "standard":
+                continue
+            stat_key = str(attrs.get("stat_type") or "").lower().strip()
+            mapped = PRIZEPICKS_STAT_MAP.get(stat_key)
+            if not mapped:
+                continue
+            stat_code, _ = mapped
+            line_raw = attrs.get("line_score")
+            if line_raw is None:
+                continue
+            line_val = float(line_raw)
+            if line_val <= 0:
+                continue
+
+            rel_player = (((proj.get("relationships") or {}).get("new_player") or {}).get("data") or {})
+            pid = str(rel_player.get("id") or "")
+            raw_name = players_by_id.get(pid) or str(attrs.get("description") or "")
+            p_norm = normalize_name(raw_name)
+            if not p_norm:
+                continue
+
+            grouped[(p_norm, stat_code, line_val)]["PrizePicks"] = {
+                "book": "PrizePicks",
+                "over_odds": -110,
+                "under_odds": -110,
+            }
+            count += 1
+
+        print(f"PrizePicks parsed {count} NBA standard prop lines.")
+    except Exception as e:
+        print(f"PrizePicks NBA fetch error: {e}")
+    return grouped
+
+
 def fetch_odds_api_games() -> list[dict]:
     if not ODDS_API_KEY:
-        print("ODDS_API_KEY not set; skipping live Odds API lines.")
+        print("ODDS_API_KEY not set; using ESPN game lines.")
         return []
     try:
         resp = requests.get(
@@ -510,36 +604,14 @@ def fetch_odds_api_games() -> list[dict]:
             timeout=15,
         )
         print(f"Odds API games status: {resp.status_code}")
-        data = resp.json() if resp.ok else []
+        if not resp.ok:
+            print(f"Odds API games skipped ({resp.status_code}); falling back to ESPN odds.")
+            return []
+        data = resp.json()
         return data if isinstance(data, list) else []
     except Exception as e:
         print(f"Odds API games error: {e}")
         return []
-
-
-def fetch_odds_api_event_props(event_id: str) -> dict:
-    if not ODDS_API_KEY or not event_id:
-        return {}
-    try:
-        resp = requests.get(
-            ODDS_EVENT_URL.format(event_id=event_id),
-            params={
-                "apiKey": ODDS_API_KEY,
-                "regions": "us,us_dfs",
-                "markets": ",".join(PROP_MARKET_MAP.keys()),
-                "oddsFormat": "american",
-            },
-            timeout=15,
-        )
-        print(f"Odds API event {event_id} props status: {resp.status_code}")
-        if not resp.ok:
-            print(f"Odds API props error body: {resp.text[:200]}")
-            return {}
-        payload = resp.json()
-        return payload if isinstance(payload, dict) else {}
-    except Exception as e:
-        print(f"Odds API event {event_id} error: {e}")
-        return {}
 
 
 def match_odds_event(home_team: str, away_team: str, odds_games: list[dict]) -> dict | None:
@@ -557,7 +629,39 @@ def match_odds_event(home_team: str, away_team: str, odds_games: list[dict]) -> 
     return None
 
 
-def extract_real_game_markets(odds_event: dict | None) -> dict:
+def extract_espn_fallback_markets(comp: dict) -> dict:
+    spread_pts = None
+    total_pts = None
+    home_sp_offers = []
+    away_sp_offers = []
+    over_offers = []
+    under_offers = []
+
+    odds_list = comp.get("odds") or []
+    odds_info = odds_list[0] if isinstance(odds_list, list) and odds_list and isinstance(odds_list[0], dict) else {}
+    if odds_info:
+        raw_sp = odds_info.get("spread")
+        if raw_sp is not None and str(raw_sp).strip() not in ("", "0", "0.0"):
+            spread_pts = float(raw_sp)
+            home_sp_offers.append({"book": "ESPN", "price": -110, "opp_price": -110})
+            away_sp_offers.append({"book": "ESPN", "price": -110, "opp_price": -110})
+        raw_ou = odds_info.get("overUnder")
+        if raw_ou is not None and float(raw_ou) > 150.0:
+            total_pts = float(raw_ou)
+            over_offers.append({"book": "ESPN", "price": -110, "opp_price": -110})
+            under_offers.append({"book": "ESPN", "price": -110, "opp_price": -110})
+
+    return {
+        "spread_pts": spread_pts,
+        "total_pts": total_pts,
+        "home_sp_offers": home_sp_offers,
+        "away_sp_offers": away_sp_offers,
+        "over_offers": over_offers,
+        "under_offers": under_offers,
+    }
+
+
+def extract_real_game_markets(odds_event: dict | None, espn_comp: dict) -> dict:
     spread_pts = None
     total_pts = None
     home_sp_offers = []
@@ -610,6 +714,9 @@ def extract_real_game_markets(odds_event: dict | None) -> dict:
                             "opp_price": int(o_out["price"]) if o_out and o_out.get("price") is not None else None,
                         })
 
+    if spread_pts is None and total_pts is None:
+        return extract_espn_fallback_markets(espn_comp)
+
     return {
         "spread_pts": spread_pts,
         "total_pts": total_pts,
@@ -618,37 +725,6 @@ def extract_real_game_markets(odds_event: dict | None) -> dict:
         "over_offers": over_offers,
         "under_offers": under_offers,
     }
-
-
-def extract_real_player_props(event_props_payload: dict) -> tuple[dict, dict[str, str]]:
-    grouped = defaultdict(lambda: defaultdict(lambda: {"over_odds": None, "under_odds": None}))
-    display_names = {}
-
-    for bm in (event_props_payload.get("bookmakers") or []):
-        book_label = format_book_name(bm.get("key", ""), bm.get("title", ""))
-        for mkt in (bm.get("markets") or []):
-            m_key = mkt.get("key")
-            if m_key not in PROP_MARKET_MAP:
-                continue
-            stat_code, _ = PROP_MARKET_MAP[m_key]
-            for out in (mkt.get("outcomes") or []):
-                raw_name = out.get("description") or out.get("name") or ""
-                p_norm = normalize_name(raw_name)
-                point = out.get("point")
-                price = out.get("price")
-                if not p_norm or point is None or price is None:
-                    continue
-                display_names[p_norm] = raw_name
-                line_val = float(point)
-                side_lbl = (out.get("name") or "").lower()
-                bucket = grouped[(p_norm, stat_code, line_val)][book_label]
-                bucket["book"] = book_label
-                if "over" in side_lbl:
-                    bucket["over_odds"] = int(price)
-                elif "under" in side_lbl:
-                    bucket["under_odds"] = int(price)
-
-    return grouped, display_names
 
 
 def _extract_box_player_stat(summary: dict, pid: str, pname: str, stat: str) -> float:
@@ -669,14 +745,10 @@ def _extract_box_player_stat(summary: dict, pid: str, pname: str, stat: str) -> 
                 target_norm and normalize_name(ath.get("displayName", "")) == target_norm
             ):
                 s = ae.get("stats") or []
-                pts = float(s[i_p]) if 0 <= i_p < len(s) and str(s[i_p]).replace(".", "", 1).isdigit() else 0.0
-                reb = float(s[i_r]) if 0 <= i_r < len(s) and str(s[i_r]).replace(".", "", 1).isdigit() else 0.0
-                ast = float(s[i_a]) if 0 <= i_a < len(s) and str(s[i_a]).replace(".", "", 1).isdigit() else 0.0
-                tpm = 0.0
-                if 0 <= i_3 < len(s) and s[i_3]:
-                    made = str(s[i_3]).split("-")[0]
-                    if made.isdigit():
-                        tpm = float(made)
+                pts = _parse_stat_num(s[i_p]) if 0 <= i_p < len(s) else 0.0
+                reb = _parse_stat_num(s[i_r]) if 0 <= i_r < len(s) else 0.0
+                ast = _parse_stat_num(s[i_a]) if 0 <= i_a < len(s) else 0.0
+                tpm = _parse_stat_num(s[i_3]) if 0 <= i_3 < len(s) else 0.0
                 if stat == "PTS":
                     return pts
                 if stat == "REB":
@@ -804,13 +876,13 @@ def append_and_grade_history(nba_players: list[dict], nba_games: list[dict]) -> 
             "playerName": p["player"],
             "awayShort": p.get("opponent") or "",
             "homeShort": p.get("team") or "",
-            "gameLabel": f"{p.get('opponent', '')} @ {p.get("team", "")}",
+            "gameLabel": f"{p.get('opponent', '')} @ {p.get('team', '')}",
             "badge": "NBA Prop",
             "title": f"{p['player']} {m.get('market', '')}",
             "stat": m.get("stat") or "PTS",
             "side": m.get("side") or "O",
             "line": float(m.get("line") or 0),
-            "book": m.get("best_book") or "Consensus",
+            "book": m.get("best_book") or "PrizePicks",
             "oddsAm": odds,
             "probPct": prob,
             "evPct": ev_pct,
@@ -900,6 +972,7 @@ def run_slate():
 
     events = fetch_slate_events(us_now)
     odds_games = fetch_odds_api_games()
+    grouped_pp_props = fetch_prizepicks_nba_props()
     team_ratings = fetch_team_ratings_map()
     bbr_map = fetch_bbr_team_ratings()
 
@@ -925,8 +998,7 @@ def run_slate():
         away_tid = str(away_c.get("team", {}).get("id", ""))
 
         matched_odds = match_odds_event(home_team, away_team, odds_games)
-        odds_event_id = matched_odds.get("id") if matched_odds else ""
-        mkt_data = extract_real_game_markets(matched_odds)
+        mkt_data = extract_real_game_markets(matched_odds, comp)
 
         h_rat = team_ratings.get(home_tid, {"ppg": 114.0, "oppg": 114.0, "pace": 99.0})
         a_rat = team_ratings.get(away_tid, {"ppg": 114.0, "oppg": 114.0, "pace": 99.0})
@@ -1045,10 +1117,7 @@ def run_slate():
             "generated_at": generated_at,
         })
 
-        event_props = fetch_odds_api_event_props(odds_event_id) if odds_event_id else {}
-        grouped_props, _ = extract_real_player_props(event_props)
-
-        if not grouped_props and game_state != "pre" and prev_props_by_gid.get(espn_gid):
+        if not grouped_pp_props and game_state != "pre" and prev_props_by_gid.get(espn_gid):
             nba_props_slate.extend(prev_props_by_gid[espn_gid])
             continue
 
@@ -1057,8 +1126,9 @@ def run_slate():
         roster.update(fetch_team_roster(home_tid, home_abbr))
 
         props_by_player = defaultdict(list)
-        for (offer_p_norm, stat_code, line_val), book_dict in grouped_props.items():
-            props_by_player[offer_p_norm].append((stat_code, line_val, book_dict))
+        for (offer_p_norm, stat_code, line_val), book_dict in grouped_pp_props.items():
+            if offer_p_norm in roster:
+                props_by_player[offer_p_norm].append((stat_code, line_val, book_dict))
 
         for p_norm, player_market_entries in props_by_player.items():
             p_info = roster.get(p_norm)
@@ -1137,6 +1207,78 @@ def run_slate():
                 "eighty_two_note": rating_note,
                 "generated_at": generated_at,
             })
+
+    if not nba_props_slate and events:
+        print("PrizePicks returned 0 matched props; falling back to ESPN roster L10 projections.")
+        for ev in events:
+            espn_gid = str(ev.get("id", ""))
+            comp = (ev.get("competitions") or [{}])[0]
+            comps = comp.get("competitors") or []
+            home_c = next((c for c in comps if c.get("homeAway") == "home"), {})
+            away_c = next((c for c in comps if c.get("homeAway") == "away"), {})
+            home_abbr = home_c.get("team", {}).get("abbreviation", "HOM")
+            away_abbr = away_c.get("team", {}).get("abbreviation", "AWY")
+            home_tid = str(home_c.get("team", {}).get("id", ""))
+            away_tid = str(away_c.get("team", {}).get("id", ""))
+            game_row = next((g for g in nba_games_slate if str(g.get("id")) == espn_gid), {})
+            over_under = float(game_row.get("over_under") or 0.0)
+
+            roster = {}
+            roster.update(fetch_team_roster(away_tid, away_abbr))
+            roster.update(fetch_team_roster(home_tid, home_abbr))
+
+            for p_info in list(roster.values())[:12]:
+                if not str(p_info.get("id", "")).isdigit():
+                    continue
+                glog = fetch_player_last10_logs(p_info["id"])
+                if glog["games"] < 1:
+                    continue
+                opp_abbr = away_abbr if p_info["team"] == home_abbr else home_abbr
+                all_props = []
+                for stat_code, short_lbl in [("PTS", "Pts"), ("REB", "Reb"), ("AST", "Ast"), ("3PM", "3PM"), ("PRA", "PRA")]:
+                    vals = glog["stats"].get(stat_code) or []
+                    if not vals:
+                        continue
+                    mu, sd = mean_and_std(vals)
+                    line_val = max(0.5, math.floor(mu * 2.0) / 2.0)
+                    for side_code in ("O", "U"):
+                        prob_pct = calc_side_prob_pct(mu, line_val, side_code, sd)
+                        dots, hit_str, hits_cnt = build_streak_info(vals, line_val, side_code)
+                        all_props.append({
+                            "stat": stat_code,
+                            "market": f"{side_code} {line_val} {short_lbl}",
+                            "side": side_code,
+                            "line": line_val,
+                            "proj": mu,
+                            "prob": prob_pct,
+                            "hits": hits_cnt,
+                            "hit_str": hit_str,
+                            "dots": dots,
+                            "best_book": "ESPN L10",
+                            "best_odds": -110,
+                            "no_vig_odds": -110,
+                            "no_vig_prob": prob_pct,
+                            "market_ev_pct": calc_ev_pct(prob_pct, -110),
+                        })
+                if all_props:
+                    all_props.sort(key=lambda x: x["market_ev_pct"], reverse=True)
+                    best_prop = all_props[0]
+                    nba_props_slate.append({
+                        "id": p_info["id"],
+                        "player": p_info["player"],
+                        "team": p_info["team"],
+                        "opponent": opp_abbr,
+                        "game_id": espn_gid,
+                        "game_total": over_under,
+                        "avg_min": glog["avg_min"],
+                        "has_under": True,
+                        "best_prop": best_prop,
+                        "all_props": all_props,
+                        "alt_props": [],
+                        "tags": ["ESPN L10", f"No-Vig {fmt_american(best_prop['no_vig_odds'])}"],
+                        "eighty_two_note": game_row.get("eighty_two_note", ""),
+                        "generated_at": generated_at,
+                    })
 
     with open("nba_games_slate.json", "w", encoding="utf-8") as f:
         json.dump(nba_games_slate, f, indent=2)
