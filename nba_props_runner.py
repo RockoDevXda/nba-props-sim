@@ -15,6 +15,7 @@ except Exception:
 ODDS_API_KEY = os.getenv("ODDS_API_KEY", "").strip()
 
 ESPN_SCOREBOARD_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard"
+ESPN_SUMMARY_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary"
 ESPN_TEAMS_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams"
 ESPN_TEAM_DETAIL_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}"
 ESPN_ROSTER_URL = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}/roster"
@@ -22,6 +23,7 @@ ESPN_GAMELOG_URL = "https://site.web.api.espn.com/apis/common/v3/sports/basketba
 BBR_RATINGS_URL = "https://www.basketball-reference.com/leagues/NBA_2027_ratings.html"
 ODDS_GAMES_URL = "https://api.the-odds-api.com/v4/sports/basketball_nba/odds"
 ODDS_EVENT_URL = "https://api.the-odds-api.com/v4/sports/basketball_nba/events/{event_id}/odds"
+HISTORY_FILE = "recap_history.json"
 
 PROP_MARKET_MAP = {
     "player_points": ("PTS", "Pts"),
@@ -262,6 +264,19 @@ def fetch_espn_scoreboard(date_yyyymmdd: str) -> list[dict]:
     except Exception as e:
         print(f"ESPN scoreboard error ({date_yyyymmdd}): {e}")
     return []
+
+
+def fetch_espn_summary(event_id: str) -> dict:
+    if not event_id:
+        return {}
+    try:
+        resp = requests.get(ESPN_SUMMARY_URL, params={"event": event_id}, timeout=12)
+        if resp.ok:
+            data = resp.json()
+            return data if isinstance(data, dict) else {}
+    except Exception:
+        pass
+    return {}
 
 
 def fetch_slate_events(us_now: datetime.datetime) -> list[dict]:
@@ -636,6 +651,241 @@ def extract_real_player_props(event_props_payload: dict) -> tuple[dict, dict[str
     return grouped, display_names
 
 
+def _extract_box_player_stat(summary: dict, pid: str, pname: str, stat: str) -> float:
+    players_blk = (summary or {}).get("boxscore", {}).get("players", [])
+    target_norm = normalize_name(pname)
+    for tb in players_blk:
+        sg = (tb.get("statistics") or [{}])[0]
+        names = [str(n).upper() for n in (sg.get("names") or [])]
+        if not names:
+            continue
+        i_p = names.index("PTS") if "PTS" in names else -1
+        i_r = names.index("REB") if "REB" in names else -1
+        i_a = names.index("AST") if "AST" in names else -1
+        i_3 = next((idx for idx, n in enumerate(names) if n in ("3PT", "3PM")), -1)
+        for ae in (sg.get("athletes") or []):
+            ath = ae.get("athlete") or {}
+            if (pid and str(ath.get("id")) == str(pid)) or (
+                target_norm and normalize_name(ath.get("displayName", "")) == target_norm
+            ):
+                s = ae.get("stats") or []
+                pts = float(s[i_p]) if 0 <= i_p < len(s) and str(s[i_p]).replace(".", "", 1).isdigit() else 0.0
+                reb = float(s[i_r]) if 0 <= i_r < len(s) and str(s[i_r]).replace(".", "", 1).isdigit() else 0.0
+                ast = float(s[i_a]) if 0 <= i_a < len(s) and str(s[i_a]).replace(".", "", 1).isdigit() else 0.0
+                tpm = 0.0
+                if 0 <= i_3 < len(s) and s[i_3]:
+                    made = str(s[i_3]).split("-")[0]
+                    if made.isdigit():
+                        tpm = float(made)
+                if stat == "PTS":
+                    return pts
+                if stat == "REB":
+                    return reb
+                if stat == "AST":
+                    return ast
+                if stat == "3PM":
+                    return tpm
+                if stat == "PRA":
+                    return pts + reb + ast
+    return 0.0
+
+
+def _find_matching_event(events_map: dict, gid: str, away_short: str, home_short: str):
+    if gid and gid in events_map:
+        return events_map[gid]
+    a_up = (away_short or "").upper()
+    h_up = (home_short or "").upper()
+    for ev in events_map.values():
+        comp = (ev.get("competitions") or [{}])[0]
+        comps = comp.get("competitors") or []
+        away_abbr = next((c.get("team", {}).get("abbreviation", "").upper() for c in comps if c.get("homeAway") == "away"), "")
+        home_abbr = next((c.get("team", {}).get("abbreviation", "").upper() for c in comps if c.get("homeAway") == "home"), "")
+        if (a_up and away_abbr == a_up) or (h_up and home_abbr == h_up):
+            return ev
+    return None
+
+
+def append_and_grade_history(nba_players: list[dict], nba_games: list[dict]) -> None:
+    existing = load_existing_json_list(HISTORY_FILE)
+    ledger = {row["id"]: row for row in existing if isinstance(row, dict) and row.get("id")}
+    now_utc = datetime.datetime.now(datetime.timezone.utc)
+    today_ymd = now_utc.strftime("%Y%m%d")
+    today_iso = now_utc.strftime("%Y-%m-%d")
+    now_ms = int(now_utc.timestamp() * 1000)
+
+    for g in (nba_games or []):
+        if not g:
+            continue
+        away_lbl = g.get("away_abbr") or g.get("away_short") or "AWY"
+        home_lbl = g.get("home_abbr") or g.get("home_short") or "HOM"
+        if g.get("has_line") and g.get("spread_pick"):
+            odds = g.get("best_odds") if g.get("best_odds") is not None else -110
+            prob = float(g.get("spread_cover_pct") or 50)
+            ev_pct = calc_ev_pct(prob, odds)
+            if ev_pct >= 3.0:
+                uid = f"NBA-{g.get('id')}-ats"
+                ledger.setdefault(uid, {
+                    "id": uid,
+                    "dateYmd": today_ymd,
+                    "dateIso": today_iso,
+                    "dateStr": today_iso[5:],
+                    "ts": now_ms,
+                    "sport": "NBA",
+                    "marketType": "SPREADS",
+                    "gameId": str(g.get("id") or ""),
+                    "awayShort": away_lbl,
+                    "homeShort": home_lbl,
+                    "gameLabel": f"{away_lbl} @ {home_lbl}",
+                    "badge": "NBA Spread",
+                    "title": g["spread_pick"],
+                    "pickText": g["spread_pick"],
+                    "book": g.get("best_book") or "Consensus",
+                    "oddsAm": odds,
+                    "probPct": prob,
+                    "evPct": ev_pct,
+                    "qualified": ev_pct >= 8.0 and prob >= 60.0,
+                    "hit": None,
+                    "unitDelta": 0.0,
+                    "finalText": "Awaiting result",
+                })
+        if g.get("has_total") and g.get("total_pick"):
+            odds = g.get("total_best_odds") if g.get("total_best_odds") is not None else (g.get("best_odds") or -110)
+            prob = float(g.get("total_cover_pct") or 50)
+            ev_pct = calc_ev_pct(prob, odds)
+            if ev_pct >= 3.0:
+                uid = f"NBA-{g.get('id')}-total"
+                tp = g["total_pick"]
+                ledger.setdefault(uid, {
+                    "id": uid,
+                    "dateYmd": today_ymd,
+                    "dateIso": today_iso,
+                    "dateStr": today_iso[5:],
+                    "ts": now_ms,
+                    "sport": "NBA",
+                    "marketType": "TOTALS",
+                    "gameId": str(g.get("id") or ""),
+                    "awayShort": away_lbl,
+                    "homeShort": home_lbl,
+                    "gameLabel": f"{away_lbl} @ {home_lbl}",
+                    "badge": "NBA Total",
+                    "title": f"{away_lbl}/{home_lbl} {tp}",
+                    "side": "U" if str(tp).startswith("U") else "O",
+                    "line": float(g.get("over_under") or 0),
+                    "book": g.get("total_best_book") or g.get("best_book") or "Consensus",
+                    "oddsAm": odds,
+                    "probPct": prob,
+                    "evPct": ev_pct,
+                    "qualified": ev_pct >= 8.0 and prob >= 60.0,
+                    "hit": None,
+                    "unitDelta": 0.0,
+                    "finalText": "Awaiting result",
+                })
+
+    for p in (nba_players or []):
+        if not p or not p.get("player") or not p.get("best_prop"):
+            continue
+        m = p["best_prop"]
+        odds = m.get("best_odds") if m.get("best_odds") is not None else -110
+        prob = float(m.get("prob") or 50)
+        ev_pct = calc_ev_pct(prob, odds)
+        if ev_pct < 3.0:
+            continue
+        uid = f"PROP-{p.get('game_id')}-{p.get('id')}"
+        ledger.setdefault(uid, {
+            "id": uid,
+            "dateYmd": today_ymd,
+            "dateIso": today_iso,
+            "dateStr": today_iso[5:],
+            "ts": now_ms,
+            "sport": "PROPS",
+            "marketType": "PROPS",
+            "gameId": str(p.get("game_id") or ""),
+            "playerId": str(p.get("id") or ""),
+            "playerName": p["player"],
+            "awayShort": p.get("opponent") or "",
+            "homeShort": p.get("team") or "",
+            "gameLabel": f"{p.get('opponent', '')} @ {p.get("team", "")}",
+            "badge": "NBA Prop",
+            "title": f"{p['player']} {m.get('market', '')}",
+            "stat": m.get("stat") or "PTS",
+            "side": m.get("side") or "O",
+            "line": float(m.get("line") or 0),
+            "book": m.get("best_book") or "Consensus",
+            "oddsAm": odds,
+            "probPct": prob,
+            "evPct": ev_pct,
+            "qualified": ev_pct >= 8.0 and prob >= 60.0,
+            "hit": None,
+            "unitDelta": 0.0,
+            "finalText": "Awaiting result",
+        })
+
+    pending_dates = {
+        str(r["dateYmd"]).replace("-", "")
+        for r in ledger.values()
+        if r.get("hit") is None and r.get("dateYmd")
+    }
+    for offset in (-1, 0):
+        pending_dates.add((now_utc + datetime.timedelta(days=offset)).strftime("%Y%m%d"))
+
+    nba_events, box_cache = {}, {}
+    for d in sorted(pending_dates):
+        for ev in fetch_espn_scoreboard(d):
+            eid = str(ev.get("id") or "")
+            if eid:
+                nba_events[eid] = ev
+
+    for r in ledger.values():
+        if r.get("hit") is not None:
+            continue
+        ev = _find_matching_event(nba_events, str(r.get("gameId") or ""), r.get("awayShort", ""), r.get("homeShort", ""))
+        if not ev or (ev.get("status") or {}).get("type", {}).get("state") != "post":
+            continue
+        comp = (ev.get("competitions") or [{}])[0]
+        comps = comp.get("competitors") or []
+        away_c = next((c for c in comps if c.get("homeAway") == "away"), {})
+        home_c = next((c for c in comps if c.get("homeAway") == "home"), {})
+        a_s = float(away_c.get("score") or 0)
+        h_s = float(home_c.get("score") or 0)
+        a_abbr = away_c.get("team", {}).get("abbreviation") or r.get("awayShort", "AWY")
+        h_abbr = home_c.get("team", {}).get("abbreviation") or r.get("homeShort", "HOM")
+        dec = american_to_decimal(r.get("oddsAm", -110))
+
+        if r.get("sport") == "PROPS":
+            ev_id = str(ev.get("id"))
+            if ev_id not in box_cache:
+                box_cache[ev_id] = fetch_espn_summary(ev_id)
+            actual = _extract_box_player_stat(
+                box_cache[ev_id], str(r.get("playerId") or ""), r.get("playerName", ""), r.get("stat", "PTS")
+            )
+            tgt = float(r.get("line") or 0)
+            hit = (actual < tgt) if r.get("side") == "U" else (actual > tgt)
+            r["hit"] = hit
+            r["unitDelta"] = round(dec - 1.0, 2) if hit else -1.0
+            r["finalText"] = f"Actual {actual} vs {tgt} {r.get('stat', 'PTS')}"
+        elif r.get("marketType") == "TOTALS":
+            comb = a_s + h_s
+            tgt = float(r.get("line") or 0)
+            hit = (comb > tgt) if r.get("side") == "O" else (comb < tgt)
+            r["hit"] = hit
+            r["unitDelta"] = round(dec - 1.0, 2) if hit else -1.0
+            r["finalText"] = f"{a_abbr} {int(a_s)} - {h_abbr} {int(h_s)} • Tot {int(comb)} vs {tgt}"
+        else:
+            parts = str(r.get("pickText") or r.get("title") or "").split(" ")
+            ln = float(parts[-1]) if parts and re.match(r"^[-+]?\d+(?:\.\d+)?$", parts[-1]) else 0.0
+            tm = " ".join(parts[:-1])
+            marg = (h_s + ln - a_s) if tm in (r.get("homeShort"), h_abbr) else (a_s + ln - h_s)
+            hit = marg > 0
+            r["hit"] = hit
+            r["unitDelta"] = round(dec - 1.0, 2) if hit else -1.0
+            r["finalText"] = f"{a_abbr} {int(a_s)} - {h_abbr} {int(h_s)} (Final)"
+
+    sorted_rows = sorted(ledger.values(), key=lambda x: x.get("ts", 0), reverse=True)
+    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+        json.dump(sorted_rows, f, indent=2)
+    print(f"Updated {HISTORY_FILE} ({len(sorted_rows)} total records).")
+
+
 def run_slate():
     us_now = datetime.datetime.now(ZoneInfo("America/New_York"))
     generated_at = us_now.strftime("%b %d, %I:%M %p ET")
@@ -893,6 +1143,8 @@ def run_slate():
 
     with open("nba_props_slate.json", "w", encoding="utf-8") as f:
         json.dump(nba_props_slate, f, indent=2)
+
+    append_and_grade_history(nba_props_slate, nba_games_slate)
 
     print(f"Wrote {len(nba_games_slate)} games and {len(nba_props_slate)} active prop players ({generated_at}).")
 
