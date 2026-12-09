@@ -427,19 +427,28 @@ def fetch_player_last10_logs(athlete_id: str) -> dict:
         if not resp.ok:
             return empty
         data = resp.json()
-        labels = [str(x).upper() for x in (data.get("labels") or data.get("names") or [])]
+        raw_labels = data.get("labels") or []
+        raw_names = data.get("names") or []
+        labels = [str(x).upper().strip() for x in raw_labels]
+        names = [str(x).lower().strip() for x in raw_names]
 
-        def idx_of(*cands):
-            for c in cands:
+        def idx_of(label_cands, name_cands):
+            for c in label_cands:
                 if c in labels:
                     return labels.index(c)
+            for c in name_cands:
+                if c in names:
+                    return names.index(c)
             return -1
 
-        i_min = idx_of("MIN")
-        i_pts = idx_of("PTS")
-        i_reb = idx_of("REB")
-        i_ast = idx_of("AST")
-        i_3pm = idx_of("3PM", "3PT")
+        i_min = idx_of(["MIN"], ["minutes"])
+        i_pts = idx_of(["PTS"], ["points"])
+        i_reb = idx_of(["REB"], ["rebounds", "totalrebounds"])
+        i_ast = idx_of(["AST"], ["assists"])
+        i_3pm = idx_of(
+            ["3PM", "3PT"],
+            ["threepointfieldgoalsmade-threepointfieldgoalsattempted", "threepointfieldgoalsmade"],
+        )
 
         raw_events = []
         for season_grp in (data.get("seasonTypes") or []):
@@ -1210,6 +1219,7 @@ def run_slate():
 
     if not nba_props_slate and events:
         print("PrizePicks returned 0 matched props; falling back to ESPN roster L10 projections.")
+        min_line_floors = {"PTS": 6.5, "REB": 2.5, "AST": 1.5, "3PM": 1.5, "PRA": 10.5}
         for ev in events:
             espn_gid = str(ev.get("id", ""))
             comp = (ev.get("competitions") or [{}])[0]
@@ -1227,11 +1237,11 @@ def run_slate():
             roster.update(fetch_team_roster(away_tid, away_abbr))
             roster.update(fetch_team_roster(home_tid, home_abbr))
 
-            for p_info in list(roster.values())[:12]:
+            for p_info in list(roster.values()):
                 if not str(p_info.get("id", "")).isdigit():
                     continue
                 glog = fetch_player_last10_logs(p_info["id"])
-                if glog["games"] < 1:
+                if glog["games"] < 3 or glog["avg_min"] < 18.0:
                     continue
                 opp_abbr = away_abbr if p_info["team"] == home_abbr else home_abbr
                 all_props = []
@@ -1240,7 +1250,12 @@ def run_slate():
                     if not vals:
                         continue
                     mu, sd = mean_and_std(vals)
-                    line_val = max(0.5, math.floor(mu * 2.0) / 2.0)
+                    floor_line = min_line_floors[stat_code]
+                    if mu < (floor_line - 0.5):
+                        continue
+                    line_val = max(floor_line, round(mu * 2.0) / 2.0)
+                    if line_val == int(line_val):
+                        line_val += 0.5
                     for side_code in ("O", "U"):
                         prob_pct = calc_side_prob_pct(mu, line_val, side_code, sd)
                         dots, hit_str, hits_cnt = build_streak_info(vals, line_val, side_code)
