@@ -1,5 +1,835 @@
 [
   {
+    "id": "NBA-401910115-total",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "NBA",
+    "marketType": "TOTALS",
+    "gameId": "401910115",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Total",
+    "title": "SA/CLE O 224.5",
+    "side": "O",
+    "line": 224.5,
+    "book": "ESPN",
+    "oddsAm": -110,
+    "probPct": 62.7,
+    "evPct": 19.7,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NBA-401910116-ats",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "NBA",
+    "marketType": "SPREADS",
+    "gameId": "401910116",
+    "awayShort": "DEN",
+    "homeShort": "POR",
+    "gameLabel": "DEN @ POR",
+    "badge": "NBA Spread",
+    "title": "POR +1.5",
+    "pickText": "POR +1.5",
+    "book": "ESPN",
+    "oddsAm": -110,
+    "probPct": 74.8,
+    "evPct": 42.8,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "NBA-401910116-total",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "NBA",
+    "marketType": "TOTALS",
+    "gameId": "401910116",
+    "awayShort": "DEN",
+    "homeShort": "POR",
+    "gameLabel": "DEN @ POR",
+    "badge": "NBA Total",
+    "title": "DEN/POR U 232.5",
+    "side": "U",
+    "line": 232.5,
+    "book": "ESPN",
+    "oddsAm": -110,
+    "probPct": 63.0,
+    "evPct": 20.3,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-5061568",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "5061568",
+    "playerName": "Carter Bryant",
+    "awayShort": "CLE",
+    "homeShort": "SA",
+    "gameLabel": "CLE @ SA",
+    "badge": "NBA Prop",
+    "title": "Carter Bryant U 1.5 3PM",
+    "stat": "3PM",
+    "side": "U",
+    "line": 1.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 66.2,
+    "evPct": 26.4,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-4845367",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "4845367",
+    "playerName": "Stephon Castle",
+    "awayShort": "CLE",
+    "homeShort": "SA",
+    "gameLabel": "CLE @ SA",
+    "badge": "NBA Prop",
+    "title": "Stephon Castle U 3.5 3PM",
+    "stat": "3PM",
+    "side": "U",
+    "line": 3.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 59.1,
+    "evPct": 12.8,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-4592479",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "4592479",
+    "playerName": "Julian Champagnie",
+    "awayShort": "CLE",
+    "homeShort": "SA",
+    "gameLabel": "CLE @ SA",
+    "badge": "NBA Prop",
+    "title": "Julian Champagnie U 2.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 65.0,
+    "evPct": 24.1,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-5037871",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "5037871",
+    "playerName": "Dylan Harper",
+    "awayShort": "CLE",
+    "homeShort": "SA",
+    "gameLabel": "CLE @ SA",
+    "badge": "NBA Prop",
+    "title": "Dylan Harper U 1.5 3PM",
+    "stat": "3PM",
+    "side": "U",
+    "line": 1.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 66.2,
+    "evPct": 26.4,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-4395630",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "4395630",
+    "playerName": "Devin Vassell",
+    "awayShort": "CLE",
+    "homeShort": "SA",
+    "gameLabel": "CLE @ SA",
+    "badge": "NBA Prop",
+    "title": "Devin Vassell U 4.5 Reb",
+    "stat": "REB",
+    "side": "U",
+    "line": 4.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 65.5,
+    "evPct": 25.0,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-5104157",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "5104157",
+    "playerName": "Victor Wembanyama",
+    "awayShort": "CLE",
+    "homeShort": "SA",
+    "gameLabel": "CLE @ SA",
+    "badge": "NBA Prop",
+    "title": "Victor Wembanyama U 3.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 3.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 60.7,
+    "evPct": 15.9,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-4066328",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "4066328",
+    "playerName": "Jarrett Allen",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Prop",
+    "title": "Jarrett Allen U 2.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 62.3,
+    "evPct": 18.9,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-3992",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "3992",
+    "playerName": "James Harden",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Prop",
+    "title": "James Harden U 3.5 3PM",
+    "stat": "3PM",
+    "side": "U",
+    "line": 3.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 59.3,
+    "evPct": 13.2,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-4066757",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "4066757",
+    "playerName": "Sam Merrill",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Prop",
+    "title": "Sam Merrill U 2.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 61.2,
+    "evPct": 16.8,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-3908809",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "3908809",
+    "playerName": "Donovan Mitchell",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Prop",
+    "title": "Donovan Mitchell U 4.5 Reb",
+    "stat": "REB",
+    "side": "U",
+    "line": 4.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 66.6,
+    "evPct": 27.1,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-4432158",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "4432158",
+    "playerName": "Evan Mobley",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Prop",
+    "title": "Evan Mobley U 1.5 3PM",
+    "stat": "3PM",
+    "side": "U",
+    "line": 1.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 60.7,
+    "evPct": 15.9,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-5023693",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "5023693",
+    "playerName": "Tyrese Proctor",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Prop",
+    "title": "Tyrese Proctor U 1.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 1.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 54.0,
+    "evPct": 3.1,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-5041951",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "5041951",
+    "playerName": "Meleek Thomas",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Prop",
+    "title": "Meleek Thomas U 2.5 3PM",
+    "stat": "3PM",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 69.1,
+    "evPct": 31.9,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-4683747",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "4683747",
+    "playerName": "Jaylon Tyson",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Prop",
+    "title": "Jaylon Tyson U 2.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 63.1,
+    "evPct": 20.5,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910115-4576087",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910115",
+    "playerId": "4576087",
+    "playerName": "Peyton Watson",
+    "awayShort": "SA",
+    "homeShort": "CLE",
+    "gameLabel": "SA @ CLE",
+    "badge": "NBA Prop",
+    "title": "Peyton Watson U 2.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 66.6,
+    "evPct": 27.1,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-4431767",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "4431767",
+    "playerName": "Christian Braun",
+    "awayShort": "POR",
+    "homeShort": "DEN",
+    "gameLabel": "POR @ DEN",
+    "badge": "NBA Prop",
+    "title": "Christian Braun U 2.5 3PM",
+    "stat": "3PM",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 73.8,
+    "evPct": 40.9,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-3978",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "3978",
+    "playerName": "DeMar DeRozan",
+    "awayShort": "POR",
+    "homeShort": "DEN",
+    "gameLabel": "POR @ DEN",
+    "badge": "NBA Prop",
+    "title": "DeMar DeRozan U 2.5 Reb",
+    "stat": "REB",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 59.3,
+    "evPct": 13.2,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-3064290",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "3064290",
+    "playerName": "Aaron Gordon",
+    "awayShort": "POR",
+    "homeShort": "DEN",
+    "gameLabel": "POR @ DEN",
+    "badge": "NBA Prop",
+    "title": "Aaron Gordon U 3.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 3.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 62.3,
+    "evPct": 18.9,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-3138196",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "3138196",
+    "playerName": "Cameron Johnson",
+    "awayShort": "POR",
+    "homeShort": "DEN",
+    "gameLabel": "POR @ DEN",
+    "badge": "NBA Prop",
+    "title": "Cameron Johnson U 3.5 Reb",
+    "stat": "REB",
+    "side": "U",
+    "line": 3.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 66.2,
+    "evPct": 26.4,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-3112335",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "3112335",
+    "playerName": "Nikola Jokic",
+    "awayShort": "POR",
+    "homeShort": "DEN",
+    "gameLabel": "POR @ DEN",
+    "badge": "NBA Prop",
+    "title": "Nikola Jokic U 9.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 9.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 56.8,
+    "evPct": 8.4,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-3936299",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "3936299",
+    "playerName": "Jamal Murray",
+    "awayShort": "POR",
+    "homeShort": "DEN",
+    "gameLabel": "POR @ DEN",
+    "badge": "NBA Prop",
+    "title": "Jamal Murray U 3.5 3PM",
+    "stat": "3PM",
+    "side": "U",
+    "line": 3.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 61.5,
+    "evPct": 17.4,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-4432181",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "4432181",
+    "playerName": "Julian Strawther",
+    "awayShort": "POR",
+    "homeShort": "DEN",
+    "gameLabel": "POR @ DEN",
+    "badge": "NBA Prop",
+    "title": "Julian Strawther U 2.5 3PM",
+    "stat": "3PM",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 59.9,
+    "evPct": 14.4,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-4431736",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "4431736",
+    "playerName": "Toumani Camara",
+    "awayShort": "DEN",
+    "homeShort": "POR",
+    "gameLabel": "DEN @ POR",
+    "badge": "NBA Prop",
+    "title": "Toumani Camara O 1.5 Ast",
+    "stat": "AST",
+    "side": "O",
+    "line": 1.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 56.6,
+    "evPct": 8.1,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-5081727",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "5081727",
+    "playerName": "Sidy Cissoko",
+    "awayShort": "DEN",
+    "homeShort": "POR",
+    "gameLabel": "DEN @ POR",
+    "badge": "NBA Prop",
+    "title": "Sidy Cissoko U 2.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 2.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 65.5,
+    "evPct": 25.0,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-5105565",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "5105565",
+    "playerName": "Donovan Clingan",
+    "awayShort": "DEN",
+    "homeShort": "POR",
+    "gameLabel": "DEN @ POR",
+    "badge": "NBA Prop",
+    "title": "Donovan Clingan U 12.5 Reb",
+    "stat": "REB",
+    "side": "U",
+    "line": 12.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 57.2,
+    "evPct": 9.2,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-4683678",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "4683678",
+    "playerName": "Scoot Henderson",
+    "awayShort": "DEN",
+    "homeShort": "POR",
+    "gameLabel": "DEN @ POR",
+    "badge": "NBA Prop",
+    "title": "Scoot Henderson U 3.5 Ast",
+    "stat": "AST",
+    "side": "U",
+    "line": 3.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 65.1,
+    "evPct": 24.3,
+    "qualified": true,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
+    "id": "PROP-401910116-4279888",
+    "dateYmd": "20261215",
+    "dateIso": "2026-12-15",
+    "dateStr": "12-15",
+    "ts": 1797339187347,
+    "sport": "PROPS",
+    "marketType": "PROPS",
+    "gameId": "401910116",
+    "playerId": "4279888",
+    "playerName": "Ja Morant",
+    "awayShort": "DEN",
+    "homeShort": "POR",
+    "gameLabel": "DEN @ POR",
+    "badge": "NBA Prop",
+    "title": "Ja Morant O 1.5 3PM",
+    "stat": "3PM",
+    "side": "O",
+    "line": 1.5,
+    "book": "ESPN L10",
+    "oddsAm": -110,
+    "probPct": 57.2,
+    "evPct": 9.2,
+    "qualified": false,
+    "hit": null,
+    "unitDelta": 0.0,
+    "finalText": "Awaiting result"
+  },
+  {
     "id": "NBA-401910115-ats",
     "dateYmd": "20261215",
     "dateIso": "2026-12-15",
@@ -43,9 +873,9 @@
     "probPct": 55.5,
     "evPct": 6.0,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "TOR 99 - CHA 110 (Final)"
   },
   {
     "id": "NBA-401910104-total",
@@ -68,9 +898,9 @@
     "probPct": 72.6,
     "evPct": 38.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "TOR 99 - CHA 110 \u2022 Tot 209 vs 210.5"
   },
   {
     "id": "NBA-401910105-ats",
@@ -92,9 +922,9 @@
     "probPct": 57.9,
     "evPct": 10.5,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "BKN 108 - DET 106 (Final)"
   },
   {
     "id": "NBA-401910105-total",
@@ -117,9 +947,9 @@
     "probPct": 77.2,
     "evPct": 47.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "BKN 108 - DET 106 \u2022 Tot 214 vs 212.5"
   },
   {
     "id": "NBA-401910106-ats",
@@ -190,9 +1020,9 @@
     "probPct": 58.6,
     "evPct": 11.9,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "WSH 103 - BOS 134 (Final)"
   },
   {
     "id": "NBA-401910107-total",
@@ -215,9 +1045,9 @@
     "probPct": 66.9,
     "evPct": 27.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "WSH 103 - BOS 134 \u2022 Tot 237 vs 213.5"
   },
   {
     "id": "NBA-401910108-ats",
@@ -239,9 +1069,9 @@
     "probPct": 66.5,
     "evPct": 27.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "MIA 125 - CHI 120 (Final)"
   },
   {
     "id": "NBA-401910109-ats",
@@ -263,9 +1093,9 @@
     "probPct": 61.3,
     "evPct": 17.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "MIL 104 - DAL 119 (Final)"
   },
   {
     "id": "NBA-401910109-total",
@@ -288,9 +1118,9 @@
     "probPct": 62.4,
     "evPct": 19.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "MIL 104 - DAL 119 \u2022 Tot 223 vs 231.5"
   },
   {
     "id": "NBA-401910110-ats",
@@ -312,9 +1142,9 @@
     "probPct": 77.5,
     "evPct": 48.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "GS 129 - MEM 135 (Final)"
   },
   {
     "id": "NBA-401910110-total",
@@ -337,9 +1167,9 @@
     "probPct": 54.0,
     "evPct": 3.1,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "GS 129 - MEM 135 \u2022 Tot 264 vs 223.5"
   },
   {
     "id": "NBA-401910111-ats",
@@ -361,9 +1191,9 @@
     "probPct": 60.3,
     "evPct": 15.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "NY 113 - HOU 107 (Final)"
   },
   {
     "id": "NBA-401910111-total",
@@ -386,9 +1216,9 @@
     "probPct": 77.5,
     "evPct": 48.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "NY 113 - HOU 107 \u2022 Tot 220 vs 212.5"
   },
   {
     "id": "NBA-401910112-ats",
@@ -410,9 +1240,9 @@
     "probPct": 61.0,
     "evPct": 16.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "ATL 106 - PHX 124 (Final)"
   },
   {
     "id": "NBA-401910112-total",
@@ -435,9 +1265,9 @@
     "probPct": 62.7,
     "evPct": 19.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "ATL 106 - PHX 124 \u2022 Tot 230 vs 222.5"
   },
   {
     "id": "NBA-401910113-ats",
@@ -459,9 +1289,9 @@
     "probPct": 55.9,
     "evPct": 6.7,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "MIN 119 - UTAH 115 (Final)"
   },
   {
     "id": "NBA-401910114-ats",
@@ -483,9 +1313,9 @@
     "probPct": 64.3,
     "evPct": 22.8,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "NO 103 - LAL 111 (Final)"
   },
   {
     "id": "NBA-401910114-total",
@@ -508,9 +1338,9 @@
     "probPct": 60.9,
     "evPct": 16.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "NO 103 - LAL 111 \u2022 Tot 214 vs 228.5"
   },
   {
     "id": "PROP-401910104-4433134",
@@ -536,9 +1366,9 @@
     "probPct": 55.9,
     "evPct": 6.7,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 6.0 vs 6.5 AST"
   },
   {
     "id": "PROP-401910104-4395625",
@@ -564,9 +1394,9 @@
     "probPct": 58.2,
     "evPct": 11.1,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 6.5 REB"
   },
   {
     "id": "PROP-401910104-4431893",
@@ -592,9 +1422,9 @@
     "probPct": 60.5,
     "evPct": 15.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 11.0 vs 4.5 REB"
   },
   {
     "id": "PROP-401910104-6450",
@@ -620,9 +1450,9 @@
     "probPct": 69.1,
     "evPct": 31.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401910104-4395724",
@@ -648,9 +1478,9 @@
     "probPct": 57.3,
     "evPct": 9.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 5.0 vs 4.5 REB"
   },
   {
     "id": "PROP-401910104-4432241",
@@ -676,9 +1506,9 @@
     "probPct": 67.5,
     "evPct": 28.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910104-4684272",
@@ -704,9 +1534,9 @@
     "probPct": 60.9,
     "evPct": 16.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 4.5 REB"
   },
   {
     "id": "PROP-401910104-3135045",
@@ -732,9 +1562,9 @@
     "probPct": 60.7,
     "evPct": 15.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 4.5 REB"
   },
   {
     "id": "PROP-401910104-5060701",
@@ -760,9 +1590,9 @@
     "probPct": 56.1,
     "evPct": 7.1,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910104-4602025",
@@ -788,9 +1618,9 @@
     "probPct": 66.0,
     "evPct": 26.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910104-4433287",
@@ -816,9 +1646,9 @@
     "probPct": 59.9,
     "evPct": 14.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910104-2583632",
@@ -844,9 +1674,9 @@
     "probPct": 69.1,
     "evPct": 31.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401910104-4396971",
@@ -872,9 +1702,9 @@
     "probPct": 57.3,
     "evPct": 9.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 9.0 vs 9.5 REB"
   },
   {
     "id": "PROP-401910104-3032979",
@@ -900,9 +1730,9 @@
     "probPct": 67.5,
     "evPct": 28.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910104-4395651",
@@ -928,9 +1758,9 @@
     "probPct": 60.7,
     "evPct": 15.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910104-4066218",
@@ -956,9 +1786,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910105-5101761",
@@ -984,9 +1814,9 @@
     "probPct": 63.1,
     "evPct": 20.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 3.5 3PM"
   },
   {
     "id": "PROP-401910105-4712896",
@@ -1012,9 +1842,9 @@
     "probPct": 67.8,
     "evPct": 29.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910105-5175643",
@@ -1040,9 +1870,9 @@
     "probPct": 62.1,
     "evPct": 18.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 2.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910105-4397688",
@@ -1068,9 +1898,9 @@
     "probPct": 63.1,
     "evPct": 20.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 5.5 REB"
   },
   {
     "id": "PROP-401910105-4277956",
@@ -1096,9 +1926,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910105-3064514",
@@ -1124,9 +1954,9 @@
     "probPct": 56.1,
     "evPct": 7.1,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910105-4432194",
@@ -1152,9 +1982,9 @@
     "probPct": 60.6,
     "evPct": 15.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 4.0 vs 4.5 AST"
   },
   {
     "id": "PROP-401910105-5107173",
@@ -1180,9 +2010,9 @@
     "probPct": 56.0,
     "evPct": 6.9,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 6.5 REB"
   },
   {
     "id": "PROP-401910105-3908845",
@@ -1208,9 +2038,9 @@
     "probPct": 59.0,
     "evPct": 12.6,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 5.5 REB"
   },
   {
     "id": "PROP-401910105-4066372",
@@ -1236,9 +2066,9 @@
     "probPct": 59.9,
     "evPct": 14.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910105-5107199",
@@ -1264,9 +2094,9 @@
     "probPct": 66.2,
     "evPct": 26.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910105-3157465",
@@ -1292,9 +2122,9 @@
     "probPct": 72.6,
     "evPct": 38.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910105-4684742",
@@ -1320,9 +2150,9 @@
     "probPct": 55.8,
     "evPct": 6.5,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 9.0 vs 8.5 REB"
   },
   {
     "id": "PROP-401910106-4870562",
@@ -1712,9 +2542,9 @@
     "probPct": 55.0,
     "evPct": 5.0,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910107-6583",
@@ -1740,9 +2570,9 @@
     "probPct": 58.6,
     "evPct": 11.9,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910107-5142718",
@@ -1768,9 +2598,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 3.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910107-5174563",
@@ -1796,9 +2626,9 @@
     "probPct": 60.4,
     "evPct": 15.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 3.5 3PM"
   },
   {
     "id": "PROP-401910107-5160992",
@@ -1824,9 +2654,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 3.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910107-4277905",
@@ -1852,9 +2682,9 @@
     "probPct": 63.1,
     "evPct": 20.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 3.5 3PM"
   },
   {
     "id": "PROP-401910107-4065804",
@@ -1880,9 +2710,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401910107-4593841",
@@ -1908,9 +2738,9 @@
     "probPct": 55.0,
     "evPct": 5.0,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 5.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910107-4065648",
@@ -1936,9 +2766,9 @@
     "probPct": 58.6,
     "evPct": 11.9,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 7.5 AST"
   },
   {
     "id": "PROP-401910107-3078576",
@@ -1964,9 +2794,9 @@
     "probPct": 55.2,
     "evPct": 5.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910108-4066261",
@@ -1992,9 +2822,9 @@
     "probPct": 56.6,
     "evPct": 8.1,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 2.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910108-5107157",
@@ -2020,9 +2850,9 @@
     "probPct": 55.3,
     "evPct": 5.6,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 REB"
   },
   {
     "id": "PROP-401910108-4601025",
@@ -2048,9 +2878,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910108-4278053",
@@ -2076,9 +2906,9 @@
     "probPct": 62.3,
     "evPct": 18.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910108-6475",
@@ -2104,9 +2934,9 @@
     "probPct": 60.4,
     "evPct": 15.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 3.5 3PM"
   },
   {
     "id": "PROP-401910108-3059319",
@@ -2132,9 +2962,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910108-4711294",
@@ -2160,9 +2990,9 @@
     "probPct": 61.6,
     "evPct": 17.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910108-4278067",
@@ -2188,9 +3018,9 @@
     "probPct": 56.3,
     "evPct": 7.5,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 6.0 vs 4.5 REB"
   },
   {
     "id": "PROP-401910108-4871145",
@@ -2216,9 +3046,9 @@
     "probPct": 67.5,
     "evPct": 28.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 2.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910108-4683750",
@@ -2244,9 +3074,9 @@
     "probPct": 63.1,
     "evPct": 20.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910108-2990984",
@@ -2272,9 +3102,9 @@
     "probPct": 66.0,
     "evPct": 26.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 4.5 3PM"
   },
   {
     "id": "PROP-401910108-4395626",
@@ -2300,9 +3130,9 @@
     "probPct": 68.0,
     "evPct": 29.8,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910108-4432822",
@@ -2328,9 +3158,9 @@
     "probPct": 75.8,
     "evPct": 44.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910108-4397189",
@@ -2356,9 +3186,9 @@
     "probPct": 70.5,
     "evPct": 34.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910108-4431687",
@@ -2384,9 +3214,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 2.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910109-5164559",
@@ -2412,9 +3242,9 @@
     "probPct": 57.6,
     "evPct": 10.0,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910109-5082206",
@@ -2440,9 +3270,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 3.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910109-4997526",
@@ -2468,9 +3298,9 @@
     "probPct": 54.8,
     "evPct": 4.6,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 4.0 vs 8.5 PTS"
   },
   {
     "id": "PROP-401910109-4395725",
@@ -2496,9 +3326,9 @@
     "probPct": 55.3,
     "evPct": 5.6,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 2.0 vs 3.5 3PM"
   },
   {
     "id": "PROP-401910109-4432848",
@@ -2524,9 +3354,9 @@
     "probPct": 62.1,
     "evPct": 18.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910109-4697268",
@@ -2552,9 +3382,9 @@
     "probPct": 58.8,
     "evPct": 12.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 REB"
   },
   {
     "id": "PROP-401910109-3134907",
@@ -2580,9 +3410,9 @@
     "probPct": 66.2,
     "evPct": 26.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910109-4397233",
@@ -2608,9 +3438,9 @@
     "probPct": 72.0,
     "evPct": 37.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910109-4591725",
@@ -2636,9 +3466,9 @@
     "probPct": 58.3,
     "evPct": 11.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910109-5105623",
@@ -2664,9 +3494,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 2.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910109-5041939",
@@ -2692,9 +3522,9 @@
     "probPct": 75.8,
     "evPct": 44.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910109-6442",
@@ -2720,9 +3550,9 @@
     "probPct": 57.6,
     "evPct": 10.0,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910109-4873153",
@@ -2748,9 +3578,9 @@
     "probPct": 66.2,
     "evPct": 26.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910109-4278594",
@@ -2776,9 +3606,9 @@
     "probPct": 67.5,
     "evPct": 28.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910109-3138160",
@@ -2804,9 +3634,9 @@
     "probPct": 75.8,
     "evPct": 44.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 4.0 vs 4.5 AST"
   },
   {
     "id": "PROP-401910109-4278078",
@@ -2832,9 +3662,9 @@
     "probPct": 59.1,
     "evPct": 12.8,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401910110-3975",
@@ -2860,9 +3690,9 @@
     "probPct": 55.2,
     "evPct": 5.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 4.5 AST"
   },
   {
     "id": "PROP-401910110-6589",
@@ -2888,9 +3718,9 @@
     "probPct": 67.5,
     "evPct": 28.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910110-5175737",
@@ -2916,9 +3746,9 @@
     "probPct": 61.0,
     "evPct": 16.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 5.5 AST"
   },
   {
     "id": "PROP-401910110-4066436",
@@ -2944,9 +3774,9 @@
     "probPct": 57.6,
     "evPct": 10.0,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 5.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910110-4709138",
@@ -2972,9 +3802,9 @@
     "probPct": 66.9,
     "evPct": 27.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 3.5 3PM"
   },
   {
     "id": "PROP-401910110-4997536",
@@ -3000,9 +3830,9 @@
     "probPct": 55.7,
     "evPct": 6.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910110-4903027",
@@ -3028,9 +3858,9 @@
     "probPct": 55.1,
     "evPct": 5.2,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 44.0 vs 18.5 PTS"
   },
   {
     "id": "PROP-401910110-2991070",
@@ -3056,9 +3886,9 @@
     "probPct": 72.6,
     "evPct": 38.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910110-4684806",
@@ -3084,9 +3914,9 @@
     "probPct": 63.1,
     "evPct": 20.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910110-4594326",
@@ -3112,9 +3942,9 @@
     "probPct": 64.0,
     "evPct": 22.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910110-4433083",
@@ -3140,9 +3970,9 @@
     "probPct": 57.0,
     "evPct": 8.8,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 3.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910110-4432810",
@@ -3168,9 +3998,9 @@
     "probPct": 63.1,
     "evPct": 20.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 8.0 vs 5.5 REB"
   },
   {
     "id": "PROP-401910110-5112087",
@@ -3196,9 +4026,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 2.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401910111-3934719",
@@ -3224,9 +4054,9 @@
     "probPct": 64.4,
     "evPct": 22.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 3.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910111-3147657",
@@ -3252,9 +4082,9 @@
     "probPct": 67.8,
     "evPct": 29.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 6.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910111-3934672",
@@ -3280,9 +4110,9 @@
     "probPct": 62.3,
     "evPct": 18.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910111-3914044",
@@ -3308,9 +4138,9 @@
     "probPct": 59.9,
     "evPct": 14.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910111-3136195",
@@ -3336,9 +4166,9 @@
     "probPct": 62.0,
     "evPct": 18.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 5.5 AST"
   },
   {
     "id": "PROP-401910111-3202",
@@ -3364,9 +4194,9 @@
     "probPct": 58.8,
     "evPct": 12.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910111-4433192",
@@ -3392,9 +4222,9 @@
     "probPct": 66.9,
     "evPct": 27.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 3.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910111-4871144",
@@ -3420,9 +4250,9 @@
     "probPct": 57.2,
     "evPct": 9.2,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 8.5 AST"
   },
   {
     "id": "PROP-401910111-4711272",
@@ -3448,9 +4278,9 @@
     "probPct": 57.9,
     "evPct": 10.5,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910111-2990992",
@@ -3476,9 +4306,9 @@
     "probPct": 55.5,
     "evPct": 6.0,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 18.0 vs 11.5 PRA"
   },
   {
     "id": "PROP-401910111-4432639",
@@ -3504,9 +4334,9 @@
     "probPct": 59.9,
     "evPct": 14.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 8.0 vs 6.5 REB"
   },
   {
     "id": "PROP-401910111-4684740",
@@ -3532,9 +4362,9 @@
     "probPct": 54.3,
     "evPct": 3.7,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 49.0 vs 28.5 PRA"
   },
   {
     "id": "PROP-401910111-2991230",
@@ -3560,9 +4390,9 @@
     "probPct": 61.8,
     "evPct": 18.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910112-4278039",
@@ -3588,9 +4418,9 @@
     "probPct": 62.3,
     "evPct": 18.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910112-5149077",
@@ -3616,9 +4446,9 @@
     "probPct": 54.2,
     "evPct": 3.5,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910112-4431680",
@@ -3644,9 +4474,9 @@
     "probPct": 63.1,
     "evPct": 20.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910112-4397183",
@@ -3672,9 +4502,9 @@
     "probPct": 75.8,
     "evPct": 44.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 3.5 3PM"
   },
   {
     "id": "PROP-401910112-3136193",
@@ -3700,9 +4530,9 @@
     "probPct": 66.2,
     "evPct": 26.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910112-4066383",
@@ -3728,9 +4558,9 @@
     "probPct": 66.9,
     "evPct": 27.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910112-3155526",
@@ -3756,9 +4586,9 @@
     "probPct": 57.9,
     "evPct": 10.5,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910112-4278585",
@@ -3784,9 +4614,9 @@
     "probPct": 67.5,
     "evPct": 28.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 7.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910112-4601023",
@@ -3812,9 +4642,9 @@
     "probPct": 64.4,
     "evPct": 22.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910112-5203685",
@@ -3840,9 +4670,9 @@
     "probPct": 59.4,
     "evPct": 13.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 10.0 vs 7.5 REB"
   },
   {
     "id": "PROP-401910112-3907497",
@@ -3868,9 +4698,9 @@
     "probPct": 64.6,
     "evPct": 23.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 4.5 AST"
   },
   {
     "id": "PROP-401910113-4397002",
@@ -3896,9 +4726,9 @@
     "probPct": 57.3,
     "evPct": 9.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 4.5 AST"
   },
   {
     "id": "PROP-401910113-3032976",
@@ -3924,9 +4754,9 @@
     "probPct": 59.9,
     "evPct": 14.4,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 12.0 vs 9.5 REB"
   },
   {
     "id": "PROP-401910113-4592492",
@@ -3952,9 +4782,9 @@
     "probPct": 58.8,
     "evPct": 12.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 8.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910113-4433247",
@@ -3980,9 +4810,9 @@
     "probPct": 56.1,
     "evPct": 7.1,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 1.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910113-3136196",
@@ -4008,9 +4838,9 @@
     "probPct": 61.8,
     "evPct": 18.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401910113-4431671",
@@ -4036,9 +4866,9 @@
     "probPct": 63.8,
     "evPct": 21.8,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910113-4432847",
@@ -4064,9 +4894,9 @@
     "probPct": 61.2,
     "evPct": 16.8,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910113-4873138",
@@ -4092,9 +4922,9 @@
     "probPct": 60.4,
     "evPct": 15.3,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 5.5 REB"
   },
   {
     "id": "PROP-401910113-4277919",
@@ -4120,9 +4950,9 @@
     "probPct": 58.5,
     "evPct": 11.7,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401910113-4433627",
@@ -4148,9 +4978,9 @@
     "probPct": 56.4,
     "evPct": 7.7,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 8.0 vs 6.5 AST"
   },
   {
     "id": "PROP-401910113-4397077",
@@ -4176,9 +5006,9 @@
     "probPct": 69.1,
     "evPct": 31.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910113-4066336",
@@ -4204,9 +5034,9 @@
     "probPct": 69.1,
     "evPct": 31.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910113-3133602",
@@ -4232,9 +5062,9 @@
     "probPct": 58.2,
     "evPct": 11.1,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 3.5 3PM"
   },
   {
     "id": "PROP-401910113-3102530",
@@ -4260,9 +5090,9 @@
     "probPct": 57.7,
     "evPct": 10.2,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 8.5 PTS"
   },
   {
     "id": "PROP-401910113-5041955",
@@ -4288,9 +5118,9 @@
     "probPct": 55.9,
     "evPct": 6.7,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 4.5 REB"
   },
   {
     "id": "PROP-401910113-5105839",
@@ -4316,9 +5146,9 @@
     "probPct": 63.8,
     "evPct": 21.8,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 3.5 3PM"
   },
   {
     "id": "PROP-401910114-4397136",
@@ -4344,9 +5174,9 @@
     "probPct": 56.1,
     "evPct": 7.1,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 1.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910114-5144091",
@@ -4372,9 +5202,9 @@
     "probPct": 66.2,
     "evPct": 26.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 2.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401910114-4437244",
@@ -4400,9 +5230,9 @@
     "probPct": 60.3,
     "evPct": 15.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 4.0 vs 3.5 AST"
   },
   {
     "id": "PROP-401910114-4277813",
@@ -4428,9 +5258,9 @@
     "probPct": 57.9,
     "evPct": 10.5,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910114-5061589",
@@ -4456,9 +5286,9 @@
     "probPct": 65.0,
     "evPct": 24.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401910114-4278104",
@@ -4484,9 +5314,9 @@
     "probPct": 56.2,
     "evPct": 7.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 7.5 REB"
   },
   {
     "id": "PROP-401910114-4869780",
@@ -4512,9 +5342,9 @@
     "probPct": 64.0,
     "evPct": 22.2,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 3.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401910114-4431675",
@@ -4540,9 +5370,9 @@
     "probPct": 62.4,
     "evPct": 19.1,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 4.0 vs 4.5 REB"
   },
   {
     "id": "PROP-401910114-4397014",
@@ -4568,9 +5398,9 @@
     "probPct": 61.5,
     "evPct": 17.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 8.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910114-4433136",
@@ -4596,9 +5426,9 @@
     "probPct": 59.5,
     "evPct": 13.6,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 10.0 vs 11.5 PTS"
   },
   {
     "id": "PROP-401910114-4592691",
@@ -4624,9 +5454,9 @@
     "probPct": 58.3,
     "evPct": 11.3,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 8.0 vs 5.5 REB"
   },
   {
     "id": "PROP-401910114-4278580",
@@ -4652,9 +5482,9 @@
     "probPct": 65.5,
     "evPct": 25.0,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401910114-4066457",
@@ -4680,9 +5510,9 @@
     "probPct": 57.9,
     "evPct": 10.5,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401910114-3907498",
@@ -4708,9 +5538,9 @@
     "probPct": 66.9,
     "evPct": 27.7,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 3.5 REB"
   },
   {
     "id": "PROP-401910114-4433137",
@@ -4736,9 +5566,9 @@
     "probPct": 55.0,
     "evPct": 5.0,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 3.0 vs 2.5 REB"
   },
   {
     "id": "NBA-401910098-ats",
