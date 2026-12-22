@@ -36,7 +36,7 @@
     "total_market_ev_pct": 6.5,
     "game_total": 221.5,
     "eighty_two_note": "BBR: WSH -0.8",
-    "generated_at": "Dec 22, 09:29 AM ET"
+    "generated_at": "Dec 22, 04:36 PM ET"
   },
   {
     "id": "401910170",
@@ -75,7 +75,7 @@
     "total_market_ev_pct": 12.8,
     "game_total": 218.5,
     "eighty_two_note": "BBR: OKC +0.2 | DET +0.5",
-    "generated_at": "Dec 22, 09:29 AM ET"
+    "generated_at": "Dec 22, 04:36 PM ET"
   },
   {
     "id": "401910171",
@@ -88,32 +88,32 @@
     "tipoff": "12/22 - 10:30 PM EST",
     "has_line": true,
     "has_total": true,
-    "market_line": "GS -3.5",
-    "over_under": 227.5,
+    "market_line": "GS +2.5",
+    "over_under": 221.5,
     "away_proj": 112.3,
     "home_proj": 113.8,
     "total_proj": 226.1,
     "exp_pace": 95.6,
-    "edge_pts": 2.0,
-    "total_edge_pts": 1.4,
-    "spread_pick": "DAL +3.5",
-    "total_pick": "U 227.5",
-    "spread_cover_pct": 56.9,
-    "total_cover_pct": 54.3,
+    "edge_pts": 4.0,
+    "total_edge_pts": 4.6,
+    "spread_pick": "GS +2.5",
+    "total_pick": "O 221.5",
+    "spread_cover_pct": 63.6,
+    "total_cover_pct": 63.8,
     "favored_team": "GS",
     "favored_prob": 55.2,
     "best_book": "ESPN",
     "best_odds": -110,
     "no_vig_odds": -100,
     "no_vig_prob": 50.0,
-    "market_ev_pct": 8.6,
+    "market_ev_pct": 21.4,
     "total_best_book": "ESPN",
     "total_best_odds": -110,
     "total_no_vig_odds": -100,
     "total_no_vig_prob": 50.0,
-    "total_market_ev_pct": 3.7,
-    "game_total": 227.5,
+    "total_market_ev_pct": 21.8,
+    "game_total": 221.5,
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 22, 09:29 AM ET"
+    "generated_at": "Dec 22, 04:36 PM ET"
   }
 ]
