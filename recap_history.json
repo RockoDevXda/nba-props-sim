@@ -330,9 +330,9 @@
     "probPct": 64.2,
     "evPct": 22.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 AST"
   },
   {
     "id": "PROP-401909097-4845367",
@@ -358,9 +358,9 @@
     "probPct": 56.6,
     "evPct": 8.1,
     "qualified": false,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401909097-4592479",
@@ -386,9 +386,9 @@
     "probPct": 72.0,
     "evPct": 37.5,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401909097-5037871",
@@ -414,9 +414,9 @@
     "probPct": 67.5,
     "evPct": 28.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 0.0 vs 1.5 3PM"
   },
   {
     "id": "PROP-401909097-6440",
@@ -442,9 +442,9 @@
     "probPct": 66.2,
     "evPct": 26.4,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 1.0 vs 2.5 AST"
   },
   {
     "id": "PROP-401909097-4395630",
@@ -470,9 +470,9 @@
     "probPct": 72.6,
     "evPct": 38.6,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": false,
+    "unitDelta": -1.0,
+    "finalText": "Actual 3.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401909097-5104157",
@@ -498,9 +498,9 @@
     "probPct": 60.7,
     "evPct": 15.9,
     "qualified": true,
-    "hit": null,
-    "unitDelta": 0.0,
-    "finalText": "Awaiting result"
+    "hit": true,
+    "unitDelta": 0.91,
+    "finalText": "Actual 2.0 vs 2.5 3PM"
   },
   {
     "id": "PROP-401909097-3934719",
