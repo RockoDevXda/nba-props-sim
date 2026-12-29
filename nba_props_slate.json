@@ -192,7 +192,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4278067",
@@ -355,7 +355,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4871145",
@@ -550,7 +550,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4395626",
@@ -713,7 +713,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4432822",
@@ -908,7 +908,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "2595516",
@@ -1071,7 +1071,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4431687",
@@ -1266,7 +1266,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5095151",
@@ -1461,7 +1461,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4278039",
@@ -1656,7 +1656,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4869342",
@@ -1819,7 +1819,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4397020",
@@ -2014,7 +2014,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5106262",
@@ -2177,7 +2177,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5149077",
@@ -2340,7 +2340,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4280151",
@@ -2535,7 +2535,202 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
+  },
+  {
+    "id": "2490149",
+    "player": "CJ McCollum",
+    "team": "ATL",
+    "opponent": "CHI",
+    "game_id": "401910211",
+    "game_total": 233.5,
+    "avg_min": 26.2,
+    "has_under": true,
+    "best_prop": {
+      "stat": "3PM",
+      "market": "U 1.5 3PM",
+      "side": "U",
+      "line": 1.5,
+      "proj": 1.4,
+      "prob": 54.0,
+      "hits": 5,
+      "hit_str": "5/10",
+      "dots": "1100011001",
+      "best_book": "ESPN L10",
+      "best_odds": -110,
+      "no_vig_odds": -110,
+      "no_vig_prob": 54.0,
+      "market_ev_pct": 3.1
+    },
+    "all_props": [
+      {
+        "stat": "3PM",
+        "market": "U 1.5 3PM",
+        "side": "U",
+        "line": 1.5,
+        "proj": 1.4,
+        "prob": 54.0,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "1100011001",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 54.0,
+        "market_ev_pct": 3.1
+      },
+      {
+        "stat": "REB",
+        "market": "O 3.5 Reb",
+        "side": "O",
+        "line": 3.5,
+        "proj": 3.7,
+        "prob": 53.3,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "0001101011",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 53.3,
+        "market_ev_pct": 1.8
+      },
+      {
+        "stat": "AST",
+        "market": "O 4.5 Ast",
+        "side": "O",
+        "line": 4.5,
+        "proj": 4.6,
+        "prob": 51.2,
+        "hits": 4,
+        "hit_str": "4/10",
+        "dots": "0101100010",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 51.2,
+        "market_ev_pct": -2.3
+      },
+      {
+        "stat": "PRA",
+        "market": "O 21.5 PRA",
+        "side": "O",
+        "line": 21.5,
+        "proj": 21.7,
+        "prob": 51.1,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "0001100111",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 51.1,
+        "market_ev_pct": -2.4
+      },
+      {
+        "stat": "PTS",
+        "market": "U 13.5 Pts",
+        "side": "U",
+        "line": 13.5,
+        "proj": 13.4,
+        "prob": 50.7,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "1101011000",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 50.7,
+        "market_ev_pct": -3.2
+      },
+      {
+        "stat": "PTS",
+        "market": "O 13.5 Pts",
+        "side": "O",
+        "line": 13.5,
+        "proj": 13.4,
+        "prob": 49.3,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "0010100111",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 49.3,
+        "market_ev_pct": -5.9
+      },
+      {
+        "stat": "PRA",
+        "market": "U 21.5 PRA",
+        "side": "U",
+        "line": 21.5,
+        "proj": 21.7,
+        "prob": 48.9,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "1110011000",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 48.9,
+        "market_ev_pct": -6.6
+      },
+      {
+        "stat": "AST",
+        "market": "U 4.5 Ast",
+        "side": "U",
+        "line": 4.5,
+        "proj": 4.6,
+        "prob": 48.8,
+        "hits": 6,
+        "hit_str": "6/10",
+        "dots": "1010011101",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 48.8,
+        "market_ev_pct": -6.8
+      },
+      {
+        "stat": "REB",
+        "market": "U 3.5 Reb",
+        "side": "U",
+        "line": 3.5,
+        "proj": 3.7,
+        "prob": 46.7,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "1110010100",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 46.7,
+        "market_ev_pct": -10.8
+      },
+      {
+        "stat": "3PM",
+        "market": "O 1.5 3PM",
+        "side": "O",
+        "line": 1.5,
+        "proj": 1.4,
+        "prob": 46.0,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "0011100110",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 46.0,
+        "market_ev_pct": -12.2
+      }
+    ],
+    "alt_props": [],
+    "tags": [
+      "ESPN L10",
+      "No-Vig -110"
+    ],
+    "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4431680",
@@ -2730,7 +2925,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: ATL +0.2 | CHI -0.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4066320",
@@ -2738,7 +2933,7 @@
     "team": "ORL",
     "opponent": "CHA",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 33.4,
     "has_under": true,
     "best_prop": {
@@ -2925,7 +3120,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4712849",
@@ -2933,7 +3128,7 @@
     "team": "ORL",
     "opponent": "CHA",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 31.1,
     "has_under": true,
     "best_prop": {
@@ -3120,7 +3315,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4277847",
@@ -3128,7 +3323,7 @@
     "team": "ORL",
     "opponent": "CHA",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 29.6,
     "has_under": true,
     "best_prop": {
@@ -3315,7 +3510,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4702382",
@@ -3323,7 +3518,7 @@
     "team": "ORL",
     "opponent": "CHA",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 32.0,
     "has_under": true,
     "best_prop": {
@@ -3510,7 +3705,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4397140",
@@ -3518,7 +3713,7 @@
     "team": "ORL",
     "opponent": "CHA",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 18.5,
     "has_under": true,
     "best_prop": {
@@ -3705,7 +3900,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4432165",
@@ -3713,7 +3908,7 @@
     "team": "ORL",
     "opponent": "CHA",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 29.7,
     "has_under": true,
     "best_prop": {
@@ -3900,7 +4095,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "6478",
@@ -3908,7 +4103,7 @@
     "team": "ORL",
     "opponent": "CHA",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 21.5,
     "has_under": true,
     "best_prop": {
@@ -4063,7 +4258,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3135045",
@@ -4071,7 +4266,7 @@
     "team": "CHA",
     "opponent": "ORL",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 30.6,
     "has_under": true,
     "best_prop": {
@@ -4258,7 +4453,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5060701",
@@ -4266,7 +4461,7 @@
     "team": "CHA",
     "opponent": "ORL",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 18.9,
     "has_under": true,
     "best_prop": {
@@ -4453,7 +4648,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4576060",
@@ -4461,7 +4656,7 @@
     "team": "CHA",
     "opponent": "ORL",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 21.9,
     "has_under": true,
     "best_prop": {
@@ -4616,7 +4811,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4433287",
@@ -4624,7 +4819,7 @@
     "team": "CHA",
     "opponent": "ORL",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 33.0,
     "has_under": true,
     "best_prop": {
@@ -4811,7 +5006,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "2583632",
@@ -4819,7 +5014,7 @@
     "team": "CHA",
     "opponent": "ORL",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 18.2,
     "has_under": true,
     "best_prop": {
@@ -4910,7 +5105,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4396971",
@@ -4918,7 +5113,7 @@
     "team": "CHA",
     "opponent": "ORL",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 35.9,
     "has_under": true,
     "best_prop": {
@@ -5105,7 +5300,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3032979",
@@ -5113,7 +5308,7 @@
     "team": "CHA",
     "opponent": "ORL",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 21.6,
     "has_under": true,
     "best_prop": {
@@ -5268,7 +5463,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4066218",
@@ -5276,7 +5471,7 @@
     "team": "CHA",
     "opponent": "ORL",
     "game_id": "401910212",
-    "game_total": 202.5,
+    "game_total": 204.5,
     "avg_min": 21.4,
     "has_under": true,
     "best_prop": {
@@ -5431,7 +5626,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHA -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4396907",
@@ -5439,7 +5634,7 @@
     "team": "LAC",
     "opponent": "IND",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 28.6,
     "has_under": true,
     "best_prop": {
@@ -5594,7 +5789,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3064290",
@@ -5602,7 +5797,7 @@
     "team": "LAC",
     "opponent": "IND",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 26.1,
     "has_under": true,
     "best_prop": {
@@ -5757,7 +5952,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3913176",
@@ -5765,7 +5960,7 @@
     "team": "LAC",
     "opponent": "IND",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 30.1,
     "has_under": true,
     "best_prop": {
@@ -5952,7 +6147,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3448",
@@ -5960,7 +6155,7 @@
     "team": "LAC",
     "opponent": "IND",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 24.3,
     "has_under": true,
     "best_prop": {
@@ -6147,7 +6342,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5075626",
@@ -6155,7 +6350,7 @@
     "team": "LAC",
     "opponent": "IND",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 21.9,
     "has_under": true,
     "best_prop": {
@@ -6310,7 +6505,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4702352",
@@ -6318,7 +6513,7 @@
     "team": "LAC",
     "opponent": "IND",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 20.6,
     "has_under": true,
     "best_prop": {
@@ -6473,7 +6668,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4065778",
@@ -6481,7 +6676,7 @@
     "team": "LAC",
     "opponent": "IND",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 26.1,
     "has_under": true,
     "best_prop": {
@@ -6668,7 +6863,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5254165",
@@ -6676,7 +6871,7 @@
     "team": "LAC",
     "opponent": "IND",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 22.9,
     "has_under": true,
     "best_prop": {
@@ -6863,7 +7058,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4395712",
@@ -6871,7 +7066,7 @@
     "team": "IND",
     "opponent": "LAC",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 31.3,
     "has_under": true,
     "best_prop": {
@@ -7058,7 +7253,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4396909",
@@ -7066,7 +7261,7 @@
     "team": "IND",
     "opponent": "LAC",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 30.9,
     "has_under": true,
     "best_prop": {
@@ -7253,7 +7448,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3133603",
@@ -7261,7 +7456,7 @@
     "team": "IND",
     "opponent": "LAC",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 29.0,
     "has_under": true,
     "best_prop": {
@@ -7416,7 +7611,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3149673",
@@ -7424,7 +7619,7 @@
     "team": "IND",
     "opponent": "LAC",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 30.6,
     "has_under": true,
     "best_prop": {
@@ -7611,7 +7806,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4278355",
@@ -7619,7 +7814,7 @@
     "team": "IND",
     "opponent": "LAC",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 20.7,
     "has_under": true,
     "best_prop": {
@@ -7806,7 +8001,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4017837",
@@ -7814,7 +8009,7 @@
     "team": "IND",
     "opponent": "LAC",
     "game_id": "401910213",
-    "game_total": 224.5,
+    "game_total": 221.5,
     "avg_min": 28.4,
     "has_under": true,
     "best_prop": {
@@ -7969,7 +8164,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAC -0.8",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4066261",
@@ -7977,7 +8172,7 @@
     "team": "MIA",
     "opponent": "DAL",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 31.9,
     "has_under": true,
     "best_prop": {
@@ -8164,7 +8359,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3032977",
@@ -8172,7 +8367,7 @@
     "team": "MIA",
     "opponent": "DAL",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 30.9,
     "has_under": true,
     "best_prop": {
@@ -8359,7 +8554,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5107157",
@@ -8367,7 +8562,7 @@
     "team": "MIA",
     "opponent": "DAL",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 21.0,
     "has_under": true,
     "best_prop": {
@@ -8522,7 +8717,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4601025",
@@ -8530,7 +8725,7 @@
     "team": "MIA",
     "opponent": "DAL",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 26.6,
     "has_under": true,
     "best_prop": {
@@ -8685,7 +8880,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4278053",
@@ -8693,7 +8888,7 @@
     "team": "MIA",
     "opponent": "DAL",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 32.2,
     "has_under": true,
     "best_prop": {
@@ -8880,7 +9075,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "6475",
@@ -8888,7 +9083,7 @@
     "team": "MIA",
     "opponent": "DAL",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 24.3,
     "has_under": true,
     "best_prop": {
@@ -9075,7 +9270,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3059319",
@@ -9083,7 +9278,7 @@
     "team": "MIA",
     "opponent": "DAL",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 19.7,
     "has_under": true,
     "best_prop": {
@@ -9238,7 +9433,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4593125",
@@ -9246,7 +9441,7 @@
     "team": "DAL",
     "opponent": "MIA",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 21.8,
     "has_under": true,
     "best_prop": {
@@ -9433,7 +9628,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5148538",
@@ -9441,7 +9636,7 @@
     "team": "DAL",
     "opponent": "MIA",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 19.3,
     "has_under": true,
     "best_prop": {
@@ -9628,7 +9823,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5041939",
@@ -9636,7 +9831,7 @@
     "team": "DAL",
     "opponent": "MIA",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 38.4,
     "has_under": true,
     "best_prop": {
@@ -9823,7 +10018,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4278049",
@@ -9831,7 +10026,7 @@
     "team": "DAL",
     "opponent": "MIA",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 30.4,
     "has_under": true,
     "best_prop": {
@@ -9986,7 +10181,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4873153",
@@ -9994,7 +10189,7 @@
     "team": "DAL",
     "opponent": "MIA",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 23.6,
     "has_under": true,
     "best_prop": {
@@ -10149,7 +10344,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4278594",
@@ -10157,7 +10352,7 @@
     "team": "DAL",
     "opponent": "MIA",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 18.6,
     "has_under": true,
     "best_prop": {
@@ -10312,7 +10507,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3138160",
@@ -10320,7 +10515,7 @@
     "team": "DAL",
     "opponent": "MIA",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 26.4,
     "has_under": true,
     "best_prop": {
@@ -10507,7 +10702,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5211175",
@@ -10515,7 +10710,7 @@
     "team": "DAL",
     "opponent": "MIA",
     "game_id": "401910214",
-    "game_total": 233.5,
+    "game_total": 230.5,
     "avg_min": 25.3,
     "has_under": true,
     "best_prop": {
@@ -10702,7 +10897,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DAL +0.4",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5061568",
@@ -10710,7 +10905,7 @@
     "team": "SA",
     "opponent": "MEM",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 24.2,
     "has_under": true,
     "best_prop": {
@@ -10897,7 +11092,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4845367",
@@ -10905,7 +11100,7 @@
     "team": "SA",
     "opponent": "MEM",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 33.5,
     "has_under": true,
     "best_prop": {
@@ -11092,7 +11287,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4592479",
@@ -11100,7 +11295,7 @@
     "team": "SA",
     "opponent": "MEM",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 31.2,
     "has_under": true,
     "best_prop": {
@@ -11287,7 +11482,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5037871",
@@ -11295,7 +11490,7 @@
     "team": "SA",
     "opponent": "MEM",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 30.4,
     "has_under": true,
     "best_prop": {
@@ -11482,7 +11677,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "6440",
@@ -11490,7 +11685,7 @@
     "team": "SA",
     "opponent": "MEM",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 22.7,
     "has_under": true,
     "best_prop": {
@@ -11677,7 +11872,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4395630",
@@ -11685,7 +11880,7 @@
     "team": "SA",
     "opponent": "MEM",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 33.0,
     "has_under": true,
     "best_prop": {
@@ -11872,7 +12067,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5104157",
@@ -11880,7 +12075,7 @@
     "team": "SA",
     "opponent": "MEM",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 34.5,
     "has_under": true,
     "best_prop": {
@@ -12067,7 +12262,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5041935",
@@ -12075,7 +12270,7 @@
     "team": "MEM",
     "opponent": "SA",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 25.9,
     "has_under": true,
     "best_prop": {
@@ -12262,7 +12457,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4903027",
@@ -12270,7 +12465,7 @@
     "team": "MEM",
     "opponent": "SA",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 31.0,
     "has_under": true,
     "best_prop": {
@@ -12457,7 +12652,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4600663",
@@ -12465,7 +12660,7 @@
     "team": "MEM",
     "opponent": "SA",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 21.5,
     "has_under": true,
     "best_prop": {
@@ -12620,7 +12815,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "2991070",
@@ -12628,7 +12823,7 @@
     "team": "MEM",
     "opponent": "SA",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 19.7,
     "has_under": true,
     "best_prop": {
@@ -12815,7 +13010,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4594326",
@@ -12823,7 +13018,7 @@
     "team": "MEM",
     "opponent": "SA",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 26.3,
     "has_under": true,
     "best_prop": {
@@ -12946,7 +13141,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4433083",
@@ -12954,7 +13149,7 @@
     "team": "MEM",
     "opponent": "SA",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 32.8,
     "has_under": true,
     "best_prop": {
@@ -13141,7 +13336,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4432810",
@@ -13149,7 +13344,7 @@
     "team": "MEM",
     "opponent": "SA",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 19.0,
     "has_under": true,
     "best_prop": {
@@ -13272,7 +13467,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5112087",
@@ -13280,7 +13475,7 @@
     "team": "MEM",
     "opponent": "SA",
     "game_id": "401910215",
-    "game_total": 217.5,
+    "game_total": 218.5,
     "avg_min": 22.5,
     "has_under": true,
     "best_prop": {
@@ -13467,7 +13662,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: MEM +0.7 | SA +1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5164559",
@@ -13598,7 +13793,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5082206",
@@ -13793,7 +13988,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4997526",
@@ -13956,7 +14151,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4397475",
@@ -14151,7 +14346,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4395725",
@@ -14346,7 +14541,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4397233",
@@ -14477,202 +14672,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
-  },
-  {
-    "id": "4591725",
-    "player": "Ryan Rollins",
-    "team": "MIL",
-    "opponent": "OKC",
-    "game_id": "401910216",
-    "game_total": 226.5,
-    "avg_min": 27.8,
-    "has_under": true,
-    "best_prop": {
-      "stat": "REB",
-      "market": "O 3.5 Reb",
-      "side": "O",
-      "line": 3.5,
-      "proj": 3.7,
-      "prob": 54.4,
-      "hits": 4,
-      "hit_str": "4/10",
-      "dots": "1000011010",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 54.4,
-      "market_ev_pct": 3.9
-    },
-    "all_props": [
-      {
-        "stat": "REB",
-        "market": "O 3.5 Reb",
-        "side": "O",
-        "line": 3.5,
-        "proj": 3.7,
-        "prob": 54.4,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1000011010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 54.4,
-        "market_ev_pct": 3.9
-      },
-      {
-        "stat": "3PM",
-        "market": "O 1.5 3PM",
-        "side": "O",
-        "line": 1.5,
-        "proj": 1.6,
-        "prob": 53.1,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1000011110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 53.1,
-        "market_ev_pct": 1.4
-      },
-      {
-        "stat": "PTS",
-        "market": "U 15.5 Pts",
-        "side": "U",
-        "line": 15.5,
-        "proj": 15.1,
-        "prob": 52.0,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1110000001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 52.0,
-        "market_ev_pct": -0.7
-      },
-      {
-        "stat": "PRA",
-        "market": "U 23.5 PRA",
-        "side": "U",
-        "line": 23.5,
-        "proj": 23.3,
-        "prob": 50.8,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1110000001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.8,
-        "market_ev_pct": -3.0
-      },
-      {
-        "stat": "AST",
-        "market": "O 4.5 Ast",
-        "side": "O",
-        "line": 4.5,
-        "proj": 4.5,
-        "prob": 50.0,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1000111101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.0,
-        "market_ev_pct": -4.5
-      },
-      {
-        "stat": "AST",
-        "market": "U 4.5 Ast",
-        "side": "U",
-        "line": 4.5,
-        "proj": 4.5,
-        "prob": 50.0,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0111000010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.0,
-        "market_ev_pct": -4.5
-      },
-      {
-        "stat": "PRA",
-        "market": "O 23.5 PRA",
-        "side": "O",
-        "line": 23.5,
-        "proj": 23.3,
-        "prob": 49.2,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0001111110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 49.2,
-        "market_ev_pct": -6.1
-      },
-      {
-        "stat": "PTS",
-        "market": "O 15.5 Pts",
-        "side": "O",
-        "line": 15.5,
-        "proj": 15.1,
-        "prob": 48.0,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0001111110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.0,
-        "market_ev_pct": -8.4
-      },
-      {
-        "stat": "3PM",
-        "market": "U 1.5 3PM",
-        "side": "U",
-        "line": 1.5,
-        "proj": 1.6,
-        "prob": 46.9,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0111100001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 46.9,
-        "market_ev_pct": -10.5
-      },
-      {
-        "stat": "REB",
-        "market": "U 3.5 Reb",
-        "side": "U",
-        "line": 3.5,
-        "proj": 3.7,
-        "prob": 45.6,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0111100101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 45.6,
-        "market_ev_pct": -12.9
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5105623",
@@ -14867,7 +14867,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "2991350",
@@ -15062,7 +15062,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4278073",
@@ -15257,7 +15257,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4222252",
@@ -15420,7 +15420,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5174983",
@@ -15583,7 +15583,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4683778",
@@ -15778,7 +15778,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5241364",
@@ -15973,7 +15973,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3133626",
@@ -16168,7 +16168,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: OKC +0.3 | MIL -1.2",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5101761",
@@ -16176,7 +16176,7 @@
     "team": "BKN",
     "opponent": "POR",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 31.4,
     "has_under": true,
     "best_prop": {
@@ -16363,7 +16363,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4712896",
@@ -16371,7 +16371,7 @@
     "team": "BKN",
     "opponent": "POR",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 21.1,
     "has_under": true,
     "best_prop": {
@@ -16558,7 +16558,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5175643",
@@ -16566,7 +16566,7 @@
     "team": "BKN",
     "opponent": "POR",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 21.4,
     "has_under": true,
     "best_prop": {
@@ -16721,7 +16721,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4397688",
@@ -16729,7 +16729,7 @@
     "team": "BKN",
     "opponent": "POR",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 33.0,
     "has_under": true,
     "best_prop": {
@@ -16916,7 +16916,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3064514",
@@ -16924,7 +16924,7 @@
     "team": "BKN",
     "opponent": "POR",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 34.9,
     "has_under": true,
     "best_prop": {
@@ -17111,7 +17111,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4432194",
@@ -17119,7 +17119,7 @@
     "team": "BKN",
     "opponent": "POR",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 28.5,
     "has_under": true,
     "best_prop": {
@@ -17274,7 +17274,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5107173",
@@ -17282,7 +17282,7 @@
     "team": "BKN",
     "opponent": "POR",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 25.3,
     "has_under": true,
     "best_prop": {
@@ -17469,7 +17469,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4683021",
@@ -17477,7 +17477,7 @@
     "team": "POR",
     "opponent": "BKN",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 36.5,
     "has_under": true,
     "best_prop": {
@@ -17664,7 +17664,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4431736",
@@ -17672,7 +17672,7 @@
     "team": "POR",
     "opponent": "BKN",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 36.1,
     "has_under": true,
     "best_prop": {
@@ -17859,7 +17859,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5081727",
@@ -17867,7 +17867,7 @@
     "team": "POR",
     "opponent": "BKN",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 22.7,
     "has_under": true,
     "best_prop": {
@@ -18022,7 +18022,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5105565",
@@ -18030,7 +18030,7 @@
     "team": "POR",
     "opponent": "BKN",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 26.8,
     "has_under": true,
     "best_prop": {
@@ -18185,7 +18185,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4683678",
@@ -18193,7 +18193,7 @@
     "team": "POR",
     "opponent": "BKN",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 27.2,
     "has_under": true,
     "best_prop": {
@@ -18380,7 +18380,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3995",
@@ -18388,7 +18388,7 @@
     "team": "POR",
     "opponent": "BKN",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 31.3,
     "has_under": true,
     "best_prop": {
@@ -18575,7 +18575,202 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
+  },
+  {
+    "id": "6606",
+    "player": "Damian Lillard",
+    "team": "POR",
+    "opponent": "BKN",
+    "game_id": "401910217",
+    "game_total": 223.5,
+    "avg_min": 29.5,
+    "has_under": true,
+    "best_prop": {
+      "stat": "REB",
+      "market": "U 3.5 Reb",
+      "side": "U",
+      "line": 3.5,
+      "proj": 2.8,
+      "prob": 68.0,
+      "hits": 9,
+      "hit_str": "9/10",
+      "dots": "1111110111",
+      "best_book": "ESPN L10",
+      "best_odds": -110,
+      "no_vig_odds": -110,
+      "no_vig_prob": 68.0,
+      "market_ev_pct": 29.8
+    },
+    "all_props": [
+      {
+        "stat": "REB",
+        "market": "U 3.5 Reb",
+        "side": "U",
+        "line": 3.5,
+        "proj": 2.8,
+        "prob": 68.0,
+        "hits": 9,
+        "hit_str": "9/10",
+        "dots": "1111110111",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 68.0,
+        "market_ev_pct": 29.8
+      },
+      {
+        "stat": "3PM",
+        "market": "U 3.5 3PM",
+        "side": "U",
+        "line": 3.5,
+        "proj": 3.3,
+        "prob": 54.2,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "1010100110",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 54.2,
+        "market_ev_pct": 3.5
+      },
+      {
+        "stat": "AST",
+        "market": "U 4.5 Ast",
+        "side": "U",
+        "line": 4.5,
+        "proj": 4.3,
+        "prob": 53.6,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "0110101100",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 53.6,
+        "market_ev_pct": 2.3
+      },
+      {
+        "stat": "PTS",
+        "market": "U 21.5 Pts",
+        "side": "U",
+        "line": 21.5,
+        "proj": 21.3,
+        "prob": 51.0,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "1010100110",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 51.0,
+        "market_ev_pct": -2.6
+      },
+      {
+        "stat": "PRA",
+        "market": "U 28.5 PRA",
+        "side": "U",
+        "line": 28.5,
+        "proj": 28.4,
+        "prob": 50.5,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "1010100110",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 50.5,
+        "market_ev_pct": -3.6
+      },
+      {
+        "stat": "PRA",
+        "market": "O 28.5 PRA",
+        "side": "O",
+        "line": 28.5,
+        "proj": 28.4,
+        "prob": 49.5,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "0101011001",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 49.5,
+        "market_ev_pct": -5.5
+      },
+      {
+        "stat": "PTS",
+        "market": "O 21.5 Pts",
+        "side": "O",
+        "line": 21.5,
+        "proj": 21.3,
+        "prob": 49.0,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "0101011001",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 49.0,
+        "market_ev_pct": -6.5
+      },
+      {
+        "stat": "AST",
+        "market": "O 4.5 Ast",
+        "side": "O",
+        "line": 4.5,
+        "proj": 4.3,
+        "prob": 46.4,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "1001010011",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 46.4,
+        "market_ev_pct": -11.4
+      },
+      {
+        "stat": "3PM",
+        "market": "O 3.5 3PM",
+        "side": "O",
+        "line": 3.5,
+        "proj": 3.3,
+        "prob": 45.8,
+        "hits": 5,
+        "hit_str": "5/10",
+        "dots": "0101011001",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 45.8,
+        "market_ev_pct": -12.6
+      },
+      {
+        "stat": "REB",
+        "market": "O 3.5 Reb",
+        "side": "O",
+        "line": 3.5,
+        "proj": 2.8,
+        "prob": 32.0,
+        "hits": 1,
+        "hit_str": "1/10",
+        "dots": "0000001000",
+        "best_book": "ESPN L10",
+        "best_odds": -110,
+        "no_vig_odds": -110,
+        "no_vig_prob": 32.0,
+        "market_ev_pct": -38.9
+      }
+    ],
+    "alt_props": [],
+    "tags": [
+      "ESPN L10",
+      "No-Vig -110"
+    ],
+    "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4279888",
@@ -18583,7 +18778,7 @@
     "team": "POR",
     "opponent": "BKN",
     "game_id": "401910217",
-    "game_total": 221.5,
+    "game_total": 223.5,
     "avg_min": 33.1,
     "has_under": true,
     "best_prop": {
@@ -18770,7 +18965,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: POR +0.3 | BKN -0.5",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4870562",
@@ -18778,7 +18973,7 @@
     "team": "PHI",
     "opponent": "SAC",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 20.0,
     "has_under": true,
     "best_prop": {
@@ -18901,202 +19096,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
-  },
-  {
-    "id": "3917376",
-    "player": "Jaylen Brown",
-    "team": "PHI",
-    "opponent": "SAC",
-    "game_id": "401910218",
-    "game_total": 228.5,
-    "avg_min": 29.2,
-    "has_under": true,
-    "best_prop": {
-      "stat": "3PM",
-      "market": "U 1.5 3PM",
-      "side": "U",
-      "line": 1.5,
-      "proj": 1.0,
-      "prob": 66.2,
-      "hits": 7,
-      "hit_str": "7/10",
-      "dots": "1001111011",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 66.2,
-      "market_ev_pct": 26.4
-    },
-    "all_props": [
-      {
-        "stat": "3PM",
-        "market": "U 1.5 3PM",
-        "side": "U",
-        "line": 1.5,
-        "proj": 1.0,
-        "prob": 66.2,
-        "hits": 7,
-        "hit_str": "7/10",
-        "dots": "1001111011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 66.2,
-        "market_ev_pct": 26.4
-      },
-      {
-        "stat": "AST",
-        "market": "O 2.5 Ast",
-        "side": "O",
-        "line": 2.5,
-        "proj": 2.7,
-        "prob": 55.0,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0011000110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 55.0,
-        "market_ev_pct": 5.0
-      },
-      {
-        "stat": "PTS",
-        "market": "U 18.5 Pts",
-        "side": "U",
-        "line": 18.5,
-        "proj": 18.1,
-        "prob": 51.7,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1000110011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 51.7,
-        "market_ev_pct": -1.3
-      },
-      {
-        "stat": "REB",
-        "market": "O 4.5 Reb",
-        "side": "O",
-        "line": 4.5,
-        "proj": 4.6,
-        "prob": 51.1,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1010000101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 51.1,
-        "market_ev_pct": -2.4
-      },
-      {
-        "stat": "PRA",
-        "market": "U 25.5 PRA",
-        "side": "U",
-        "line": 25.5,
-        "proj": 25.4,
-        "prob": 50.3,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0000110011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.3,
-        "market_ev_pct": -4.0
-      },
-      {
-        "stat": "PRA",
-        "market": "O 25.5 PRA",
-        "side": "O",
-        "line": 25.5,
-        "proj": 25.4,
-        "prob": 49.7,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1111001100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 49.7,
-        "market_ev_pct": -5.1
-      },
-      {
-        "stat": "REB",
-        "market": "U 4.5 Reb",
-        "side": "U",
-        "line": 4.5,
-        "proj": 4.6,
-        "prob": 48.9,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0101111010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.9,
-        "market_ev_pct": -6.6
-      },
-      {
-        "stat": "PTS",
-        "market": "O 18.5 Pts",
-        "side": "O",
-        "line": 18.5,
-        "proj": 18.1,
-        "prob": 48.3,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0111001100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.3,
-        "market_ev_pct": -7.8
-      },
-      {
-        "stat": "AST",
-        "market": "U 2.5 Ast",
-        "side": "U",
-        "line": 2.5,
-        "proj": 2.7,
-        "prob": 45.0,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1100111001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 45.0,
-        "market_ev_pct": -14.1
-      },
-      {
-        "stat": "3PM",
-        "market": "O 1.5 3PM",
-        "side": "O",
-        "line": 1.5,
-        "proj": 1.0,
-        "prob": 33.8,
-        "hits": 3,
-        "hit_str": "3/10",
-        "dots": "0110000100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 33.8,
-        "market_ev_pct": -35.5
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "2581018",
@@ -19104,7 +19104,7 @@
     "team": "PHI",
     "opponent": "SAC",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 23.4,
     "has_under": true,
     "best_prop": {
@@ -19195,7 +19195,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5124612",
@@ -19203,7 +19203,7 @@
     "team": "PHI",
     "opponent": "SAC",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 34.4,
     "has_under": true,
     "best_prop": {
@@ -19390,7 +19390,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3059318",
@@ -19398,7 +19398,7 @@
     "team": "PHI",
     "opponent": "SAC",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 32.1,
     "has_under": true,
     "best_prop": {
@@ -19553,7 +19553,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "1966",
@@ -19561,7 +19561,7 @@
     "team": "PHI",
     "opponent": "SAC",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 33.4,
     "has_under": true,
     "best_prop": {
@@ -19748,7 +19748,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4431678",
@@ -19756,7 +19756,7 @@
     "team": "PHI",
     "opponent": "SAC",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 34.7,
     "has_under": true,
     "best_prop": {
@@ -19943,7 +19943,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4351851",
@@ -19951,7 +19951,7 @@
     "team": "PHI",
     "opponent": "SAC",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 20.5,
     "has_under": true,
     "best_prop": {
@@ -20106,7 +20106,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3912848",
@@ -20114,7 +20114,7 @@
     "team": "PHI",
     "opponent": "SAC",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 26.5,
     "has_under": true,
     "best_prop": {
@@ -20269,7 +20269,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4431679",
@@ -20277,7 +20277,7 @@
     "team": "SAC",
     "opponent": "PHI",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 26.9,
     "has_under": true,
     "best_prop": {
@@ -20432,7 +20432,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "5142620",
@@ -20440,7 +20440,7 @@
     "team": "SAC",
     "opponent": "PHI",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 36.1,
     "has_under": true,
     "best_prop": {
@@ -20627,7 +20627,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4065732",
@@ -20635,7 +20635,7 @@
     "team": "SAC",
     "opponent": "PHI",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 33.8,
     "has_under": true,
     "best_prop": {
@@ -20822,7 +20822,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3064440",
@@ -20830,7 +20830,7 @@
     "team": "SAC",
     "opponent": "PHI",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 30.8,
     "has_under": true,
     "best_prop": {
@@ -21017,7 +21017,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3155942",
@@ -21025,7 +21025,7 @@
     "team": "SAC",
     "opponent": "PHI",
     "game_id": "401910218",
-    "game_total": 228.5,
+    "game_total": 227.5,
     "avg_min": 29.2,
     "has_under": true,
     "best_prop": {
@@ -21180,7 +21180,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: SAC -1.3",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3202",
@@ -21188,7 +21188,7 @@
     "team": "HOU",
     "opponent": "LAL",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 33.8,
     "has_under": true,
     "best_prop": {
@@ -21375,7 +21375,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4433192",
@@ -21383,7 +21383,7 @@
     "team": "HOU",
     "opponent": "LAL",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 25.5,
     "has_under": true,
     "best_prop": {
@@ -21570,7 +21570,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4871144",
@@ -21578,7 +21578,7 @@
     "team": "HOU",
     "opponent": "LAL",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 34.6,
     "has_under": true,
     "best_prop": {
@@ -21733,7 +21733,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4711272",
@@ -21741,7 +21741,7 @@
     "team": "HOU",
     "opponent": "LAL",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 19.0,
     "has_under": true,
     "best_prop": {
@@ -21896,7 +21896,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "2990992",
@@ -21904,7 +21904,7 @@
     "team": "HOU",
     "opponent": "LAL",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 23.6,
     "has_under": true,
     "best_prop": {
@@ -22091,7 +22091,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4432639",
@@ -22099,7 +22099,7 @@
     "team": "HOU",
     "opponent": "LAL",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 29.2,
     "has_under": true,
     "best_prop": {
@@ -22286,7 +22286,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4684740",
@@ -22294,7 +22294,7 @@
     "team": "HOU",
     "opponent": "LAL",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 32.0,
     "has_under": true,
     "best_prop": {
@@ -22481,7 +22481,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "2991230",
@@ -22489,7 +22489,7 @@
     "team": "HOU",
     "opponent": "LAL",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 28.2,
     "has_under": true,
     "best_prop": {
@@ -22676,7 +22676,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3945274",
@@ -22684,7 +22684,7 @@
     "team": "LAL",
     "opponent": "HOU",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 35.2,
     "has_under": true,
     "best_prop": {
@@ -22871,7 +22871,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4397014",
@@ -22879,7 +22879,7 @@
     "team": "LAL",
     "opponent": "HOU",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 31.0,
     "has_under": true,
     "best_prop": {
@@ -23066,7 +23066,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4433136",
@@ -23074,7 +23074,7 @@
     "team": "LAL",
     "opponent": "HOU",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 32.2,
     "has_under": true,
     "best_prop": {
@@ -23229,7 +23229,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4592691",
@@ -23237,7 +23237,7 @@
     "team": "LAL",
     "opponent": "HOU",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 27.6,
     "has_under": true,
     "best_prop": {
@@ -23424,7 +23424,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4066457",
@@ -23432,7 +23432,7 @@
     "team": "LAL",
     "opponent": "HOU",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 35.7,
     "has_under": true,
     "best_prop": {
@@ -23619,7 +23619,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "3907498",
@@ -23627,7 +23627,7 @@
     "team": "LAL",
     "opponent": "HOU",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 21.5,
     "has_under": true,
     "best_prop": {
@@ -23718,7 +23718,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   },
   {
     "id": "4433137",
@@ -23726,7 +23726,7 @@
     "team": "LAL",
     "opponent": "HOU",
     "game_id": "401910219",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 20.7,
     "has_under": true,
     "best_prop": {
@@ -23913,6 +23913,6 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: LAL +0.4 | HOU +1.1",
-    "generated_at": "Dec 29, 10:19 AM ET"
+    "generated_at": "Dec 29, 05:16 PM ET"
   }
 ]
