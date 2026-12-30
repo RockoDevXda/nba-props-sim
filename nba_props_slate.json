@@ -1,206 +1,11 @@
 [
   {
-    "id": "4397136",
-    "player": "Saddiq Bey",
-    "team": "NO",
-    "opponent": "DET",
-    "game_id": "401910220",
-    "game_total": 219.5,
-    "avg_min": 24.0,
-    "has_under": true,
-    "best_prop": {
-      "stat": "3PM",
-      "market": "U 2.5 3PM",
-      "side": "U",
-      "line": 2.5,
-      "proj": 1.9,
-      "prob": 72.6,
-      "hits": 8,
-      "hit_str": "8/10",
-      "dots": "0111110111",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 72.6,
-      "market_ev_pct": 38.6
-    },
-    "all_props": [
-      {
-        "stat": "3PM",
-        "market": "U 2.5 3PM",
-        "side": "U",
-        "line": 2.5,
-        "proj": 1.9,
-        "prob": 72.6,
-        "hits": 8,
-        "hit_str": "8/10",
-        "dots": "0111110111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 72.6,
-        "market_ev_pct": 38.6
-      },
-      {
-        "stat": "REB",
-        "market": "U 4.5 Reb",
-        "side": "U",
-        "line": 4.5,
-        "proj": 4.2,
-        "prob": 56.6,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0110111001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 56.6,
-        "market_ev_pct": 8.1
-      },
-      {
-        "stat": "PRA",
-        "market": "U 18.5 PRA",
-        "side": "U",
-        "line": 18.5,
-        "proj": 18.1,
-        "prob": 52.7,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1110011000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 52.7,
-        "market_ev_pct": 0.6
-      },
-      {
-        "stat": "PTS",
-        "market": "U 12.5 Pts",
-        "side": "U",
-        "line": 12.5,
-        "proj": 12.4,
-        "prob": 50.9,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1110010000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.9,
-        "market_ev_pct": -2.8
-      },
-      {
-        "stat": "AST",
-        "market": "O 1.5 Ast",
-        "side": "O",
-        "line": 1.5,
-        "proj": 1.5,
-        "prob": 50.0,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1100100111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.0,
-        "market_ev_pct": -4.5
-      },
-      {
-        "stat": "AST",
-        "market": "U 1.5 Ast",
-        "side": "U",
-        "line": 1.5,
-        "proj": 1.5,
-        "prob": 50.0,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0011011000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.0,
-        "market_ev_pct": -4.5
-      },
-      {
-        "stat": "PTS",
-        "market": "O 12.5 Pts",
-        "side": "O",
-        "line": 12.5,
-        "proj": 12.4,
-        "prob": 49.1,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0001101111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 49.1,
-        "market_ev_pct": -6.3
-      },
-      {
-        "stat": "PRA",
-        "market": "O 18.5 PRA",
-        "side": "O",
-        "line": 18.5,
-        "proj": 18.1,
-        "prob": 47.3,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0001100111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 47.3,
-        "market_ev_pct": -9.7
-      },
-      {
-        "stat": "REB",
-        "market": "O 4.5 Reb",
-        "side": "O",
-        "line": 4.5,
-        "proj": 4.2,
-        "prob": 43.4,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1001000110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 43.4,
-        "market_ev_pct": -17.1
-      },
-      {
-        "stat": "3PM",
-        "market": "O 2.5 3PM",
-        "side": "O",
-        "line": 2.5,
-        "proj": 1.9,
-        "prob": 27.4,
-        "hits": 2,
-        "hit_str": "2/10",
-        "dots": "1000001000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 27.4,
-        "market_ev_pct": -47.7
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
-  },
-  {
     "id": "5144091",
     "player": "Jeremiah Fears",
     "team": "NO",
     "opponent": "DET",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 31.3,
     "has_under": true,
     "best_prop": {
@@ -355,7 +160,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4437244",
@@ -363,7 +168,7 @@
     "team": "NO",
     "opponent": "DET",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 29.7,
     "has_under": true,
     "best_prop": {
@@ -550,202 +355,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
-  },
-  {
-    "id": "4278104",
-    "player": "Michael Porter Jr.",
-    "team": "NO",
-    "opponent": "DET",
-    "game_id": "401910220",
-    "game_total": 219.5,
-    "avg_min": 31.7,
-    "has_under": true,
-    "best_prop": {
-      "stat": "AST",
-      "market": "U 2.5 Ast",
-      "side": "U",
-      "line": 2.5,
-      "proj": 2.1,
-      "prob": 64.2,
-      "hits": 6,
-      "hit_str": "6/10",
-      "dots": "1111000101",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 64.2,
-      "market_ev_pct": 22.6
-    },
-    "all_props": [
-      {
-        "stat": "AST",
-        "market": "U 2.5 Ast",
-        "side": "U",
-        "line": 2.5,
-        "proj": 2.1,
-        "prob": 64.2,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1111000101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 64.2,
-        "market_ev_pct": 22.6
-      },
-      {
-        "stat": "3PM",
-        "market": "U 2.5 3PM",
-        "side": "U",
-        "line": 2.5,
-        "proj": 2.2,
-        "prob": 59.9,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0000011111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 59.9,
-        "market_ev_pct": 14.4
-      },
-      {
-        "stat": "REB",
-        "market": "U 7.5 Reb",
-        "side": "U",
-        "line": 7.5,
-        "proj": 7.2,
-        "prob": 53.0,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0111100001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 53.0,
-        "market_ev_pct": 1.2
-      },
-      {
-        "stat": "PRA",
-        "market": "O 25.5 PRA",
-        "side": "O",
-        "line": 25.5,
-        "proj": 25.7,
-        "prob": 51.0,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1100110010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 51.0,
-        "market_ev_pct": -2.6
-      },
-      {
-        "stat": "PTS",
-        "market": "U 16.5 Pts",
-        "side": "U",
-        "line": 16.5,
-        "proj": 16.4,
-        "prob": 50.6,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0011011101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.6,
-        "market_ev_pct": -3.4
-      },
-      {
-        "stat": "PTS",
-        "market": "O 16.5 Pts",
-        "side": "O",
-        "line": 16.5,
-        "proj": 16.4,
-        "prob": 49.4,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1100100010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 49.4,
-        "market_ev_pct": -5.7
-      },
-      {
-        "stat": "PRA",
-        "market": "U 25.5 PRA",
-        "side": "U",
-        "line": 25.5,
-        "proj": 25.7,
-        "prob": 49.0,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0011001101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 49.0,
-        "market_ev_pct": -6.5
-      },
-      {
-        "stat": "REB",
-        "market": "O 7.5 Reb",
-        "side": "O",
-        "line": 7.5,
-        "proj": 7.2,
-        "prob": 47.0,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1000011110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 47.0,
-        "market_ev_pct": -10.3
-      },
-      {
-        "stat": "3PM",
-        "market": "O 2.5 3PM",
-        "side": "O",
-        "line": 2.5,
-        "proj": 2.2,
-        "prob": 40.1,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1111100000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 40.1,
-        "market_ev_pct": -23.4
-      },
-      {
-        "stat": "AST",
-        "market": "O 2.5 Ast",
-        "side": "O",
-        "line": 2.5,
-        "proj": 2.1,
-        "prob": 35.8,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0000111010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 35.8,
-        "market_ev_pct": -31.7
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4869780",
@@ -753,7 +363,7 @@
     "team": "NO",
     "opponent": "DET",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 21.0,
     "has_under": true,
     "best_prop": {
@@ -908,7 +518,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4395628",
@@ -916,7 +526,7 @@
     "team": "NO",
     "opponent": "DET",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 35.0,
     "has_under": true,
     "best_prop": {
@@ -1071,7 +681,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4066372",
@@ -1079,7 +689,7 @@
     "team": "DET",
     "opponent": "NO",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 27.1,
     "has_under": true,
     "best_prop": {
@@ -1266,7 +876,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5107199",
@@ -1274,7 +884,7 @@
     "team": "DET",
     "opponent": "NO",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 31.7,
     "has_under": true,
     "best_prop": {
@@ -1461,7 +1071,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4395702",
@@ -1469,7 +1079,7 @@
     "team": "DET",
     "opponent": "NO",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 30.6,
     "has_under": true,
     "best_prop": {
@@ -1656,7 +1266,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4278562",
@@ -1664,7 +1274,7 @@
     "team": "DET",
     "opponent": "NO",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 21.2,
     "has_under": true,
     "best_prop": {
@@ -1819,7 +1429,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3157465",
@@ -1827,7 +1437,7 @@
     "team": "DET",
     "opponent": "NO",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 30.4,
     "has_under": true,
     "best_prop": {
@@ -2014,7 +1624,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4684742",
@@ -2022,7 +1632,7 @@
     "team": "DET",
     "opponent": "NO",
     "game_id": "401910220",
-    "game_total": 219.5,
+    "game_total": 216.5,
     "avg_min": 29.5,
     "has_under": true,
     "best_prop": {
@@ -2177,7 +1787,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: DET +0.4 | NO -0.9",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5104155",
@@ -2185,7 +1795,7 @@
     "team": "WSH",
     "opponent": "TOR",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 20.8,
     "has_under": true,
     "best_prop": {
@@ -2276,7 +1886,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5142718",
@@ -2284,7 +1894,7 @@
     "team": "WSH",
     "opponent": "TOR",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 34.3,
     "has_under": true,
     "best_prop": {
@@ -2439,528 +2049,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
-  },
-  {
-    "id": "5174563",
-    "player": "Kyshawn George",
-    "team": "WSH",
-    "opponent": "TOR",
-    "game_id": "401910221",
-    "game_total": 219.5,
-    "avg_min": 33.6,
-    "has_under": true,
-    "best_prop": {
-      "stat": "AST",
-      "market": "U 4.5 Ast",
-      "side": "U",
-      "line": 4.5,
-      "proj": 4.0,
-      "prob": 59.9,
-      "hits": 5,
-      "hit_str": "5/10",
-      "dots": "0010110110",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 59.9,
-      "market_ev_pct": 14.4
-    },
-    "all_props": [
-      {
-        "stat": "AST",
-        "market": "U 4.5 Ast",
-        "side": "U",
-        "line": 4.5,
-        "proj": 4.0,
-        "prob": 59.9,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0010110110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 59.9,
-        "market_ev_pct": 14.4
-      },
-      {
-        "stat": "REB",
-        "market": "U 5.5 Reb",
-        "side": "U",
-        "line": 5.5,
-        "proj": 5.1,
-        "prob": 56.4,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0100010111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 56.4,
-        "market_ev_pct": 7.7
-      },
-      {
-        "stat": "3PM",
-        "market": "U 2.5 3PM",
-        "side": "U",
-        "line": 2.5,
-        "proj": 2.4,
-        "prob": 52.5,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0001111010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 52.5,
-        "market_ev_pct": 0.2
-      },
-      {
-        "stat": "PRA",
-        "market": "O 26.5 PRA",
-        "side": "O",
-        "line": 26.5,
-        "proj": 26.6,
-        "prob": 50.5,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1110001011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.5,
-        "market_ev_pct": -3.6
-      },
-      {
-        "stat": "PTS",
-        "market": "O 17.5 Pts",
-        "side": "O",
-        "line": 17.5,
-        "proj": 17.5,
-        "prob": 50.0,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1100001111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.0,
-        "market_ev_pct": -4.5
-      },
-      {
-        "stat": "PTS",
-        "market": "U 17.5 Pts",
-        "side": "U",
-        "line": 17.5,
-        "proj": 17.5,
-        "prob": 50.0,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0011110000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.0,
-        "market_ev_pct": -4.5
-      },
-      {
-        "stat": "PRA",
-        "market": "U 26.5 PRA",
-        "side": "U",
-        "line": 26.5,
-        "proj": 26.6,
-        "prob": 49.5,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0001110100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 49.5,
-        "market_ev_pct": -5.5
-      },
-      {
-        "stat": "3PM",
-        "market": "O 2.5 3PM",
-        "side": "O",
-        "line": 2.5,
-        "proj": 2.4,
-        "prob": 47.5,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1110000101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 47.5,
-        "market_ev_pct": -9.3
-      },
-      {
-        "stat": "REB",
-        "market": "O 5.5 Reb",
-        "side": "O",
-        "line": 5.5,
-        "proj": 5.1,
-        "prob": 43.6,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1011101000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 43.6,
-        "market_ev_pct": -16.8
-      },
-      {
-        "stat": "AST",
-        "market": "O 4.5 Ast",
-        "side": "O",
-        "line": 4.5,
-        "proj": 4.0,
-        "prob": 40.1,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1101001001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 40.1,
-        "market_ev_pct": -23.4
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
-  },
-  {
-    "id": "6589",
-    "player": "Draymond Green",
-    "team": "WSH",
-    "opponent": "TOR",
-    "game_id": "401910221",
-    "game_total": 219.5,
-    "avg_min": 26.2,
-    "has_under": true,
-    "best_prop": {
-      "stat": "REB",
-      "market": "U 4.5 Reb",
-      "side": "U",
-      "line": 4.5,
-      "proj": 4.0,
-      "prob": 57.3,
-      "hits": 6,
-      "hit_str": "6/10",
-      "dots": "1001011011",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 57.3,
-      "market_ev_pct": 9.4
-    },
-    "all_props": [
-      {
-        "stat": "REB",
-        "market": "U 4.5 Reb",
-        "side": "U",
-        "line": 4.5,
-        "proj": 4.0,
-        "prob": 57.3,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1001011011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 57.3,
-        "market_ev_pct": 9.4
-      },
-      {
-        "stat": "AST",
-        "market": "U 5.5 Ast",
-        "side": "U",
-        "line": 5.5,
-        "proj": 4.9,
-        "prob": 56.6,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0111001011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 56.6,
-        "market_ev_pct": 8.1
-      },
-      {
-        "stat": "PRA",
-        "market": "U 14.5 PRA",
-        "side": "U",
-        "line": 14.5,
-        "proj": 14.1,
-        "prob": 52.5,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0111001011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 52.5,
-        "market_ev_pct": 0.2
-      },
-      {
-        "stat": "PRA",
-        "market": "O 14.5 PRA",
-        "side": "O",
-        "line": 14.5,
-        "proj": 14.1,
-        "prob": 47.5,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1000110100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 47.5,
-        "market_ev_pct": -9.3
-      },
-      {
-        "stat": "AST",
-        "market": "O 5.5 Ast",
-        "side": "O",
-        "line": 5.5,
-        "proj": 4.9,
-        "prob": 43.4,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1000110100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 43.4,
-        "market_ev_pct": -17.1
-      },
-      {
-        "stat": "REB",
-        "market": "O 4.5 Reb",
-        "side": "O",
-        "line": 4.5,
-        "proj": 4.0,
-        "prob": 42.7,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0110100100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 42.7,
-        "market_ev_pct": -18.5
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
-  },
-  {
-    "id": "5144126",
-    "player": "Will Riley",
-    "team": "WSH",
-    "opponent": "TOR",
-    "game_id": "401910221",
-    "game_total": 219.5,
-    "avg_min": 24.7,
-    "has_under": true,
-    "best_prop": {
-      "stat": "3PM",
-      "market": "U 1.5 3PM",
-      "side": "U",
-      "line": 1.5,
-      "proj": 1.4,
-      "prob": 53.6,
-      "hits": 7,
-      "hit_str": "7/10",
-      "dots": "1011011101",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 53.6,
-      "market_ev_pct": 2.3
-    },
-    "all_props": [
-      {
-        "stat": "3PM",
-        "market": "U 1.5 3PM",
-        "side": "U",
-        "line": 1.5,
-        "proj": 1.4,
-        "prob": 53.6,
-        "hits": 7,
-        "hit_str": "7/10",
-        "dots": "1011011101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 53.6,
-        "market_ev_pct": 2.3
-      },
-      {
-        "stat": "AST",
-        "market": "U 1.5 Ast",
-        "side": "U",
-        "line": 1.5,
-        "proj": 1.4,
-        "prob": 53.3,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1101110000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 53.3,
-        "market_ev_pct": 1.8
-      },
-      {
-        "stat": "REB",
-        "market": "U 2.5 Reb",
-        "side": "U",
-        "line": 2.5,
-        "proj": 2.4,
-        "prob": 51.6,
-        "hits": 8,
-        "hit_str": "8/10",
-        "dots": "1111110101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 51.6,
-        "market_ev_pct": -1.5
-      },
-      {
-        "stat": "PRA",
-        "market": "U 13.5 PRA",
-        "side": "U",
-        "line": 13.5,
-        "proj": 13.2,
-        "prob": 51.4,
-        "hits": 7,
-        "hit_str": "7/10",
-        "dots": "1110110101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 51.4,
-        "market_ev_pct": -1.9
-      },
-      {
-        "stat": "PTS",
-        "market": "U 9.5 Pts",
-        "side": "U",
-        "line": 9.5,
-        "proj": 9.4,
-        "prob": 50.6,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1110010101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.6,
-        "market_ev_pct": -3.4
-      },
-      {
-        "stat": "PTS",
-        "market": "O 9.5 Pts",
-        "side": "O",
-        "line": 9.5,
-        "proj": 9.4,
-        "prob": 49.4,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0001101010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 49.4,
-        "market_ev_pct": -5.7
-      },
-      {
-        "stat": "PRA",
-        "market": "O 13.5 PRA",
-        "side": "O",
-        "line": 13.5,
-        "proj": 13.2,
-        "prob": 48.6,
-        "hits": 3,
-        "hit_str": "3/10",
-        "dots": "0001001010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.6,
-        "market_ev_pct": -7.2
-      },
-      {
-        "stat": "REB",
-        "market": "O 2.5 Reb",
-        "side": "O",
-        "line": 2.5,
-        "proj": 2.4,
-        "prob": 48.4,
-        "hits": 2,
-        "hit_str": "2/10",
-        "dots": "0000001010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.4,
-        "market_ev_pct": -7.6
-      },
-      {
-        "stat": "AST",
-        "market": "O 1.5 Ast",
-        "side": "O",
-        "line": 1.5,
-        "proj": 1.4,
-        "prob": 46.7,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0010001111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 46.7,
-        "market_ev_pct": -10.8
-      },
-      {
-        "stat": "3PM",
-        "market": "O 1.5 3PM",
-        "side": "O",
-        "line": 1.5,
-        "proj": 1.4,
-        "prob": 46.4,
-        "hits": 3,
-        "hit_str": "3/10",
-        "dots": "0100100010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 46.4,
-        "market_ev_pct": -11.4
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5160992",
@@ -2968,7 +2057,7 @@
     "team": "WSH",
     "opponent": "TOR",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 28.3,
     "has_under": true,
     "best_prop": {
@@ -3155,7 +2244,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4277905",
@@ -3163,7 +2252,7 @@
     "team": "WSH",
     "opponent": "TOR",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 33.9,
     "has_under": true,
     "best_prop": {
@@ -3350,7 +2439,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4395625",
@@ -3358,7 +2447,7 @@
     "team": "TOR",
     "opponent": "WSH",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 33.5,
     "has_under": true,
     "best_prop": {
@@ -3545,7 +2634,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4431893",
@@ -3553,7 +2642,7 @@
     "team": "TOR",
     "opponent": "WSH",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 23.8,
     "has_under": true,
     "best_prop": {
@@ -3708,7 +2797,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5149115",
@@ -3716,7 +2805,7 @@
     "team": "TOR",
     "opponent": "WSH",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 23.3,
     "has_under": true,
     "best_prop": {
@@ -3807,7 +2896,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5093267",
@@ -3815,7 +2904,7 @@
     "team": "TOR",
     "opponent": "WSH",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 26.7,
     "has_under": true,
     "best_prop": {
@@ -3970,7 +3059,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3134908",
@@ -3978,7 +3067,7 @@
     "team": "TOR",
     "opponent": "WSH",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 27.5,
     "has_under": true,
     "best_prop": {
@@ -4133,7 +3222,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4395724",
@@ -4141,7 +3230,7 @@
     "team": "TOR",
     "opponent": "WSH",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 31.6,
     "has_under": true,
     "best_prop": {
@@ -4328,7 +3417,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4432241",
@@ -4336,7 +3425,7 @@
     "team": "TOR",
     "opponent": "WSH",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 23.5,
     "has_under": true,
     "best_prop": {
@@ -4459,7 +3548,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4684272",
@@ -4467,7 +3556,7 @@
     "team": "TOR",
     "opponent": "WSH",
     "game_id": "401910221",
-    "game_total": 219.5,
+    "game_total": 218.5,
     "avg_min": 30.7,
     "has_under": true,
     "best_prop": {
@@ -4654,7 +3743,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: WSH -0.7",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4251",
@@ -4849,7 +3938,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4065804",
@@ -5044,7 +4133,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4066354",
@@ -5239,7 +4328,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4397424",
@@ -5402,7 +4491,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4351852",
@@ -5533,7 +4622,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4593841",
@@ -5728,7 +4817,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4065648",
@@ -5923,7 +5012,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3078576",
@@ -6118,7 +5207,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4711294",
@@ -6313,7 +5402,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4278067",
@@ -6476,7 +5565,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4871145",
@@ -6671,7 +5760,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "2990984",
@@ -6866,7 +5955,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4395626",
@@ -7029,7 +6118,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4432822",
@@ -7224,7 +6313,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "2595516",
@@ -7419,7 +6508,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4431687",
@@ -7614,7 +6703,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5095151",
@@ -7809,7 +6898,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: CHI -0.3 | BOS +1.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4870562",
@@ -7817,7 +6906,7 @@
     "team": "PHI",
     "opponent": "PHX",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 19.9,
     "has_under": true,
     "best_prop": {
@@ -7940,7 +7029,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3917376",
@@ -7948,7 +7037,7 @@
     "team": "PHI",
     "opponent": "PHX",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 29.2,
     "has_under": true,
     "best_prop": {
@@ -8135,7 +7224,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "2581018",
@@ -8143,7 +7232,7 @@
     "team": "PHI",
     "opponent": "PHX",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 20.9,
     "has_under": true,
     "best_prop": {
@@ -8202,7 +7291,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5124612",
@@ -8210,7 +7299,7 @@
     "team": "PHI",
     "opponent": "PHX",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 34.2,
     "has_under": true,
     "best_prop": {
@@ -8397,365 +7486,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
-  },
-  {
-    "id": "3059318",
-    "player": "Joel Embiid",
-    "team": "PHI",
-    "opponent": "PHX",
-    "game_id": "401910223",
-    "game_total": 219.5,
-    "avg_min": 31.3,
-    "has_under": true,
-    "best_prop": {
-      "stat": "REB",
-      "market": "U 10.5 Reb",
-      "side": "U",
-      "line": 10.5,
-      "proj": 9.8,
-      "prob": 57.7,
-      "hits": 5,
-      "hit_str": "5/10",
-      "dots": "0001101110",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 57.7,
-      "market_ev_pct": 10.2
-    },
-    "all_props": [
-      {
-        "stat": "REB",
-        "market": "U 10.5 Reb",
-        "side": "U",
-        "line": 10.5,
-        "proj": 9.8,
-        "prob": 57.7,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0001101110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 57.7,
-        "market_ev_pct": 10.2
-      },
-      {
-        "stat": "AST",
-        "market": "O 4.5 Ast",
-        "side": "O",
-        "line": 4.5,
-        "proj": 4.7,
-        "prob": 52.5,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1011010000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 52.5,
-        "market_ev_pct": 0.2
-      },
-      {
-        "stat": "PRA",
-        "market": "U 34.5 PRA",
-        "side": "U",
-        "line": 34.5,
-        "proj": 34.1,
-        "prob": 52.0,
-        "hits": 7,
-        "hit_str": "7/10",
-        "dots": "0110110111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 52.0,
-        "market_ev_pct": -0.7
-      },
-      {
-        "stat": "PTS",
-        "market": "O 19.5 Pts",
-        "side": "O",
-        "line": 19.5,
-        "proj": 19.6,
-        "prob": 50.6,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "1001001100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.6,
-        "market_ev_pct": -3.4
-      },
-      {
-        "stat": "PTS",
-        "market": "U 19.5 Pts",
-        "side": "U",
-        "line": 19.5,
-        "proj": 19.6,
-        "prob": 49.4,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0110110011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 49.4,
-        "market_ev_pct": -5.7
-      },
-      {
-        "stat": "PRA",
-        "market": "O 34.5 PRA",
-        "side": "O",
-        "line": 34.5,
-        "proj": 34.1,
-        "prob": 48.0,
-        "hits": 3,
-        "hit_str": "3/10",
-        "dots": "1001001000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.0,
-        "market_ev_pct": -8.4
-      },
-      {
-        "stat": "AST",
-        "market": "U 4.5 Ast",
-        "side": "U",
-        "line": 4.5,
-        "proj": 4.7,
-        "prob": 47.5,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "0100101111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 47.5,
-        "market_ev_pct": -9.3
-      },
-      {
-        "stat": "REB",
-        "market": "O 10.5 Reb",
-        "side": "O",
-        "line": 10.5,
-        "proj": 9.8,
-        "prob": 42.3,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1110010001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 42.3,
-        "market_ev_pct": -19.2
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
-  },
-  {
-    "id": "1966",
-    "player": "LeBron James",
-    "team": "PHI",
-    "opponent": "PHX",
-    "game_id": "401910223",
-    "game_total": 219.5,
-    "avg_min": 32.2,
-    "has_under": true,
-    "best_prop": {
-      "stat": "3PM",
-      "market": "U 3.5 3PM",
-      "side": "U",
-      "line": 3.5,
-      "proj": 2.9,
-      "prob": 67.8,
-      "hits": 8,
-      "hit_str": "8/10",
-      "dots": "1101111011",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 67.8,
-      "market_ev_pct": 29.4
-    },
-    "all_props": [
-      {
-        "stat": "3PM",
-        "market": "U 3.5 3PM",
-        "side": "U",
-        "line": 3.5,
-        "proj": 2.9,
-        "prob": 67.8,
-        "hits": 8,
-        "hit_str": "8/10",
-        "dots": "1101111011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 67.8,
-        "market_ev_pct": 29.4
-      },
-      {
-        "stat": "AST",
-        "market": "U 6.5 Ast",
-        "side": "U",
-        "line": 6.5,
-        "proj": 6.4,
-        "prob": 51.8,
-        "hits": 7,
-        "hit_str": "7/10",
-        "dots": "1011111010",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 51.8,
-        "market_ev_pct": -1.1
-      },
-      {
-        "stat": "PRA",
-        "market": "U 32.5 PRA",
-        "side": "U",
-        "line": 32.5,
-        "proj": 32.2,
-        "prob": 51.8,
-        "hits": 3,
-        "hit_str": "3/10",
-        "dots": "0001110000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 51.8,
-        "market_ev_pct": -1.1
-      },
-      {
-        "stat": "PTS",
-        "market": "U 19.5 Pts",
-        "side": "U",
-        "line": 19.5,
-        "proj": 19.3,
-        "prob": 51.7,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0001110001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 51.7,
-        "market_ev_pct": -1.3
-      },
-      {
-        "stat": "REB",
-        "market": "O 6.5 Reb",
-        "side": "O",
-        "line": 6.5,
-        "proj": 6.5,
-        "prob": 50.0,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1101001011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.0,
-        "market_ev_pct": -4.5
-      },
-      {
-        "stat": "REB",
-        "market": "U 6.5 Reb",
-        "side": "U",
-        "line": 6.5,
-        "proj": 6.5,
-        "prob": 50.0,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0010110100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.0,
-        "market_ev_pct": -4.5
-      },
-      {
-        "stat": "PTS",
-        "market": "O 19.5 Pts",
-        "side": "O",
-        "line": 19.5,
-        "proj": 19.3,
-        "prob": 48.3,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1110001110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.3,
-        "market_ev_pct": -7.8
-      },
-      {
-        "stat": "AST",
-        "market": "O 6.5 Ast",
-        "side": "O",
-        "line": 6.5,
-        "proj": 6.4,
-        "prob": 48.2,
-        "hits": 3,
-        "hit_str": "3/10",
-        "dots": "0100000101",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.2,
-        "market_ev_pct": -8.0
-      },
-      {
-        "stat": "PRA",
-        "market": "O 32.5 PRA",
-        "side": "O",
-        "line": 32.5,
-        "proj": 32.2,
-        "prob": 48.2,
-        "hits": 7,
-        "hit_str": "7/10",
-        "dots": "1110001111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.2,
-        "market_ev_pct": -8.0
-      },
-      {
-        "stat": "3PM",
-        "market": "O 3.5 3PM",
-        "side": "O",
-        "line": 3.5,
-        "proj": 2.9,
-        "prob": 32.2,
-        "hits": 2,
-        "hit_str": "2/10",
-        "dots": "0010000100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 32.2,
-        "market_ev_pct": -38.5
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4431678",
@@ -8763,7 +7494,7 @@
     "team": "PHI",
     "opponent": "PHX",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 33.7,
     "has_under": true,
     "best_prop": {
@@ -8950,7 +7681,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4351851",
@@ -8958,7 +7689,7 @@
     "team": "PHI",
     "opponent": "PHX",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 20.8,
     "has_under": true,
     "best_prop": {
@@ -9113,7 +7844,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3912848",
@@ -9121,7 +7852,7 @@
     "team": "PHI",
     "opponent": "PHX",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 24.6,
     "has_under": true,
     "best_prop": {
@@ -9276,7 +8007,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3136193",
@@ -9284,7 +8015,7 @@
     "team": "PHX",
     "opponent": "PHI",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 36.1,
     "has_under": true,
     "best_prop": {
@@ -9471,7 +8202,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4066383",
@@ -9479,7 +8210,7 @@
     "team": "PHX",
     "opponent": "PHI",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 32.2,
     "has_under": true,
     "best_prop": {
@@ -9666,7 +8397,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4888725",
@@ -9674,7 +8405,7 @@
     "team": "PHX",
     "opponent": "PHI",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 21.4,
     "has_under": true,
     "best_prop": {
@@ -9797,7 +8528,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4278585",
@@ -9805,7 +8536,7 @@
     "team": "PHX",
     "opponent": "PHI",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 26.7,
     "has_under": true,
     "best_prop": {
@@ -9992,7 +8723,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4278402",
@@ -10000,7 +8731,7 @@
     "team": "PHX",
     "opponent": "PHI",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 23.4,
     "has_under": true,
     "best_prop": {
@@ -10187,7 +8918,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4601023",
@@ -10195,7 +8926,7 @@
     "team": "PHX",
     "opponent": "PHI",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 21.7,
     "has_under": true,
     "best_prop": {
@@ -10318,7 +9049,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5203685",
@@ -10326,7 +9057,7 @@
     "team": "PHX",
     "opponent": "PHI",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 23.2,
     "has_under": true,
     "best_prop": {
@@ -10449,7 +9180,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3907497",
@@ -10457,7 +9188,7 @@
     "team": "PHX",
     "opponent": "PHI",
     "game_id": "401910223",
-    "game_total": 219.5,
+    "game_total": 221.5,
     "avg_min": 24.0,
     "has_under": true,
     "best_prop": {
@@ -10644,7 +9375,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: PHX -0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3934719",
@@ -10652,7 +9383,7 @@
     "team": "NY",
     "opponent": "UTAH",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 32.3,
     "has_under": true,
     "best_prop": {
@@ -10839,7 +9570,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3147657",
@@ -10847,7 +9578,7 @@
     "team": "NY",
     "opponent": "UTAH",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 36.0,
     "has_under": true,
     "best_prop": {
@@ -11034,7 +9765,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3934672",
@@ -11042,7 +9773,7 @@
     "team": "NY",
     "opponent": "UTAH",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 37.4,
     "has_under": true,
     "best_prop": {
@@ -11229,7 +9960,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3062679",
@@ -11237,7 +9968,7 @@
     "team": "NY",
     "opponent": "UTAH",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 33.1,
     "has_under": true,
     "best_prop": {
@@ -11424,7 +10155,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3914044",
@@ -11432,7 +10163,7 @@
     "team": "NY",
     "opponent": "UTAH",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 30.3,
     "has_under": true,
     "best_prop": {
@@ -11619,7 +10350,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3136195",
@@ -11627,7 +10358,7 @@
     "team": "NY",
     "opponent": "UTAH",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 34.3,
     "has_under": true,
     "best_prop": {
@@ -11814,7 +10545,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4873138",
@@ -11822,7 +10553,7 @@
     "team": "UTAH",
     "opponent": "NY",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 30.9,
     "has_under": true,
     "best_prop": {
@@ -12009,7 +10740,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4277919",
@@ -12017,7 +10748,7 @@
     "team": "UTAH",
     "opponent": "NY",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 18.0,
     "has_under": true,
     "best_prop": {
@@ -12172,7 +10903,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4433627",
@@ -12180,7 +10911,7 @@
     "team": "UTAH",
     "opponent": "NY",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 34.3,
     "has_under": true,
     "best_prop": {
@@ -12367,7 +11098,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4397077",
@@ -12375,7 +11106,7 @@
     "team": "UTAH",
     "opponent": "NY",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 22.7,
     "has_under": true,
     "best_prop": {
@@ -12530,7 +11261,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4277961",
@@ -12538,7 +11269,7 @@
     "team": "UTAH",
     "opponent": "NY",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 20.9,
     "has_under": true,
     "best_prop": {
@@ -12693,7 +11424,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4066336",
@@ -12701,7 +11432,7 @@
     "team": "UTAH",
     "opponent": "NY",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 32.4,
     "has_under": true,
     "best_prop": {
@@ -12888,7 +11619,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "3133602",
@@ -12896,7 +11627,7 @@
     "team": "UTAH",
     "opponent": "NY",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 22.8,
     "has_under": true,
     "best_prop": {
@@ -13019,7 +11750,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5105839",
@@ -13027,7 +11758,7 @@
     "team": "UTAH",
     "opponent": "NY",
     "game_id": "401910224",
-    "game_total": 226.5,
+    "game_total": 224.5,
     "avg_min": 23.0,
     "has_under": true,
     "best_prop": {
@@ -13182,202 +11913,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: UTAH -0.5 | NY +0.2",
-    "generated_at": "Dec 30, 09:37 AM ET"
-  },
-  {
-    "id": "3202",
-    "player": "Kevin Durant",
-    "team": "HOU",
-    "opponent": "GS",
-    "game_id": "401910225",
-    "game_total": 221.5,
-    "avg_min": 33.2,
-    "has_under": true,
-    "best_prop": {
-      "stat": "AST",
-      "market": "U 4.5 Ast",
-      "side": "U",
-      "line": 4.5,
-      "proj": 3.9,
-      "prob": 62.4,
-      "hits": 7,
-      "hit_str": "7/10",
-      "dots": "1001111110",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 62.4,
-      "market_ev_pct": 19.1
-    },
-    "all_props": [
-      {
-        "stat": "AST",
-        "market": "U 4.5 Ast",
-        "side": "U",
-        "line": 4.5,
-        "proj": 3.9,
-        "prob": 62.4,
-        "hits": 7,
-        "hit_str": "7/10",
-        "dots": "1001111110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 62.4,
-        "market_ev_pct": 19.1
-      },
-      {
-        "stat": "3PM",
-        "market": "U 1.5 3PM",
-        "side": "U",
-        "line": 1.5,
-        "proj": 1.2,
-        "prob": 57.0,
-        "hits": 7,
-        "hit_str": "7/10",
-        "dots": "1010111011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 57.0,
-        "market_ev_pct": 8.8
-      },
-      {
-        "stat": "REB",
-        "market": "U 3.5 Reb",
-        "side": "U",
-        "line": 3.5,
-        "proj": 3.2,
-        "prob": 54.6,
-        "hits": 7,
-        "hit_str": "7/10",
-        "dots": "1110111001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 54.6,
-        "market_ev_pct": 4.2
-      },
-      {
-        "stat": "PTS",
-        "market": "U 22.5 Pts",
-        "side": "U",
-        "line": 22.5,
-        "proj": 21.9,
-        "prob": 54.1,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1000111011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 54.1,
-        "market_ev_pct": 3.3
-      },
-      {
-        "stat": "PRA",
-        "market": "U 29.5 PRA",
-        "side": "U",
-        "line": 29.5,
-        "proj": 29.0,
-        "prob": 52.3,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1000111011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 52.3,
-        "market_ev_pct": -0.2
-      },
-      {
-        "stat": "PRA",
-        "market": "O 29.5 PRA",
-        "side": "O",
-        "line": 29.5,
-        "proj": 29.0,
-        "prob": 47.7,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0111000100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 47.7,
-        "market_ev_pct": -8.9
-      },
-      {
-        "stat": "PTS",
-        "market": "O 22.5 Pts",
-        "side": "O",
-        "line": 22.5,
-        "proj": 21.9,
-        "prob": 45.9,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0111000100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 45.9,
-        "market_ev_pct": -12.4
-      },
-      {
-        "stat": "REB",
-        "market": "O 3.5 Reb",
-        "side": "O",
-        "line": 3.5,
-        "proj": 3.2,
-        "prob": 45.4,
-        "hits": 3,
-        "hit_str": "3/10",
-        "dots": "0001000110",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 45.4,
-        "market_ev_pct": -13.3
-      },
-      {
-        "stat": "3PM",
-        "market": "O 1.5 3PM",
-        "side": "O",
-        "line": 1.5,
-        "proj": 1.2,
-        "prob": 43.0,
-        "hits": 3,
-        "hit_str": "3/10",
-        "dots": "0101000100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 43.0,
-        "market_ev_pct": -17.9
-      },
-      {
-        "stat": "AST",
-        "market": "O 4.5 Ast",
-        "side": "O",
-        "line": 4.5,
-        "proj": 3.9,
-        "prob": 37.6,
-        "hits": 3,
-        "hit_str": "3/10",
-        "dots": "0110000001",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 37.6,
-        "market_ev_pct": -28.2
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4433192",
@@ -13385,7 +11921,7 @@
     "team": "HOU",
     "opponent": "GS",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 25.5,
     "has_under": true,
     "best_prop": {
@@ -13572,7 +12108,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4871144",
@@ -13580,7 +12116,7 @@
     "team": "HOU",
     "opponent": "GS",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 34.8,
     "has_under": true,
     "best_prop": {
@@ -13735,7 +12271,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4711272",
@@ -13743,7 +12279,7 @@
     "team": "HOU",
     "opponent": "GS",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 19.2,
     "has_under": true,
     "best_prop": {
@@ -13898,7 +12434,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "2990992",
@@ -13906,7 +12442,7 @@
     "team": "HOU",
     "opponent": "GS",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 22.4,
     "has_under": true,
     "best_prop": {
@@ -14093,7 +12629,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4432639",
@@ -14101,7 +12637,7 @@
     "team": "HOU",
     "opponent": "GS",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 28.9,
     "has_under": true,
     "best_prop": {
@@ -14288,7 +12824,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4684740",
@@ -14296,7 +12832,7 @@
     "team": "HOU",
     "opponent": "GS",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 32.1,
     "has_under": true,
     "best_prop": {
@@ -14451,202 +12987,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
-  },
-  {
-    "id": "2991230",
-    "player": "Fred VanVleet",
-    "team": "HOU",
-    "opponent": "GS",
-    "game_id": "401910225",
-    "game_total": 221.5,
-    "avg_min": 28.9,
-    "has_under": true,
-    "best_prop": {
-      "stat": "REB",
-      "market": "U 2.5 Reb",
-      "side": "U",
-      "line": 2.5,
-      "proj": 2.1,
-      "prob": 64.2,
-      "hits": 5,
-      "hit_str": "5/10",
-      "dots": "1101000011",
-      "best_book": "ESPN L10",
-      "best_odds": -110,
-      "no_vig_odds": -110,
-      "no_vig_prob": 64.2,
-      "market_ev_pct": 22.6
-    },
-    "all_props": [
-      {
-        "stat": "REB",
-        "market": "U 2.5 Reb",
-        "side": "U",
-        "line": 2.5,
-        "proj": 2.1,
-        "prob": 64.2,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1101000011",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 64.2,
-        "market_ev_pct": 22.6
-      },
-      {
-        "stat": "3PM",
-        "market": "U 2.5 3PM",
-        "side": "U",
-        "line": 2.5,
-        "proj": 2.0,
-        "prob": 62.3,
-        "hits": 8,
-        "hit_str": "8/10",
-        "dots": "1111010111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 62.3,
-        "market_ev_pct": 18.9
-      },
-      {
-        "stat": "PTS",
-        "market": "U 9.5 Pts",
-        "side": "U",
-        "line": 9.5,
-        "proj": 8.9,
-        "prob": 54.4,
-        "hits": 8,
-        "hit_str": "8/10",
-        "dots": "1111010111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 54.4,
-        "market_ev_pct": 3.9
-      },
-      {
-        "stat": "AST",
-        "market": "O 5.5 Ast",
-        "side": "O",
-        "line": 5.5,
-        "proj": 5.6,
-        "prob": 51.6,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "1111010000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 51.6,
-        "market_ev_pct": -1.5
-      },
-      {
-        "stat": "PRA",
-        "market": "O 16.5 PRA",
-        "side": "O",
-        "line": 16.5,
-        "proj": 16.6,
-        "prob": 50.7,
-        "hits": 6,
-        "hit_str": "6/10",
-        "dots": "1110111000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 50.7,
-        "market_ev_pct": -3.2
-      },
-      {
-        "stat": "PRA",
-        "market": "U 16.5 PRA",
-        "side": "U",
-        "line": 16.5,
-        "proj": 16.6,
-        "prob": 49.3,
-        "hits": 4,
-        "hit_str": "4/10",
-        "dots": "0001000111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 49.3,
-        "market_ev_pct": -5.9
-      },
-      {
-        "stat": "AST",
-        "market": "U 5.5 Ast",
-        "side": "U",
-        "line": 5.5,
-        "proj": 5.6,
-        "prob": 48.4,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0000101111",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 48.4,
-        "market_ev_pct": -7.6
-      },
-      {
-        "stat": "PTS",
-        "market": "O 9.5 Pts",
-        "side": "O",
-        "line": 9.5,
-        "proj": 8.9,
-        "prob": 45.6,
-        "hits": 2,
-        "hit_str": "2/10",
-        "dots": "0000101000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 45.6,
-        "market_ev_pct": -12.9
-      },
-      {
-        "stat": "3PM",
-        "market": "O 2.5 3PM",
-        "side": "O",
-        "line": 2.5,
-        "proj": 2.0,
-        "prob": 37.7,
-        "hits": 2,
-        "hit_str": "2/10",
-        "dots": "0000101000",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 37.7,
-        "market_ev_pct": -28.0
-      },
-      {
-        "stat": "REB",
-        "market": "O 2.5 Reb",
-        "side": "O",
-        "line": 2.5,
-        "proj": 2.1,
-        "prob": 35.8,
-        "hits": 5,
-        "hit_str": "5/10",
-        "dots": "0010111100",
-        "best_book": "ESPN L10",
-        "best_odds": -110,
-        "no_vig_odds": -110,
-        "no_vig_prob": 35.8,
-        "market_ev_pct": -31.7
-      }
-    ],
-    "alt_props": [],
-    "tags": [
-      "ESPN L10",
-      "No-Vig -110"
-    ],
-    "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4397886",
@@ -14654,7 +12995,7 @@
     "team": "GS",
     "opponent": "HOU",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 19.8,
     "has_under": true,
     "best_prop": {
@@ -14809,7 +13150,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "5175737",
@@ -14817,7 +13158,7 @@
     "team": "GS",
     "opponent": "HOU",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 33.0,
     "has_under": true,
     "best_prop": {
@@ -15004,7 +13345,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4709138",
@@ -15012,7 +13353,7 @@
     "team": "GS",
     "opponent": "HOU",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 34.0,
     "has_under": true,
     "best_prop": {
@@ -15199,7 +13540,7 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   },
   {
     "id": "4997536",
@@ -15207,7 +13548,7 @@
     "team": "GS",
     "opponent": "HOU",
     "game_id": "401910225",
-    "game_total": 221.5,
+    "game_total": 219.5,
     "avg_min": 26.1,
     "has_under": true,
     "best_prop": {
@@ -15394,6 +13735,6 @@
       "No-Vig -110"
     ],
     "eighty_two_note": "BBR: HOU +1.0",
-    "generated_at": "Dec 30, 09:37 AM ET"
+    "generated_at": "Dec 30, 05:15 PM ET"
   }
 ]
